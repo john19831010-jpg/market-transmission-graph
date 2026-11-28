@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-28 06:54",
+  "updatedAt": "2026-11-28 16:01",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 台積電Q3分紅開獎！傳年領8季「碩畢年薪...",
+      "name": "⚡ 美股收盤》科技股回神！道瓊漲591點 台...",
       "date": "11-28",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電Q3分紅開獎！傳年領8季「碩畢年薪破400萬」副工程師上看300萬",
-      "newsSource": "Yahoo新聞",
-      "newsDate": "Sat, 28 Nov 2026 04:04:06 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPN1hseHB0WFA5QXFtVXdFQ0NOZzJ5X3Y3NnRlakp6ZVdCSG1ZRm0tVmVLVnhXMEs4V0o1QTZ0WDRtYVJ2U3A5SVNYNnVCSzFnRnFNWXlSZFB5T056c1EyTlRkSnZtX0c3MDJyQzh3bkVrc2l6OHJrblBMc3d4UVByQXVOQ2dkQUw4eFptbm02U3ZocXRBZ2dKekdlczlwSmtGYllYSGNDamFlUzJHel9pZzJQSDRUMlN2TzhiXzBJcjdaQ0pXd3VoMTVzR2x0dW1RMDc1eXJ5T0lqTlpLX1JGS1BHQjZucTBCQzFHTEozaWh0UjMyeENqYkstQ05WN1hTYm1kbVdOWm1CaFJ5WnVuNEw1aWt6RWRHNkpUU21ISzBublc5Ynk4SVRpcmFGMGtnTUFxdktrNDJidlprMXFLQWlxblFzMElOWnhYZzNtLUhfQXBjaGZ3OVZ6a2J1YkQzb0ljVGJwQWR0WVlKNmE3TWdoZ0U1eU5tNkFJamZ5MFJ5SFU?oc=5",
-      "desc": "【Yahoo新聞】台積電Q3分紅開獎！傳年領8季「碩畢年薪破400萬」副工程師上看300萬",
+      "newsTitle": "美股收盤》科技股回神！道瓊漲591點 台積電ADR升逾3％",
+      "newsSource": "自由財經",
+      "newsDate": "Fri, 27 Nov 2026 21:57:32 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XYjQwX2UxYnE0bVB5RXFITmJsb1gwUVRpbkNJbFZkb3dJekt2T2ZIaE9zX2ZFZURDNjVYNW5iRHIxNGJORkZRd3Z3UlZWS1dIWHI1dGVBS3B3eGQwUkdr0gFkQVVfeXFMTjNGYkRhQ3N2dGZCa1RwY3RsNnFzaXJhUEUzcjJ2bUFrTHdLZTlWMTU3SThHbWdUOXI1WTEzUmZiUHkwMG5Jd0w3RWhQVjNIYTZMdGM2T05RVHlpSDY4ajEwb0dqTQ?oc=5",
+      "desc": "【自由財經】美股收盤》科技股回神！道瓊漲591點 台積電ADR升逾3％",
       "impactTargets": [
         "t_2330"
       ],
@@ -22,59 +22,59 @@
     },
     {
       "id": "e_breaking_2",
-      "name": "⚡ 台積電名次曝光！全球最有價值半導體企業排...",
+      "name": "⚡ Google AI 黑五優惠開放新用戶 ...",
       "date": "11-28",
-      "category": "突發半導體",
+      "category": "突發AI",
       "isBreaking": true,
-      "newsTitle": "台積電名次曝光！全球最有價值半導體企業排行揭曉",
-      "newsSource": "自由時報",
-      "newsDate": "Sat, 28 Nov 2026 06:35:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10STFjWXl1a1p2U2w0WkR0VUpwNEQzbktYY1Bzc2lrcGtmc2xOeWlYU1hfdFBXaG5pT1ktZnFxcDkyaGxSQUFsUWNvMzMyUHphSUJXVmo1WFo?oc=5",
-      "desc": "【自由時報】台積電名次曝光！全球最有價值半導體企業排行揭曉",
+      "newsTitle": "Google AI 黑五優惠開放新用戶 香港首年 HK$288、台灣 Pro 減半",
+      "newsSource": "NewMobileLife",
+      "newsDate": "Sat, 28 Nov 2026 13:44:46 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80Z0NsaEw3ZWJyV3UwWWw0c1ZIeUlDWk11WVlRVklUbDQ0VzVhMm9qSXZKZmlCc0U3TXFCYkswemxQSkdKdXotcnJhN3FTaExZX216UFVuc0toUkIyUkZGdHdCbEttVldHbDVuY18xQU9rSjItd3hBYlU5QjNBSHM?oc=5",
+      "desc": "【NewMobileLife】Google AI 黑五優惠開放新用戶 香港首年 HK$288、台灣 Pro 減半",
       "impactTargets": [
-        "t_2330"
+        "t_googl"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_ai_cloud",
+        "t_googl"
       ]
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 台積電德州廠細節曝光！擬砸226 億美元...",
+      "name": "⚡ Google優惠又來了！100GB雲端空...",
       "date": "11-28",
-      "category": "突發半導體",
+      "category": "突發AI",
       "isBreaking": true,
-      "newsTitle": "台積電德州廠細節曝光！擬砸226 億美元建2 奈米廠，10年減稅成設廠關鍵｜股市話題｜豐雲學堂2026 年 11 月",
-      "newsSource": "永豐金證券",
-      "newsDate": "Wed, 25 Nov 2026 02:08:44 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiggRBVV95cUxQNll2dGVEVHBOSGJYTmNqNF9kSHRKZ3Q0b2l6NmFHdktMcmdtOWNwTW9HYzdITFNiOWFzeEFrdXY0M2V1RmZOdVBQLTZuaWJDZDRyNk84RGtHUkNxSG85REdYR3JRN2k5U01VRW1pdEE2TTJoZUhpU3RPcC1hbEtlTjlWV0VKR3lGMzJ4ZURvQVB0OFlySVBPUk5acndrT29YSXFTamI1TXl4RVVmMHBabXVPTGg2YUJMQXJJMXBFWktqM1FVa0xNYUk2alBkVElhbGtnZjdhcl9MSWpSU0tUdHhEeE9QeFFHUUk4WTBGU3hXYjZBUnRIbU1oNjdfMkFVRVFseHBNV1FJaWNWaFRhcXFEYjE5MG1HY2tGQnR4Wmo0V2sySjBPaFlOU1lVZXJMRjEtRU9BZ2NhVjlCdUV6TTVWMnkyLWota19XVkVRaUVrTUNoZEE2cUVxX0RneUJTMnNuckZ6YmVBbmVTb05kcjExMnc0bmd1bGRRYUd5NWM3SFYtbjkwUzRTeTNuUzE0NmN0UUp2bHoxQ09KdHFjckQ3Z1I5NUcyYWVGb2ZKem12VE5oSGNvX1l2dTZFdWxvV0xpemNXeWpTUWtzUHd1dExUNVZka3NDSlA1SGlueFlOYjU5VTZzSkM4bDZFcU41RWRYWms4a21KdFlHWENEWXV3?oc=5",
-      "desc": "【永豐金證券】台積電德州廠細節曝光！擬砸226 億美元建2 奈米廠，10年減稅成設廠關鍵｜股市話題｜豐雲學堂2026 年 11 月",
+      "newsTitle": "Google優惠又來了！100GB雲端空間只要4元　AI訂閱也打折",
+      "newsSource": "自由電子報3C科技",
+      "newsDate": "Sat, 28 Nov 2026 03:20:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5VZlVsMUgwdFF5dlp6R0o4cDBOVlI2SkotSFVhLUxQYW5tME1DSjhPSUhWaWEyQ1NQTTFVTWFuR3ZNOE9Ub2Vz0gFMQVVfeXFMTkZNQlg3WTZLLXZfUV8xZExzU3BEeTVNekVFTkxvcFl3TlpUYkE4dlQ4d3VYMkxjRmZpcjRSemJQeGQ1eEpibkhqXzhCdQ?oc=5",
+      "desc": "【自由電子報3C科技】Google優惠又來了！100GB雲端空間只要4元　AI訂閱也打折",
       "impactTargets": [
-        "t_2330"
+        "t_googl"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_ai_cloud",
+        "t_googl"
       ]
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 【川普挺到底！出席台積電亞利桑那新廠動土...",
+      "name": "⚡ AI算力大戰升溫：Google砸千億月租...",
       "date": "11-28",
-      "category": "突發半導體",
+      "category": "突發AI",
       "isBreaking": true,
-      "newsTitle": "【川普挺到底！出席台積電亞利桑那新廠動土 想帶黃仁勳一起去】 挺到底！ （#起啵）",
-      "newsSource": "Facebook",
-      "newsDate": "Sat, 28 Nov 2026 03:17:28 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxPRTA5MG9Ic2syXzBKOTFLR0JvVlotVHg4R0N6UHRodmxPeE0zVFNoWHJfbTBFMlRwNnhwTEd1blBLWVI3bmNTS2d1ckVJc1BwVFY0T1owWHRNeXJGYmdWTFczcVVsU09NSHdCaFRLQlpITWkzc1V2Y0dBZFNiRlpyMUY1WWtiNHpwTXV4UnR4VTFCQVVFWDNWVTZmZmhabEE5SmFfVUNsaTVidkx0NFAzaVpWci1UWmFmTmlydFdBMFZLaWRvaTR2ZXdmcXNMYU4xWVNJQlY4ZER6ZFF3VUpkOTd5V2Y5SEFrRFNXUW9NV0pud29wT284Y3ZNU2hJWjhLaWRQZFEwcHpHczQzd2xkOUZRdWpzVmdFT05KWVZLaGxjU2k3TWlFZG8tbXJDX1FDbnNEbDdpazJiWjd3Qm5QLVBIVEtELWpiUmxkNEVMdkEyUkNscjFaQ3lCSEpTUGhvVVVNZF9tMHpsUlNNc3g3VTNhNkxtSS0tMUU0VkhJbVNEVjZ5WnJQU2IzcXNlV01wQXZZNERRR0t5YUFWWjNIcGI1Vnh5VTB1RG5OT2xFd3luMk1NYkxQYVNOUnh0c2J4WGdoX2M0S25VVzNEakx1TkZHYlNPdmhnR0x6amFxOV8?oc=5",
-      "desc": "【Facebook】【川普挺到底！出席台積電亞利桑那新廠動土 想帶黃仁勳一起去】 挺到底！ （#起啵）",
+      "newsTitle": "AI算力大戰升溫：Google砸千億月租SpaceX晶片、科技股財報揭示新權力版圖",
+      "newsSource": "美股放大鏡",
+      "newsDate": "Sat, 28 Nov 2026 15:00:29 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR3hBRE9iQzliNFp5RWJpNkIxeUsyanBzS1NZczB2ZHE3dUpFbDlkcjk5NTJjRU1BS1lXQ19BcmphVlBna1pyWlZ2eW5NZ1JsRkJTWWFhN0NSYk9JWV9ETGtBMTB2MlB5ZFViOVkzYVZPWmREOEpaVktRTTNEVEtUbko5Yzg5MlpsSjQtdG9JSFpfQ0Vp?oc=5",
+      "desc": "【美股放大鏡】AI算力大戰升溫：Google砸千億月租SpaceX晶片、科技股財報揭示新權力版圖",
       "impactTargets": [
-        "t_2330"
+        "t_googl"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_ai_cloud",
+        "t_googl"
       ]
     },
     {
@@ -458,21 +458,21 @@
     },
     {
       "source": "e_breaking_2",
-      "target": "f_foundry",
+      "target": "f_ai_cloud",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發AI"
     },
     {
       "source": "e_breaking_3",
-      "target": "f_foundry",
+      "target": "f_ai_cloud",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發AI"
     },
     {
       "source": "e_breaking_4",
-      "target": "f_foundry",
+      "target": "f_ai_cloud",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發AI"
     },
     {
       "source": "e_fomc",
