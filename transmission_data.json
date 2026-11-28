@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-28 16:01",
+  "updatedAt": "2026-11-28 22:41",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 美股收盤》科技股回神！道瓊漲591點 台...",
+      "name": "⚡ 台積電除息倒數聯準會12月9日決議升息市...",
       "date": "11-28",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "美股收盤》科技股回神！道瓊漲591點 台積電ADR升逾3％",
-      "newsSource": "自由財經",
-      "newsDate": "Fri, 27 Nov 2026 21:57:32 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XYjQwX2UxYnE0bVB5RXFITmJsb1gwUVRpbkNJbFZkb3dJekt2T2ZIaE9zX2ZFZURDNjVYNW5iRHIxNGJORkZRd3Z3UlZWS1dIWHI1dGVBS3B3eGQwUkdr0gFkQVVfeXFMTjNGYkRhQ3N2dGZCa1RwY3RsNnFzaXJhUEUzcjJ2bUFrTHdLZTlWMTU3SThHbWdUOXI1WTEzUmZiUHkwMG5Jd0w3RWhQVjNIYTZMdGM2T05RVHlpSDY4ajEwb0dqTQ?oc=5",
-      "desc": "【自由財經】美股收盤》科技股回神！道瓊漲591點 台積電ADR升逾3％",
+      "newsTitle": "台積電除息倒數聯準會12月9日決議升息市場押99%機率再升一碼AI供應鏈雙法說！台達電和廣達12月9日同日出招中油油價連11周凍漲｜投資早知道",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Sat, 28 Nov 2026 11:52:16 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiqAZBVV95cUxPeU5EeTc5TWtUbENsOUFjVWJGb3BFTWtoeVNzZXBIejZiNkV2b0tRUDh5RjFlTmhveHhpU3lIaGhSbllHc1VhdFg0RVlONElvZ0VUWU5mYmdtUkVISHByNjZsaXZnUGhDaEEtVExQdV83WXhiODFvblZ3dUNSTjc3MGJqSjhCWjBBUXVPTzJ3aThxcGRYN2pXY0NyajB6ZGc1cV9FSVROWnR6dVRUa05rbGo3OVFCTVVGVF9LVkI5bDE0UWhDQk1yMkRZb1FfYXplQzR6aGtjM1FpVmxwRzZ5RGdWRTIzcmhkeFhfVXdBNnZ2VWdFbUJMZ1dVMXNNMFl2Tmtod2VEU3lGajhscDljLXhWQjMzeFhxYUJxV2JHX0F1WkdQZDMyQkNOakxZMklDSXdZSllaUHZVRThiaXd3UUtHbEpCWUZFazRXUWJ5SlJEQ29ZZWowa1dfc3BUa3ZOYkRZS2htbXR4WHcyUEFubUhibEp6U1BCTkFUVl9wbEpRSWdlaDA3bGNpTzBFekthMmQtRExoYkU5M3Zmc0VyREU2c1NnWTdCNEFXR1pxN192Vi1WT3lzMkVSUmJwSm10VVV4VElRQ3BORmptcVhVNW9vcGVEanU3QlFfb3l4TzRoWDNMV001cWRYU0Q3ODNrSUFELVNOQTVOZGJBZGRncG9KbHlfMGFhYVctSThTcm9nTUZ3am9mRGFpYnpoaFZVTWNaWU1MNFpLakxlS0pLdktFRDBDaGlGX2loVHRBNVV3c1RJa1pfQnYzdHBET3ZPVXVSTS1SbWhMNkJ6TnMzenVJbDhfQUZlbUc4ckE2ek16ekg2ZC1HRTZyR25fb0ctMElSR2hwbXVEUHJlcURlem9pTWxwTl9lUWpuSUhBNzFyaEhRX1ZNY0sycW5makpKa0E2ZzAxcEtXN0d6N3JvemxJTl9vLWtpdEhydnVJdWxRSFMzeGJaWXdURnAtZW5mNUEwYnpBWnpBcmNBWVdCN3gzOVhZTFZWRzB2Yk5hR0xaVFRxLTNUbHR5U2h4VlFUaEJEcTVTdjVnUThlRmFfWk5HdWI0MU5s?oc=5",
+      "desc": "【Yahoo股市】台積電除息倒數聯準會12月9日決議升息市場押99%機率再升一碼AI供應鏈雙法說！台達電和廣達12月9日同日出招中油油價連11周凍漲｜投資早知道",
       "impactTargets": [
         "t_2330"
       ],
@@ -22,59 +22,59 @@
     },
     {
       "id": "e_breaking_2",
-      "name": "⚡ Google AI 黑五優惠開放新用戶 ...",
+      "name": "⚡ 台積電德州廠細節曝光！擬砸226 億美元...",
       "date": "11-28",
-      "category": "突發AI",
+      "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "Google AI 黑五優惠開放新用戶 香港首年 HK$288、台灣 Pro 減半",
-      "newsSource": "NewMobileLife",
-      "newsDate": "Sat, 28 Nov 2026 13:44:46 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80Z0NsaEw3ZWJyV3UwWWw0c1ZIeUlDWk11WVlRVklUbDQ0VzVhMm9qSXZKZmlCc0U3TXFCYkswemxQSkdKdXotcnJhN3FTaExZX216UFVuc0toUkIyUkZGdHdCbEttVldHbDVuY18xQU9rSjItd3hBYlU5QjNBSHM?oc=5",
-      "desc": "【NewMobileLife】Google AI 黑五優惠開放新用戶 香港首年 HK$288、台灣 Pro 減半",
+      "newsTitle": "台積電德州廠細節曝光！擬砸226 億美元建2 奈米廠，10年減稅成設廠關鍵｜股市話題｜豐雲學堂2026 年 11 月",
+      "newsSource": "永豐金證券",
+      "newsDate": "Wed, 25 Nov 2026 02:08:44 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiggRBVV95cUxQNll2dGVEVHBOSGJYTmNqNF9kSHRKZ3Q0b2l6NmFHdktMcmdtOWNwTW9HYzdITFNiOWFzeEFrdXY0M2V1RmZOdVBQLTZuaWJDZDRyNk84RGtHUkNxSG85REdYR3JRN2k5U01VRW1pdEE2TTJoZUhpU3RPcC1hbEtlTjlWV0VKR3lGMzJ4ZURvQVB0OFlySVBPUk5acndrT29YSXFTamI1TXl4RVVmMHBabXVPTGg2YUJMQXJJMXBFWktqM1FVa0xNYUk2alBkVElhbGtnZjdhcl9MSWpSU0tUdHhEeE9QeFFHUUk4WTBGU3hXYjZBUnRIbU1oNjdfMkFVRVFseHBNV1FJaWNWaFRhcXFEYjE5MG1HY2tGQnR4Wmo0V2sySjBPaFlOU1lVZXJMRjEtRU9BZ2NhVjlCdUV6TTVWMnkyLWota19XVkVRaUVrTUNoZEE2cUVxX0RneUJTMnNuckZ6YmVBbmVTb05kcjExMnc0bmd1bGRRYUd5NWM3SFYtbjkwUzRTeTNuUzE0NmN0UUp2bHoxQ09KdHFjckQ3Z1I5NUcyYWVGb2ZKem12VE5oSGNvX1l2dTZFdWxvV0xpemNXeWpTUWtzUHd1dExUNVZka3NDSlA1SGlueFlOYjU5VTZzSkM4bDZFcU41RWRYWms4a21KdFlHWENEWXV3?oc=5",
+      "desc": "【永豐金證券】台積電德州廠細節曝光！擬砸226 億美元建2 奈米廠，10年減稅成設廠關鍵｜股市話題｜豐雲學堂2026 年 11 月",
       "impactTargets": [
-        "t_googl"
+        "t_2330"
       ],
       "primaryChain": [
-        "f_ai_cloud",
-        "t_googl"
+        "f_foundry",
+        "t_2330"
       ]
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ Google優惠又來了！100GB雲端空...",
+      "name": "⚡ 現在只能買台積電？杜金龍低檔首選「它」：...",
       "date": "11-28",
-      "category": "突發AI",
+      "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "Google優惠又來了！100GB雲端空間只要4元　AI訂閱也打折",
-      "newsSource": "自由電子報3C科技",
-      "newsDate": "Sat, 28 Nov 2026 03:20:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5VZlVsMUgwdFF5dlp6R0o4cDBOVlI2SkotSFVhLUxQYW5tME1DSjhPSUhWaWEyQ1NQTTFVTWFuR3ZNOE9Ub2Vz0gFMQVVfeXFMTkZNQlg3WTZLLXZfUV8xZExzU3BEeTVNekVFTkxvcFl3TlpUYkE4dlQ4d3VYMkxjRmZpcjRSemJQeGQ1eEpibkhqXzhCdQ?oc=5",
-      "desc": "【自由電子報3C科技】Google優惠又來了！100GB雲端空間只要4元　AI訂閱也打折",
+      "newsTitle": "現在只能買台積電？杜金龍低檔首選「它」：股性更活、空間更大！欣興、台達電暴跌腰斬，現在能撿嗎？",
+      "newsSource": "鉅亨網",
+      "newsDate": "Sat, 28 Nov 2026 12:00:05 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iWGhOU0owaDdFZnlIVEJ4MS1EQ2x6MGFyNkJNYjBIR0V2YXBTTklGbUdVMmpnemZXdXNWcjY1ODdtNW52MG11eUNJdnhBdlk?oc=5",
+      "desc": "【鉅亨網】現在只能買台積電？杜金龍低檔首選「它」：股性更活、空間更大！欣興、台達電暴跌腰斬，現在能撿嗎？",
       "impactTargets": [
-        "t_googl"
+        "t_2330"
       ],
       "primaryChain": [
-        "f_ai_cloud",
-        "t_googl"
+        "f_foundry",
+        "t_2330"
       ]
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ AI算力大戰升溫：Google砸千億月租...",
+      "name": "⚡ 美股開盤／4大指數齊揚！SanDisk飆...",
       "date": "11-28",
-      "category": "突發AI",
+      "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "AI算力大戰升溫：Google砸千億月租SpaceX晶片、科技股財報揭示新權力版圖",
-      "newsSource": "美股放大鏡",
-      "newsDate": "Sat, 28 Nov 2026 15:00:29 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR3hBRE9iQzliNFp5RWJpNkIxeUsyanBzS1NZczB2ZHE3dUpFbDlkcjk5NTJjRU1BS1lXQ19BcmphVlBna1pyWlZ2eW5NZ1JsRkJTWWFhN0NSYk9JWV9ETGtBMTB2MlB5ZFViOVkzYVZPWmREOEpaVktRTTNEVEtUbko5Yzg5MlpsSjQtdG9JSFpfQ0Vp?oc=5",
-      "desc": "【美股放大鏡】AI算力大戰升溫：Google砸千億月租SpaceX晶片、科技股財報揭示新權力版圖",
+      "newsTitle": "美股開盤／4大指數齊揚！SanDisk飆逾6%、台積電ADR漲近3% 輝達卻翻黑了",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Fri, 27 Nov 2026 14:38:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPd2RzZUp6NWVBcVZnVEo0eHJSMW10aXk3SWN0Vm9VVkZvSVI3eXRVVFVtdmR4UHNXdzNSamhjSlh4WE1RaWRqd2FnNGkxSlVsNkRHcVRSNnZvUENzLWJJQTRYbG41Slp5dzhyWkI0UVU1blZxLUszWkJRcXhHQk1FRlMzd09XZ0VyS1Y4eWllRGw3ZDY3Wm0yMEJaV29zYlpKbDFaczc5WWVhZnMyT3dqVlh0N2JiV1Q1MGREVnF2TWlHeVFqQzlVcUJINzk4UVdmQU9TcGFqb0lCQVJCc3ZqUkdacjk5TG51c3NNMWVVcGpJd2F3Q0c2YjNjME9pSWlsUk1ySnNNQU1meVM2U1JfZXZXQXhNVTB3QWYwWkZMMW9xUFBmYVRFSWtsSXRBNjVyZmxXN2Z4emdPY1R6cTBvd0NtWmdNanlzUXA5RXdwZXV2ZFVJa3M4d2hwT25yLVNxdVlGWGpCdGJsTXo3dlRqcjE5NUlEdjZ2clE?oc=5",
+      "desc": "【Yahoo股市】美股開盤／4大指數齊揚！SanDisk飆逾6%、台積電ADR漲近3% 輝達卻翻黑了",
       "impactTargets": [
-        "t_googl"
+        "t_2330"
       ],
       "primaryChain": [
-        "f_ai_cloud",
-        "t_googl"
+        "f_foundry",
+        "t_2330"
       ]
     },
     {
@@ -458,21 +458,21 @@
     },
     {
       "source": "e_breaking_2",
-      "target": "f_ai_cloud",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發AI"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_breaking_3",
-      "target": "f_ai_cloud",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發AI"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_breaking_4",
-      "target": "f_ai_cloud",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發AI"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_fomc",
