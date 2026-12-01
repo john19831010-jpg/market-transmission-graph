@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-30 15:00",
+  "updatedAt": "2026-12-01 06:32",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 台積電尾盤爆3萬多張買單！漲100元史上...",
-      "date": "11-30",
+      "name": "⚡ 3700億FCN藏「疊券追繳地雷」？ 大...",
+      "date": "12-01",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電尾盤爆3萬多張買單！漲100元史上第4大",
+      "newsTitle": "3700億FCN藏「疊券追繳地雷」？ 大戶慘了 恐被迫接盤台積電ADR",
       "newsSource": "Yahoo股市",
-      "newsDate": "Mon, 30 Nov 2026 05:41:27 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOMm9BOW1rbGZZcDFMZDhBWFp2cWhlYTQxU0U5LTBCRm10cDMxNDdSb2tPc1JpZWVyMUtBNnl1V0FCVUdROWRJZGJUbEcyVF91VFRzWGh4M2Q3Q3pxMHFUd1FOUS1BRWdyVDVud181R1NheGVvNW1NSjAyb0xjbEtrcEVBdzZZVTItWHc2Tnl3VUpqenV3cC1FVnU5LUl5LVdJRVNlZFhHQXdxeHAwQVpSbFZCNS1OWXpvWGhYYllQajljZjc3SmdqNXRhWndfREhnT1hTaDBEdjhXME8tVUQ5WWdyMC1iRFFVU3dUdlFQMmFUMUFLREJvTnFrcS1Kb0J3TlN1SE1zWmRnWG5XQ1BvVEtubm5DYWZXOUFET3FNeXJ4bHNTZFR4NXN1TlN0cTFQRUQ0YkNScFhaUQ?oc=5",
-      "desc": "【Yahoo股市】台積電尾盤爆3萬多張買單！漲100元史上第4大",
+      "newsDate": "Tue, 01 Dec 2026 03:06:52 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNZTJIY3didFl3X2toVTJJeWw1RlNCQVBYNnJBTERoR05yUGxyM1BKMEw2RGVkQWpHYnBiNWt3YUV1dXU4cWdhS2VJN3o3eWFMY0tLWTRNWEZGMGZjQnhNblE4clE2SkcwSk44dUJwZGV0eDNHS3FYR1g4ZDRodTd5RlFTcjJYanVYODJyUDRmeW9QTjkzbkxCS1Q3bFVpRTNiWUVsdFNoSXJmbUZ1T3JIT3d4T3FGS0xXdDQ5OE9aX1pBaWp6dlJMTlVqX1JUNDQ5d1pNWFZsZlhpYzN6WHJqNm50eTVsMmZ5RlVFRkxjZkdoeFVrX01Ockk4cVY2QjlVQTM3LU9IcWkyZkJKM281M3NHb2g2OXpDWGtxQS1oZzcyZWQ2LTJMeHpnQThLaW50bjFmeWJMLU5ZeDVIdXlXbEgxOUxpOFZibHNyanZsNjJESWp0cm90Q3pYbWs?oc=5",
+      "desc": "【Yahoo股市】3700億FCN藏「疊券追繳地雷」？ 大戶慘了 恐被迫接盤台積電ADR",
       "impactTargets": [
         "t_2330"
       ],
@@ -22,15 +22,15 @@
     },
     {
       "id": "e_breaking_2",
-      "name": "⚡ 【零股排行榜】 盤中零股成交量TOP 2...",
-      "date": "11-30",
+      "name": "⚡ 台積電章勳明：材料是半導體關鍵 期待與富...",
+      "date": "12-01",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、2330 台積電、00406A 主動中信台灣收益、00919 群益台灣精選高息、00631L 元大台灣50正2 (1130)｜豐雲學堂2026 年 11 月",
-      "newsSource": "永豐金證券",
-      "newsDate": "Mon, 30 Nov 2026 08:47:38 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMirAVBVV95cUxOVUVDMHlmRmVRRWtEZkpORWVGbGpHSm5kN296Q3IzVDN4LU00YW9JaW9FMFJpT0ZFNHlxTjNpd256cVBUcm5ncHowMW1pMDFBTkUxVTFWVl9wenFQLXVzYnU0TXduVGNKX2pBMWh3bko4XzVEc2c1OUticDdULWN4N2ZBaXV1Mk1MbDZqOXNTMjZSWUFSeWFsNHFZSV9UZ2c2ZktKVWlOcFV1eUN3TDlvNUl6MlNQSlFRdlNnNWViU1llc2wxbmJNZXBXMkNnWXdlcTJhV2pwQ3hZSnAtMGZjeGRQYWVEbms2VFUzdHNIb1hfZmdJdTlNSHZGZGNZdVNsSGlGNkhQb1BHV1I0ZmxQMlF3LU1aSVJKTjJuMTRSZVIwV0FSZVAzTVFyTXNYTDdLdzRTdi1LNHB3b2pRdnBoU2JjU3dQVE5IVHdvVDZsMEVKa3VKbWNNd2NpZ2U3TzJxNjRCLXdLNnM5T2JybXlzNl8xcExNT1Q5bUo3YVZrem9zY2VyY1VBZnhZUDdmVmJ0dmxnOFA4SGlfTk5zM0Rlekp1TUwzV2gxQmxpMmlTbmVrMXVkLWh1TVdaUnBrbGhuSEh2U2tSaXhUVGVpbWRBRDNLZFRfcjU4UC1NUG5HZjJVSXBOSnl3d212TXBaa2o1VXZnbE8tZ3BFMnJNNkxwSEtPb2dTV1R6N1R3ZS1HUGZLOXZnOE9LUWpZbjlVTzBwSjRNckNxQjYzektSekp0d3JZTUd4Yllnd2hva2JSNGxBWWx5eHdfdUdoNXpka3RGVjdqNTFJaVBjZGpQRjdYcmdLLUxHeTdhMHVINTk4UEFQU3k0ZnpLOGlZVFlRWlYtUzU3VnlUNE0zV0FBMU8tay1aX09lakNPd0xJTmtYdVNVY0VZUnpqWVg0dlQ?oc=5",
-      "desc": "【永豐金證券】【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、2330 台積電、00406A 主動中信台灣收益、00919 群益台灣精選高息、00631L 元大台灣50正2 (1130)｜豐雲學堂2026 年 11 月",
+      "newsTitle": "台積電章勳明：材料是半導體關鍵 期待與富士「板前料理」式共同研發",
+      "newsSource": "經濟日報",
+      "newsDate": "Tue, 01 Dec 2026 05:10:33 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PVnFUM1Zrb2dBSlFEbC16QjNDQnZzME1Yc2ZaNnZ0Si1pV3lfQklneVl0cjV4ZDhZeld4WFZTdkpVd1lmODVxYlJ4aVNjNnRVZDlMWkVaNXJ1UdIBX0FVX3lxTE5JMEtRdzN2N0E4MmZYMUdIT3Itd0RrSGZKQlR4Uy1KQ2NSZUlkRFd0YnpxT2VTTU5KRWhmSDZPRThldFA3UlBvYndUNW5tTl9kZ2VRcWRYU1hZd0J4d1Zj?oc=5",
+      "desc": "【經濟日報】台積電章勳明：材料是半導體關鍵 期待與富士「板前料理」式共同研發",
       "impactTargets": [
         "t_2330"
       ],
@@ -41,15 +41,15 @@
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ AI 多元應用需求驅動獲利爆發 台積電年...",
-      "date": "11-30",
+      "name": "⚡ 台積電選前失守2000元　老謝喊「外資殺...",
+      "date": "12-01",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "AI 多元應用需求驅動獲利爆發 台積電年營收三年內衝9.9兆",
-      "newsSource": "經濟日報",
-      "newsDate": "Sun, 29 Nov 2026 18:42:55 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5taXVNR0dfOUJhYlIzbjFOaS12TUUzNk83QzFKa0wxUEJnT3NUSmdYcUlxeUxWZTdXSnFOSVFQV3BjMEVSQ1RNcEhzcHNWZVc3XzV6a2M3R3AyZ9IBX0FVX3lxTE03X2ZRTlRrZVFnNHRwdGZsQUI4WEptanVGWFZpRTlpY1BkYUNIbDRYOWtvWVJGdTB0eHc2UGlRVU9RUUxOUW5wWGFSNnFmaWdzSVdmZ3B3c1U2X0JScXNF?oc=5",
-      "desc": "【經濟日報】AI 多元應用需求驅動獲利爆發 台積電年營收三年內衝9.9兆",
+      "newsTitle": "台積電選前失守2000元　老謝喊「外資殺出甜甜價」",
+      "newsSource": "ETtoday財經雲",
+      "newsDate": "Tue, 01 Dec 2026 02:16:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBreW1FLXJKRGhwZlprUURvYWNzdm9UUXBSbTFwTlRoNm9zTmE5cjlQdU45NHo0RFJGUEVGek5URjB4OU5WbElPbFJFNG0tQkhfbHfSAVBBVV95cUxQaHk5T2szU3J1d3Jyek4yMEQzS1U4ZWpNcGxQY0RJbFhrVWRseFlKb1R1V1U2amhUVmREbWpVQ3lMbFl6ZGtjNDFEZWwyeWNCMw?oc=5",
+      "desc": "【ETtoday財經雲】台積電選前失守2000元　老謝喊「外資殺出甜甜價」",
       "impactTargets": [
         "t_2330"
       ],
@@ -60,15 +60,15 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ MSCI生效！台積電最後一單灌3萬張收漲...",
-      "date": "11-30",
+      "name": "⚡ 誰在狂殺台積電？謝金河曝選前外資大舉賣超...",
+      "date": "12-01",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "MSCI生效！台積電最後一單灌3萬張收漲百元　台股飆1811點史上第4",
-      "newsSource": "ETtoday財經雲",
-      "newsDate": "Mon, 30 Nov 2026 05:36:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRY0FQa0dpZ04yMVF4T2NJc0huNEh2ZG1yR1RkMVZIRlFiVDgwY0lMNjdfMGJOd1ZnbGFrWkNxV2g1UndSOWEwMXdNN3Z0eDVVZ3fSAVBBVV95cUxQcDMtcUxvVEpBQVF2M2dOd2xHdEREZVdlZ2YtRWhQZEpkUy1ET2UtT2JsaENjLTNVRzJEU0F4MllTbXNtZUIzV2RzWkhTNElGMA?oc=5",
-      "desc": "【ETtoday財經雲】MSCI生效！台積電最後一單灌3萬張收漲百元　台股飆1811點史上第4",
+      "newsTitle": "誰在狂殺台積電？謝金河曝選前外資大舉賣超：跌破「這價格」快買",
+      "newsSource": "自由財經",
+      "newsDate": "Tue, 01 Dec 2026 03:26:07 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KZWFJa3NyNjJsbThmUTRlaVl5WHJXbFJjNDROczEyOFhYVDE1QzlFVTBPd1FkNEJtbUt4dHV3bUNSQVZ3N282Q3M3WEtldU0zeWYzWl9OSTUtbEFnMng00gFkQVVfeXFMUGVJRHk3UGJUNkxRazlOeGg4X09oNTFSejNuQVlBRDVaUlBobFhPR0s2SlBsbjBzLXd6Q2M3aGRmT2NReWZnejFGWXVaOVk1MGdveXQ1ODVYaERuSlFROThYSWZobg?oc=5",
+      "desc": "【自由財經】誰在狂殺台積電？謝金河曝選前外資大舉賣超：跌破「這價格」快買",
       "impactTargets": [
         "t_2330"
       ],
@@ -282,14 +282,14 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3649.3,
+      "price": 3657.8,
       "currency": "美元",
-      "change_pct": 2.45,
+      "change_pct": 3.45,
       "gold_units": {
-        "oz_usd": 3649.3,
-        "gram_twd": 3858.9,
-        "qian_twd": 14471,
-        "usdtwd": 32.89
+        "oz_usd": 3657.8,
+        "gram_twd": 3864.4,
+        "qian_twd": 14492,
+        "usdtwd": 32.86
       }
     },
     {
@@ -301,9 +301,9 @@
       "score": 100,
       "color": "#38bdf8",
       "summary": "高度權重於 Google、Tesla、NVIDIA 等科技七雄，受美債殖利率、AI 資本支出與美股四巫日直接牽動。",
-      "price": 654.601,
+      "price": 658.15,
       "currency": "美元",
-      "change_pct": 7.59
+      "change_pct": 8.17
     },
     {
       "id": "t_voo",
@@ -314,9 +314,9 @@
       "score": 100,
       "color": "#60a5fa",
       "summary": "美國整體經濟與大盤風向球，均衡涵蓋科技、金融、傳產，防禦與成長並重。",
-      "price": 671.68,
+      "price": 672.84,
       "currency": "美元",
-      "change_pct": 5.69
+      "change_pct": 5.87
     },
     {
       "id": "t_googl",
@@ -327,9 +327,9 @@
       "score": 100,
       "color": "#f97316",
       "summary": "AI 搜尋、YouTube 廣告、Google Cloud 以及自研 TPU 算力生態，直接向外牽動台灣代工與散熱鏈。",
-      "price": 282.2,
+      "price": 295.16,
       "currency": "美元",
-      "change_pct": 6.37
+      "change_pct": 11.26
     },
     {
       "id": "t_tsla",
@@ -340,9 +340,9 @@
       "score": 100,
       "color": "#ef4444",
       "summary": "交車數據、FSD 自動駕駛商業化進度、Dojo 算力中心與能源儲能 Megapack 成長動能。",
-      "price": 405.325,
+      "price": 413.73,
       "currency": "美元",
-      "change_pct": 17.21
+      "change_pct": 19.64
     },
     {
       "id": "t_spacex",
@@ -368,7 +368,7 @@
       "summary": "全球先進製程獨家王者，吃下 Google TPU、蘋果、輝達、超微訂單，為台股 0050 與 00935 第一大靈魂標的。",
       "price": 2280.0,
       "currency": "台幣",
-      "change_pct": 2.24
+      "change_pct": 6.05
     },
     {
       "id": "t_2308",
@@ -381,7 +381,7 @@
       "summary": "通吃 AI 伺服器 DC/DC 電源架構、液冷散熱系統、電動車驅動馬達與 SpaceX 星鏈衛星電源零組件。",
       "price": 1165.0,
       "currency": "台幣",
-      "change_pct": 7.37
+      "change_pct": 10.43
     },
     {
       "id": "t_0050",
@@ -392,9 +392,9 @@
       "score": 100,
       "color": "#3b82f6",
       "summary": "台灣市值前五十大企業集合，台積電權重突破五成，與外資進出台股脈動亦步亦趨。",
-      "price": 96.9,
+      "price": 97.9,
       "currency": "台幣",
-      "change_pct": 1.25
+      "change_pct": 8.42
     },
     {
       "id": "t_00935",
@@ -405,9 +405,9 @@
       "score": 100,
       "color": "#8b5cf6",
       "summary": "聚焦研發費用佔比高、專利實力強的台股創新高科技黑馬，具備強大進攻彈性。",
-      "price": 47.61,
+      "price": 49.05,
       "currency": "台幣",
-      "change_pct": 2.52
+      "change_pct": 13.38
     },
     {
       "id": "t_1101",
@@ -418,9 +418,9 @@
       "score": 100,
       "color": "#14b8a6",
       "summary": "從傳統水泥龍頭積極轉型為能元科技三元鋰電池、儲能電廠、歐洲低碳建材供應商，高度受碳費政策牽動。",
-      "price": 25.55,
+      "price": 25.3,
       "currency": "台幣",
-      "change_pct": 1.39
+      "change_pct": 3.69
     },
     {
       "id": "t_bank_sp",
@@ -431,9 +431,9 @@
       "score": 100,
       "color": "#06b6d4",
       "summary": "百年企金外匯老字號，資產品質優異、受美台利差與台商跨國貿易金流帶動，具備穩健股利保護。",
-      "price": 53.1,
+      "price": 49.95,
       "currency": "台幣",
-      "change_pct": 0.76
+      "change_pct": -0.89
     },
     {
       "id": "t_bank_sinopac",
@@ -444,9 +444,9 @@
       "score": 100,
       "color": "#ec4899",
       "summary": "大戶投證券數位市佔高、太陽能電廠融資龍頭，兼具台股量能收益與降息週期配息亮點。",
-      "price": 35.2,
+      "price": 37.0,
       "currency": "台幣",
-      "change_pct": -12.76
+      "change_pct": 1.79
     }
   ],
   "links": [
