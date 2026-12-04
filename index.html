@@ -125,7 +125,7 @@
       </button>
       <div class="hidden lg:flex items-center space-x-2 text-xs text-slate-400 bg-slate-900/80 px-2.5 py-1 rounded-full border border-slate-800">
         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-        <span id="lastUpdateBadge">2026-12-04 14:29 實時更新</span>
+        <span id="lastUpdateBadge">2026-12-04 22:22 實時更新</span>
       </div>
       <button id="resetViewBtn" class="text-xs px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 transition flex items-center space-x-1">
         <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
@@ -336,10 +336,29 @@
 
     // 內嵌完整資料，避免本地 file:// 協議被瀏覽器 CORS 阻擋
     const embeddedGraphData = {
-  "updatedAt": "2026-12-04 14:29",
+  "updatedAt": "2026-12-04 22:22",
   "events": [
     {
       "id": "e_breaking_1",
+      "name": "⚡ 川普、魏哲家、黃仁勳同台在即？台積電美國...",
+      "date": "12-04",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "川普、魏哲家、黃仁勳同台在即？台積電美國擴廠動土，黃仁勳現身與否成最大看點｜豐雲學堂2026 年 12 月",
+      "newsSource": "永豐金證券",
+      "newsDate": "Fri, 04 Dec 2026 11:37:09 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPekNVMWFpZGVfY3N1dmwweW5GZmxZQW9nMnBoZEFMTkRmaDd6RXRSWlVabko5NkRxVkpiT0FhWmNBSUNHWHJva0hybFFQdHppdGFzcmo4dHcxa1I1QU1ickptS1lDbXRSOUFWQzFtUkRTa0VwVTV4ZVBvZzJGOXZrTkNBNFlOODQ1eDcxTVVvQ1VNcDdGUjlyRkxoRkpxaHNPX2ZyMThVTXVkOHNrN1ZKNzM5V0tqRXQ2UWt1Qy1JTXMzUVpnS0pMakZRaEZORGJUYlpkc0FJMEJTN2Q1US1Jcy1fYkhRM0pjNmY2TkZoRktlZ2xoZlpuOUsyazNnM3lkaHFTNEpDOVRqQUlXYVcyUVJHaEk4NHlUb1lOdm85ODRfZjlVNWJMWlZRRU83YjlWNUtLeWFSV1dFNGtDU3Z2UmFxUDdQLVQtS2tocDlvRC1MRDJUV3Q1NW1vT2l6SGJreE1uYlNfVkl3YlQyR29OVGhhT2FtN3BxS1JJQjhKelk1MlRrQ2pNUHVwWGE1cXZiNjJoZlVPS0t3YXB6NGtVcGlsVVhLcXNFVW5Pak14MnpTSHNRMUI4akRmR2hJQkVsczNyRjZwejdXcDhlZTVQMEtodl8tU2QyX0xoclVSSkdmYmVrc2NacjFvbzZBanUyWnV2YTV5WXhXeWc2MlY0RFNoWFlEVVRpQUVnbFJR?oc=5",
+      "desc": "【永豐金證券】川普、魏哲家、黃仁勳同台在即？台積電美國擴廠動土，黃仁勳現身與否成最大看點｜豐雲學堂2026 年 12 月",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_2",
       "name": "⚡ 台積電11月營收下周出爐！2大分析師最高...",
       "date": "12-04",
       "category": "突發半導體",
@@ -358,35 +377,16 @@
       ]
     },
     {
-      "id": "e_breaking_2",
-      "name": "⚡ 【1204台股盤後】台積電領跌重挫108...",
-      "date": "12-04",
-      "category": "突發半導體",
-      "isBreaking": true,
-      "newsTitle": "【1204台股盤後】台積電領跌重挫1080點失守4萬1！聚焦FOMC決議與AI變數，營收創高模範生鎖定【騰輝電子-KY】、【鴻海】、【事欣科】｜豐雲學堂2026 年 12 月",
-      "newsSource": "永豐金證券",
-      "newsDate": "Fri, 04 Dec 2026 10:36:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiiwVBVV95cUxQRksxMHM4ZTBGc0NRUmxqaDluMHhrbzE5cVludHJUSnliZnF4ZTJfNlJpNG1CQlVaRVdZY0pLYWxUc09rWlJIcERncXNtV0FKelVxWXg0cy1xR3JzeV9vQ3lBN0NRX2M0OXV4SWg2bFVnazJzY1dVTjhvLTUyZks0ZTVtdElrZHNJcmYzc1ROTkNCS1ZxYmtWTmhIdWo3eXYzVHJheUdJM1E5bHFVQ3lVM05WVm5yUTJEVHotVUNjdERlWXhwQnQxLUZIZUQ0MzdEc0N2SllkNlBQaEZVOHpualdON0Q1alVqTm5kSjVPM0dwU3M3YV9QaGQ5amxCQzVyLVNEV0hnYmxyS3lhZHZncUwwS0FIaE1nemRiLW1tVVJjNDByZUVYejQ2Sm54RW5oTTNMQ3dEbDVncXpSWVF0RjZHeUJHYXVxOGFMUHBzMi13bWRkX0psVm84OEQ2Qkh2VHNDeWZoNWdlTlJUWlFGNnhHdVNacGRZY1dOeWhjUmpQOS1LTk9GYkw1U29MY3pjTG4tcTVvN0VtLUFfVHdMRlZLc3dsSngxNW9FRGFGUmVrdi1XcEE2d2dqTE94RWhuT0JjRUdCMkhTNkx4TUJsTGswU09aTzBMV1djVDdRbUtXaGc2WWhMOElYb0otWkZUOHB2SlVPV25LUVYyUlVqdTRMSXRxTnduR0hxRjI2YlAzTWpwbkp2MVhNSVNZdHlvS2lPZnFpQWpxUV9oOFJWdkVPVTNOTVRyMkhfajBUazc4MFgxQUxPZ01uLXRpZ0dYQ0UtNWJUVnM5ZlFETnFLQTZiVWk0V3dGQ2JzblpqSTZ6SzJYUmVndnA4enVzSnJGdDdhaVA2LVJrMXM?oc=5",
-      "desc": "【永豐金證券】【1204台股盤後】台積電領跌重挫1080點失守4萬1！聚焦FOMC決議與AI變數，營收創高模範生鎖定【騰輝電子-KY】、【鴻海】、【事欣科】｜豐雲學堂2026 年 12 月",
-      "impactTargets": [
-        "t_2330"
-      ],
-      "primaryChain": [
-        "f_foundry",
-        "t_2330"
-      ]
-    },
-    {
       "id": "e_breaking_3",
-      "name": "⚡ 輝達風暴加速外資撤出台積電！持股比率降至...",
+      "name": "⚡ 川普參與台積電亞利桑那新廠動土典禮 傳黃...",
       "date": "12-04",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "輝達風暴加速外資撤出台積電！持股比率降至21年新低",
-      "newsSource": "鉅亨網",
-      "newsDate": "Fri, 04 Dec 2026 00:40:05 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rODBvLWp6bTJqdFh0eDZwbnBwVy1UdndmbV8zVm55X3VIbnFIQlJQQnp2cElPNXBjTWttYkticEptNmZXdllsbDgxSExPMmc?oc=5",
-      "desc": "【鉅亨網】輝達風暴加速外資撤出台積電！持股比率降至21年新低",
+      "newsTitle": "川普參與台積電亞利桑那新廠動土典禮 傳黃仁勳將缺席",
+      "newsSource": "自由財經",
+      "newsDate": "Fri, 04 Dec 2026 13:42:04 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55Q29qc3FqckpqQ1JXdUtKNXYzUzYzcXpuWkFLQWs2SUExc3UwbFRJSGJ4cXJ2aWJyVkpyc3hnX25iRkxDSlNKMjMyT2FoUktQRHcyc3JFclFKaXNTSlNr0gFkQVVfeXFMTXU0aVc3QjV4eDRYN0xpYS16YkJnWXltd3c3bUdYc3VsbFpUQnpoS3M1UUtDUmJzMUNXaXJDa0NfV01Pa0lyZldDaFBRcV9UcTFYYTE2aWp4TFZxOWJEY1VweDBFbQ?oc=5",
+      "desc": "【自由財經】川普參與台積電亞利桑那新廠動土典禮 傳黃仁勳將缺席",
       "impactTargets": [
         "t_2330"
       ],
@@ -397,15 +397,15 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 輝達事件連累 全球投資人加速拋售台積電",
+      "name": "⚡ 台積電再加碼千億美元！魏哲家：亞利桑那總...",
       "date": "12-04",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "輝達事件連累 全球投資人加速拋售台積電",
-      "newsSource": "自由財經",
-      "newsDate": "Fri, 04 Dec 2026 02:18:29 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hVWp4bzg5a1dhU05mbnp0Y2E1c1VNbm15V2dFdUQzZG84SDNQM096VU1xbjJXcW4wRGFZUFVkREtQMWF1TWlYN0FuQ1R5a2l3MjNOZndpYnRRZDlWRGJV0gFkQVVfeXFMTlU4Z3B5S0hrcXZNcUhNYjBOUGRacnZEQ2NnTF8tVTVBWW5YcTcxQ1pZRGZwV1lrLUhKNnZfbVpxWmRXMEx5bTd1bzFWZzc1d0lCX2FTbER6Y29xaTRVYUg4VmU3Zg?oc=5",
-      "desc": "【自由財經】輝達事件連累 全球投資人加速拋售台積電",
+      "newsTitle": "台積電再加碼千億美元！魏哲家：亞利桑那總投資擴至3650億美元",
+      "newsSource": "鉅亨網",
+      "newsDate": "Fri, 04 Dec 2026 20:37:53 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vbWF2OC1HRHhEYXR1WUc2UGx2eGx5QnNmSG1ualRVYkd2cXJlR25BYWRTWFJSYnBpUFRCejNCQTVuWmNaU21TS0NVY0htVGs?oc=5",
+      "desc": "【鉅亨網】台積電再加碼千億美元！魏哲家：亞利桑那總投資擴至3650億美元",
       "impactTargets": [
         "t_2330"
       ],
@@ -619,14 +619,14 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3738.2,
+      "price": 3820.1,
       "currency": "美元",
-      "change_pct": 1.98,
+      "change_pct": 4.21,
       "gold_units": {
-        "oz_usd": 3738.2,
-        "gram_twd": 3969.7,
-        "qian_twd": 14886,
-        "usdtwd": 33.03
+        "oz_usd": 3820.1,
+        "gram_twd": 4057.9,
+        "qian_twd": 15217,
+        "usdtwd": 33.04
       }
     },
     {
@@ -638,9 +638,9 @@
       "score": 100,
       "color": "#38bdf8",
       "summary": "高度權重於 Google、Tesla、NVIDIA 等科技七雄，受美債殖利率、AI 資本支出與美股四巫日直接牽動。",
-      "price": 672.16,
+      "price": 654.41,
       "currency": "美元",
-      "change_pct": 6.03
+      "change_pct": 0.53
     },
     {
       "id": "t_voo",
@@ -651,9 +651,9 @@
       "score": 100,
       "color": "#60a5fa",
       "summary": "美國整體經濟與大盤風向球，均衡涵蓋科技、金融、傳產，防禦與成長並重。",
-      "price": 679.48,
+      "price": 669.37,
       "currency": "美元",
-      "change_pct": 3.13
+      "change_pct": -0.06
     },
     {
       "id": "t_googl",
@@ -664,9 +664,9 @@
       "score": 100,
       "color": "#f97316",
       "summary": "AI 搜尋、YouTube 廣告、Google Cloud 以及自研 TPU 算力生態，直接向外牽動台灣代工與散熱鏈。",
-      "price": 291.71,
+      "price": 285.39,
       "currency": "美元",
-      "change_pct": 6.81
+      "change_pct": 3.79
     },
     {
       "id": "t_tsla",
@@ -677,9 +677,9 @@
       "score": 100,
       "color": "#ef4444",
       "summary": "交車數據、FSD 自動駕駛商業化進度、Dojo 算力中心與能源儲能 Megapack 成長動能。",
-      "price": 424.76,
+      "price": 410.65,
       "currency": "美元",
-      "change_pct": 11.74
+      "change_pct": 2.66
     },
     {
       "id": "t_spacex",
