@@ -1,10 +1,48 @@
 {
-  "updatedAt": "2026-12-05 22:12",
+  "updatedAt": "2026-12-06 03:44",
   "events": [
     {
       "id": "e_breaking_1",
+      "name": "⚡ 影／不只帶走金鏟子！白宮曝光川普獲台積電...",
+      "date": "12-06",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "影／不只帶走金鏟子！白宮曝光川普獲台積電贈「金光晶圓片」",
+      "newsSource": "UDN",
+      "newsDate": "Sun, 06 Dec 2026 00:28:40 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BMzRQa0lqTDZhdVZqY2V3MHpWdVIwNUpSRmtRLUR5VElaMVpGSDhRcmxjc1BPd1RTRGJfbjJuQVZUaEV3ejJ4czNRYzNsQXhL0gFWQVVfeXFMUFhRQ0Nud1hKeGc2NmJWMjU1ZjZhZ1pDUl85bkFiajdpUEU4TjdtVHVyazh4WXZ3S3Y4TV9aWjRCSVFZbWZPMV90RXdmMmVrNE45Y1kyZ2c?oc=5",
+      "desc": "【UDN】影／不只帶走金鏟子！白宮曝光川普獲台積電贈「金光晶圓片」",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_2",
+      "name": "⚡ 台積電低碳電力新布局 點火CCS產業鏈",
+      "date": "12-06",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "台積電低碳電力新布局 點火CCS產業鏈",
+      "newsSource": "自由財經",
+      "newsDate": "Sun, 06 Dec 2026 02:00:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WLUVhQ0xiZjEyQWpmZ29oWk13UENsTU9kM3NKSGUtMG91YlBhZ3BqUndmTUdIanFXVGFBWllpZEgzY1JaVUNaTV9QZmZwSm9tTFFfY0c1Zld3ZjN0eEZj0gFkQVVfeXFMTkVsUkZvSUxlYjlnTllzWnQ4OG1URFdwMXJWdDNJN1Z6bWZ2Yk9zZ1JvcTU3TWZOUzFtLXdldlZuYk8yWF9QMVVTaE5VRDlwaDFLSTcyMEhUX01TZTlndHhjeGoxRg?oc=5",
+      "desc": "【自由財經】台積電低碳電力新布局 點火CCS產業鏈",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_3",
       "name": "⚡ 愛不釋手! 台積電AZ廠動土 川普帶走\"...",
-      "date": "12-05",
+      "date": "12-06",
       "category": "突發半導體",
       "isBreaking": true,
       "newsTitle": "愛不釋手! 台積電AZ廠動土 川普帶走\"金鏟子\"上專機",
@@ -21,54 +59,16 @@
       ]
     },
     {
-      "id": "e_breaking_2",
-      "name": "⚡ 台積電美國新廠動工 川普喊投資加碼到4,...",
-      "date": "12-05",
-      "category": "突發半導體",
-      "isBreaking": true,
-      "newsTitle": "台積電美國新廠動工 川普喊投資加碼到4,000億美元",
-      "newsSource": "經濟日報",
-      "newsDate": "Sat, 05 Dec 2026 18:38:26 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50d25rN2p0NUczSmJzRUs4WUlXYkQ0T09NcENERm9MbEFON3JINTlKQmRVVEZybHJ0NTFoaHlzTnlpWVNtY1JDak55eThfV3hybVFFTXRpcUtid9IBX0FVX3lxTE1VcEgtSS1RMENNZXVKblA3R1BLdENJcWxkT0g5cXNnR0c5dkFPSG9jdFRYWEJpUm13Y0hYeHRCV1l3OEpZT1V1ekxiTld6b1dwMWhGMTRTczNBd2dCblR3?oc=5",
-      "desc": "【經濟日報】台積電美國新廠動工 川普喊投資加碼到4,000億美元",
-      "impactTargets": [
-        "t_2330"
-      ],
-      "primaryChain": [
-        "f_foundry",
-        "t_2330"
-      ]
-    },
-    {
-      "id": "e_breaking_3",
-      "name": "⚡ 台積電亞利桑那廠僅佔產量10％ 美半導體...",
-      "date": "12-05",
-      "category": "突發半導體",
-      "isBreaking": true,
-      "newsTitle": "台積電亞利桑那廠僅佔產量10％ 美半導體供應仍依賴台灣",
-      "newsSource": "自由財經",
-      "newsDate": "Sat, 05 Dec 2026 14:26:06 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ScGZRZ3diY2VQajdqTDBnUUVlYTQ0ZWtQU21vMlZsbUhMZklZSTR2dFd6NmF3ZjVfUGpHUGRkeW9GUDlNTll5emJhMF8zNGRVc01yZnJZRlFGUmJ2eEVn0gFkQVVfeXFMTzJNX1o2WTlmT1hHNWs0QmtRaWF1ZGplVld2NnVhNWZHVVpfT3VIQ09QcHdOZENfaFNLNXIxVVdBLW41eHh2SmMwbnI0WDNYaEpGdVJZU0FBSTkwaEFYX0thOGpnUA?oc=5",
-      "desc": "【自由財經】台積電亞利桑那廠僅佔產量10％ 美半導體供應仍依賴台灣",
-      "impactTargets": [
-        "t_2330"
-      ],
-      "primaryChain": [
-        "f_foundry",
-        "t_2330"
-      ]
-    },
-    {
       "id": "e_breaking_4",
-      "name": "⚡ 川普、魏哲家、黃仁勳同台在即？台積電美國...",
-      "date": "12-05",
+      "name": "⚡ 美學者分析：川普卸任前台積電投資不會減少...",
+      "date": "12-06",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "川普、魏哲家、黃仁勳同台在即？台積電美國擴廠動土，黃仁勳現身與否成最大看點｜豐雲學堂2026 年 12 月",
-      "newsSource": "永豐金證券",
-      "newsDate": "Fri, 04 Dec 2026 11:37:09 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPekNVMWFpZGVfY3N1dmwweW5GZmxZQW9nMnBoZEFMTkRmaDd6RXRSWlVabko5NkRxVkpiT0FhWmNBSUNHWHJva0hybFFQdHppdGFzcmo4dHcxa1I1QU1ickptS1lDbXRSOUFWQzFtUkRTa0VwVTV4ZVBvZzJGOXZrTkNBNFlOODQ1eDcxTVVvQ1VNcDdGUjlyRkxoRkpxaHNPX2ZyMThVTXVkOHNrN1ZKNzM5V0tqRXQ2UWt1Qy1JTXMzUVpnS0pMakZRaEZORGJUYlpkc0FJMEJTN2Q1US1Jcy1fYkhRM0pjNmY2TkZoRktlZ2xoZlpuOUsyazNnM3lkaHFTNEpDOVRqQUlXYVcyUVJHaEk4NHlUb1lOdm85ODRfZjlVNWJMWlZRRU83YjlWNUtLeWFSV1dFNGtDU3Z2UmFxUDdQLVQtS2tocDlvRC1MRDJUV3Q1NW1vT2l6SGJreE1uYlNfVkl3YlQyR29OVGhhT2FtN3BxS1JJQjhKelk1MlRrQ2pNUHVwWGE1cXZiNjJoZlVPS0t3YXB6NGtVcGlsVVhLcXNFVW5Pak14MnpTSHNRMUI4akRmR2hJQkVsczNyRjZwejdXcDhlZTVQMEtodl8tU2QyX0xoclVSSkdmYmVrc2NacjFvbzZBanUyWnV2YTV5WXhXeWc2MlY0RFNoWFlEVVRpQUVnbFJR?oc=5",
-      "desc": "【永豐金證券】川普、魏哲家、黃仁勳同台在即？台積電美國擴廠動土，黃仁勳現身與否成最大看點｜豐雲學堂2026 年 12 月",
+      "newsTitle": "美學者分析：川普卸任前台積電投資不會減少美對台灣半導體依賴| 國際",
+      "newsSource": "中央社 CNA",
+      "newsDate": "Sun, 06 Dec 2026 01:39:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44SHByXy0xUWRXY1R2QkZzTFl0eEJVcXQxWUVTaUQyUko5eVplV09HTEJlR09tUlJzcmV6VzF5VWlMdnNtbG9KMUd3M3JfY0ptYW5rTFBFNGxXU0owaXFn?oc=5",
+      "desc": "【中央社 CNA】美學者分析：川普卸任前台積電投資不會減少美對台灣半導體依賴| 國際",
       "impactTargets": [
         "t_2330"
       ],
