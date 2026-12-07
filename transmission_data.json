@@ -1,8 +1,27 @@
 {
-  "updatedAt": "2026-12-07 03:05",
+  "updatedAt": "2026-12-07 14:50",
   "events": [
     {
       "id": "e_breaking_1",
+      "name": "⚡ 台積電赴美設廠恐掏空台灣？美智庫提議美軍...",
+      "date": "12-07",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "台積電赴美設廠恐掏空台灣？美智庫提議美軍退至第二島鏈 日學者示警：川普只在乎半導體",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Mon, 07 Dec 2026 06:50:54 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMipwRBVV95cUxOS3dRUHdKVy1raC1XY1NNbFgwZTRiX3dyUHB1UGtTcjhZVml5dC1GejA3RHlwZUlUR04yLVprQV9PNVAtV3NCRzB2elpsdTMxWlpqVkMwTWtGdTBHWFFkVXFJSUJIUkFaV01MNlNpcG1xdzBnU2pkelMwU2FjRkZ5Q3N6SHd6OU96QTF1dmVkWG5DSWlpU0lpdjFnaUtGUURjWEgwSkJwV0tDd05uSHN1M25mMXJNUVlSVEVKWGZjZmh0ZFFBVFlxdnk2YXR5OENHeUw1NDhHa2FmOE52VEgtQ2dkSHdBdmhsZmcyQW1nT1hJQ0ZMbHFkdzZLT09qX3FqUmxNelFWVU95S1JldjFUYXNEZE1zc0JZVUI2NUg1akVMd3IteGdjOE15enFqUS1rX3REMi1UcDVVVHFtNjZ2LS1fVXdFRk9sZzljMFJzd3o0UW5qTUk0b1JxVVNsdjBTYUhWU0haWEJzY2tFbEsxLWo3aHY3WF9uWXk1XzI5YmFXcWJiS1ZPVVFmaVh0cGVwUmpiR3BfY3pMQ0N1Q3owcGcwNUl3NU16XzF5YkxmQ29VOUdlTmFjSEdjcG1lQnZEX2FiazBkRlZ4YkctNWprYWVSclZFMGs0V09TNktZOE5rSjFXVjFZT2c2SjN2STBSZ2RBekFVdnlDTEY0QnEtYU84VloxcHo3a1VsME15Q3pCcHl3bmZfWUFfQkFXX2lWQk5PV3NHUQ?oc=5",
+      "desc": "【Yahoo股市】台積電赴美設廠恐掏空台灣？美智庫提議美軍退至第二島鏈 日學者示警：川普只在乎半導體",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_2",
       "name": "⚡ 【1207台股盤前】台積電領跌重挫108...",
       "date": "12-07",
       "category": "突發半導體",
@@ -21,60 +40,41 @@
       ]
     },
     {
-      "id": "e_breaking_2",
-      "name": "⚡ 台積電本週發股息大紅包！每張配7000元...",
-      "date": "12-07",
-      "category": "突發半導體",
-      "isBreaking": true,
-      "newsTitle": "台積電本週發股息大紅包！每張配7000元 挑戰第24度當日填息",
-      "newsSource": "Yahoo股市",
-      "newsDate": "Sun, 06 Dec 2026 10:10:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQbERJeno5NkZOSDdIaGRTR2RyM0ZYel9KOEsyUmF1TmdQd0s4ZDVhQVBCN1ZoeWQyRl9LaW1XOUZlZS11ZGxiUE16eWxUZnlXd2dQN0RrOWdMc1N0TVlnbHh1RW9PYkpFV2NNcjY4bnJhNnliZ1dzVmEwUWhUYms2aVUtUFgyMmxCSEIxNHIydE9MN3JGSGtTaEcwd2FBekotNFE2M3hRMzZ2bDl5XzROSlI0SXNreGtOcHV0ZFBmSEZIODZ2OEMwRElaSEZpcFd2UlR6ZDgyYThuLW1ONUVSUjg0QW9NZVVVbVNZMFB2MkRRVTdPS1lMQXJtTW5IN1RNOU1tQy1VQ0JnX2o2ZmszQXRUeFJjX2tDU3lEbEp6LUVNd3JaWXU1RnE1UXhfLXp3dVJkcjBFeXNQbkZTX21qTjhPZHBpb3VobnpwbkdpejIzbVBISzdsdjlxWFI5aW9VTlJraVk3ZUp2RWhCWElGbjVoT0xkMTUzT0E?oc=5",
-      "desc": "【Yahoo股市】台積電本週發股息大紅包！每張配7000元 挑戰第24度當日填息",
-      "impactTargets": [
-        "t_2330"
-      ],
-      "primaryChain": [
-        "f_foundry",
-        "t_2330"
-      ]
-    },
-    {
       "id": "e_breaking_3",
-      "name": "⚡ 台積電董座：設備供應商交貨速度仍跟不上需求",
+      "name": "⚡ AI機器人熱潮不減！ 輝達.特斯拉皆看好",
       "date": "12-07",
-      "category": "突發半導體",
+      "category": "突發自駕",
       "isBreaking": true,
-      "newsTitle": "台積電董座：設備供應商交貨速度仍跟不上需求",
-      "newsSource": "台視全球資訊網",
-      "newsDate": "Mon, 07 Dec 2026 02:06:10 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdXVVR09VYWstV0NiT1lHaHpPcGFuZ1E2eHlsN0FXZTZ2d3pSenRhZmNCVHgwVnFXX1Z3RmhnZ1d3RWRacG96ZWR1bEN2ck5mZjFDQkFZcFV0Y08tMndJZEpfdThrTnRhWjVQczFMb0F4Q0s0eUZWWmo5TUQ2TzFESlpiZkxqSF9IZFZyM25lY1lzZw?oc=5",
-      "desc": "【台視全球資訊網】台積電董座：設備供應商交貨速度仍跟不上需求",
+      "newsTitle": "AI機器人熱潮不減！ 輝達.特斯拉皆看好",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Mon, 07 Dec 2026 09:28:28 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQNnNfcWI4TnIzVHQ5UktEaUI5Ukl0VmxTSklMRWFVeklfbjhBbXVHaVRVcW9rNWE2XzF3bmlzNjdfMW4tN0pobmlJR2RDQnFGbW5ZVkFJVkhpUzZuT1hQNDhWeGZFVDlzUWZsV29LYmlDYnZMbnBEZkpIajUzdVprTWFCR3VBSU1Hcy1SeEcwTmlFWkhONEp4Z0dwYUNGendfZjlUek1XcnBFNUZtM1llQUkwUGVfLXRpTkVINmZjOC12VGgwVlpzVUxVV21hSGZRZjZIWnBlTmczMkpwZjZtc3pvVmhNRlhrMy1Wa0FJSmt3aHQ5UmNGdlJwNllBODM1bEo1aUNCazNtRjBfeDgxUTJqamc?oc=5",
+      "desc": "【Yahoo股市】AI機器人熱潮不減！ 輝達.特斯拉皆看好",
       "impactTargets": [
-        "t_2330"
+        "t_tsla"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_ev_auto",
+        "t_tsla"
       ]
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 【台積電外移是「棄台」前奏？ 日學者：川...",
+      "name": "⚡ 馬斯克信心喊話：我們還有充裕的時間！淡化...",
       "date": "12-07",
-      "category": "突發半導體",
+      "category": "突發自駕",
       "isBreaking": true,
-      "newsTitle": "【台積電外移是「棄台」前奏？ 日學者：川普眼中只有半導體】\n在川普眼裡，台灣的價值就只有半導體產業...  （#01J）",
-      "newsSource": "Facebook",
-      "newsDate": "Mon, 07 Dec 2026 03:00:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMizwRBVV95cUxQbFN6SGRXenc3clRENndGdlhoRmtDS25YV0VMYkNNUGZBSU9RVUFfOEJqYXVLdGtzZEtxbnVtaFpZWWJhaHc4OXo4YTNSd1ZWUFM0QzFRMHMtUldsdGlsUk1XOC1OVTJxQkVPUU5xWEI2V3NxSmphcGhkaXNfanJ1WWdLX1ZhSHZ5Mmkxak5NZjR4QVk3T1hGQnZNOV8tajFaRzhiV2NYOFVMVmtJN2cwOXRZOXZTbEVVd1NpTXZnS2NOS3VLelFoZnZVM09EZ2E3RzVpLTBCMi1KNldFNVZsVlBhQXJjdHNDbGtCc2xYREl2NGVCaGJLZ2E5ejB1SVBRZ05VOWtoWVUzcUpLdXVSU0JKSElBSmRGaEVMUXVlODh1bk5aRDhuUmdMX2VrdFgwQW55ZEdNUlBQbTJTU1lBbzkydWZyZWFsNUNVNXFnLVpSV19RRnh4aGNMLXpLVE0tbnNpWHlXcEZ2Z3FNaDhlZTlmV3I0QmUtSWtreXgtUnA3RHVWT2xqVjIxZElIaGR4NGFseV9talpzamhwWW5idDJmWEZpRTA1TjNzd0d1OS1lUWM5aHd4ZWxlUmU5LVIzMmVnbmNNb0NoT2NtQ1Y0SV9aLThXREphc0pMREotYm9VRV9id1lvRGpqYXBpUkZ6b200YWdIOGVFTXZwWi1KYkgwMHJvNGRjMy1aZmxDY3ZfWUNCa2VpZE1FRTRNb2RDa0stcmtoVkFtNkpNR1E2NVhrbVZMUWNfdG54b2oxdkhPN1RuN295aWV1MU5iblk?oc=5",
-      "desc": "【Facebook】【台積電外移是「棄台」前奏？ 日學者：川普眼中只有半導體】\n在川普眼裡，台灣的價值就只有半導體產業...  （#01J）",
+      "newsTitle": "馬斯克信心喊話：我們還有充裕的時間！淡化 AI 破解威脅，長期依舊看好 BTC",
+      "newsSource": "區塊客",
+      "newsDate": "Mon, 07 Dec 2026 08:26:47 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd1Z3a1ZQMzdHNGpacHNGOEF3UklCb1loY2NYZl96aHdKTWgwY094c0dsSnQtbllFZ1Q2UXF1cjBnN0w4WUlBcF81ZFJNTHRqSkhpOHpPaW1wY1laaVM1UnJtWmpfV2lqV19WNG5mS2VUMXNCcnhxUnRyQzBtUWtLZnRVWW1IdVJaTFA1bnFjM1R5UV9xMUhzekpuV1Y4Y2hSejR3?oc=5",
+      "desc": "【區塊客】馬斯克信心喊話：我們還有充裕的時間！淡化 AI 破解威脅，長期依舊看好 BTC",
       "impactTargets": [
-        "t_2330"
+        "t_tsla"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_ev_auto",
+        "t_tsla"
       ]
     },
     {
@@ -282,14 +282,14 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3794.5,
+      "price": 3788.2,
       "currency": "美元",
-      "change_pct": 4.6,
+      "change_pct": 2.95,
       "gold_units": {
-        "oz_usd": 3794.5,
-        "gram_twd": 4025.9,
-        "qian_twd": 15097,
-        "usdtwd": 33.0
+        "oz_usd": 3788.2,
+        "gram_twd": 4014.3,
+        "qian_twd": 15054,
+        "usdtwd": 32.96
       }
     },
     {
@@ -301,9 +301,9 @@
       "score": 100,
       "color": "#38bdf8",
       "summary": "高度權重於 Google、Tesla、NVIDIA 等科技七雄，受美債殖利率、AI 資本支出與美股四巫日直接牽動。",
-      "price": 654.41,
+      "price": 645.56,
       "currency": "美元",
-      "change_pct": 0.53
+      "change_pct": -1.91
     },
     {
       "id": "t_voo",
@@ -314,9 +314,9 @@
       "score": 100,
       "color": "#60a5fa",
       "summary": "美國整體經濟與大盤風向球，均衡涵蓋科技、金融、傳產，防禦與成長並重。",
-      "price": 669.37,
+      "price": 665.05,
       "currency": "美元",
-      "change_pct": -0.06
+      "change_pct": -1.16
     },
     {
       "id": "t_googl",
@@ -327,9 +327,9 @@
       "score": 100,
       "color": "#f97316",
       "summary": "AI 搜尋、YouTube 廣告、Google Cloud 以及自研 TPU 算力生態，直接向外牽動台灣代工與散熱鏈。",
-      "price": 285.39,
+      "price": 288.615,
       "currency": "美元",
-      "change_pct": 3.79
+      "change_pct": -2.22
     },
     {
       "id": "t_tsla",
@@ -340,9 +340,9 @@
       "score": 100,
       "color": "#ef4444",
       "summary": "交車數據、FSD 自動駕駛商業化進度、Dojo 算力中心與能源儲能 Megapack 成長動能。",
-      "price": 410.65,
+      "price": 363.85,
       "currency": "美元",
-      "change_pct": 2.66
+      "change_pct": -12.06
     },
     {
       "id": "t_spacex",
@@ -366,9 +366,9 @@
       "score": 100,
       "color": "#f59e0b",
       "summary": "全球先進製程獨家王者，吃下 Google TPU、蘋果、輝達、超微訂單，為台股 0050 與 00935 第一大靈魂標的。",
-      "price": 2180.0,
+      "price": 2140.0,
       "currency": "台幣",
-      "change_pct": -4.39
+      "change_pct": -6.14
     },
     {
       "id": "t_2308",
@@ -379,9 +379,9 @@
       "score": 100,
       "color": "#10b981",
       "summary": "通吃 AI 伺服器 DC/DC 電源架構、液冷散熱系統、電動車驅動馬達與 SpaceX 星鏈衛星電源零組件。",
-      "price": 1085.0,
+      "price": 1080.0,
       "currency": "台幣",
-      "change_pct": -6.87
+      "change_pct": -7.3
     },
     {
       "id": "t_0050",
@@ -392,9 +392,9 @@
       "score": 100,
       "color": "#3b82f6",
       "summary": "台灣市值前五十大企業集合，台積電權重突破五成，與外資進出台股脈動亦步亦趨。",
-      "price": 92.7,
+      "price": 91.65,
       "currency": "台幣",
-      "change_pct": -5.31
+      "change_pct": -6.38
     },
     {
       "id": "t_00935",
@@ -405,9 +405,9 @@
       "score": 100,
       "color": "#8b5cf6",
       "summary": "聚焦研發費用佔比高、專利實力強的台股創新高科技黑馬，具備強大進攻彈性。",
-      "price": 45.66,
+      "price": 45.2,
       "currency": "台幣",
-      "change_pct": -6.91
+      "change_pct": -7.85
     },
     {
       "id": "t_1101",
@@ -418,9 +418,9 @@
       "score": 100,
       "color": "#14b8a6",
       "summary": "從傳統水泥龍頭積極轉型為能元科技三元鋰電池、儲能電廠、歐洲低碳建材供應商，高度受碳費政策牽動。",
-      "price": 24.45,
+      "price": 24.35,
       "currency": "台幣",
-      "change_pct": -3.36
+      "change_pct": -3.75
     },
     {
       "id": "t_bank_sp",
@@ -431,9 +431,9 @@
       "score": 100,
       "color": "#06b6d4",
       "summary": "百年企金外匯老字號，資產品質優異、受美台利差與台商跨國貿易金流帶動，具備穩健股利保護。",
-      "price": 50.0,
+      "price": 50.9,
       "currency": "台幣",
-      "change_pct": 0.1
+      "change_pct": 1.9
     },
     {
       "id": "t_bank_sinopac",
@@ -444,9 +444,9 @@
       "score": 100,
       "color": "#ec4899",
       "summary": "大戶投證券數位市佔高、太陽能電廠融資龍頭，兼具台股量能收益與降息週期配息亮點。",
-      "price": 37.5,
+      "price": 38.95,
       "currency": "台幣",
-      "change_pct": 1.35
+      "change_pct": 5.27
     }
   ],
   "links": [
@@ -464,15 +464,15 @@
     },
     {
       "source": "e_breaking_3",
-      "target": "f_foundry",
+      "target": "f_ev_auto",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發自駕"
     },
     {
       "source": "e_breaking_4",
-      "target": "f_foundry",
+      "target": "f_ev_auto",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發自駕"
     },
     {
       "source": "e_fomc",
