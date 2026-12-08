@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08 04:03",
+  "updatedAt": "2026-12-08 16:20",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 台積電在內！半導體產業崩盤 外媒點名「這...",
+      "name": "⚡ 傳台積電、鴻海大量員工遭資遣？ 經濟部回應了",
       "date": "12-08",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電在內！半導體產業崩盤 外媒點名「這3檔贏家」反而值得買進",
-      "newsSource": "自由財經",
-      "newsDate": "Wed, 02 Dec 2026 05:43:55 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5SGZsX28wSXNDUDl5UnBlQTJ6Qms3YnlIYlhTbjM5OFl5TjJyYVdBLXJndFY4X053OFVuOUhhVGlfdEI3OE1CMWYzeXo1RVk4YWNLTVhmbG8tYWFqUHdB0gFkQVVfeXFMUHpHNC1pa2ZVVElZZ2RSWGQ3aDRjXzUtQXU2ckNHYklQMFV4LUpyVU5pbHhrSjNCNGtTRWQySlllWmFBczlKaXdkZHI0MnQtcHVwcDZMQXpsRi1PVUR5dGVUNjl3TQ?oc=5",
-      "desc": "【自由財經】台積電在內！半導體產業崩盤 外媒點名「這3檔贏家」反而值得買進",
+      "newsTitle": "傳台積電、鴻海大量員工遭資遣？ 經濟部回應了",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Tue, 08 Dec 2026 09:26:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNRk9vYmNCMzRzMmJjTW9MZjBvb0Y2akhKSE5wYXNjSUx4bTN2dXFwMzZ3Sm1HQnltS2JKcUs1VVRjRmxJRG1ZVE93ZUZreXMxeHFvZFZTWjhHU0ZXMmZXVEtHMTljN1Utb0N3Wnk3aXczX0hSbThyWUtDMm1JTTFXeVA5OUZVS1U4b1hpaTRPMG1mOENMdGUtYVdMeFdNSTluZGlGNkEwZEtDY3NtVjRDU1pCX3F6SmNFRnlWXzd6dWNaeWxLX1p5V0RJZVlDWVl5TzdyVWZwWHJpcE5IZ0tSWWctQlg3YXNuTnVsd0xacUNJRXItNTh2ckl4bzVXSTZtcl9vOW9Ybm1vN3otSVFPYlZTc3B0THRyNWJRVVNnRGNHX0JGWHAwUE9nN2pRMEdwbnNWTFR6ZmN6RmlUUG14X1Bn?oc=5",
+      "desc": "【Yahoo股市】傳台積電、鴻海大量員工遭資遣？ 經濟部回應了",
       "impactTargets": [
         "t_2330"
       ],
@@ -22,34 +22,34 @@
     },
     {
       "id": "e_breaking_2",
-      "name": "⚡ 台積電點名三大設備商交貨吃緊！00941...",
+      "name": "⚡ 台達電（2308）做什麼？營收創歷史新高...",
       "date": "12-08",
-      "category": "突發半導體",
+      "category": "突發基建",
       "isBreaking": true,
-      "newsTitle": "台積電點名三大設備商交貨吃緊！00941全數持有 搶搭AI擴產商機",
-      "newsSource": "UDN",
-      "newsDate": "Tue, 08 Dec 2026 03:13:46 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91c29SVGh2M0QzeFltaDJ2RHRsUDJZbEk5NTNYMVMyemxEbzF5VVQ5QWlxNXM5NTNoaWFXTU1qcFZ1OXVtanJ2MDIwU2tRLUg3S1hV0gFYQVVfeXFMTTBIMGd6b3gydGhwT09uRENjeE5mWEZrNV9LM1IwUzRKZlRsNmF5VjJrMHRoZDY5WlkwWUs1WnI1b0htREFXZlVfWUlfMDhYYW9ueTFBdzJxdg?oc=5",
-      "desc": "【UDN】台積電點名三大設備商交貨吃緊！00941全數持有 搶搭AI擴產商機",
+      "newsTitle": "台達電（2308）做什麼？營收創歷史新高，股價卻重挫跌停？從電源龍頭到 AI 資料中心布局一次看｜股市話題",
+      "newsSource": "永豐金證券",
+      "newsDate": "Mon, 07 Dec 2026 07:51:19 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxQOUQ3M19oTVZQV1FGdl9JdFRCcFgweGYtcjQ2bUI4akQwNVpYdTRjR3BMOV9ZTlAyaHFEVTl2RV9RUVdsMFN1XzFwVHZHdUtHczJzdk5UWmJHX1dyWXV2YUV6My0zdjNxcU1YVkM4NnFZX1MyVkpPNzVjb216WVBFSTYtc3BvOG1oVURVTDMyd290dzg2ZXljYlFUdHpnTExCd0hiNXlPRXUyZ2F5eGVaSkl2c3Z0d240d096X0JPWGRBOEpUM0UyblBRbUFIeE1pYUJVSXg5MWxGY2F2RFlMVFdMSFhjNXVGZVZZdG9meENCR0daaVdJTXhSZG5oWVozRTVaQWRwUmZTakF0LWxBNC03ZU9iQlhrMmF6cWxjXzViRHY5cnk1YWtJSktKeTJ5THFrcmc5VWEwLURXN0dOeE9haXFvbERoTy0xZHFabUplWUY4cXJkOUExaXJibEVqejBQbE1mX3dzalJQdHFlbm51b00teHJWWC13WUNVNk10Y00yS2MyeXNjMDNlUXlJLUFGVFdUWUt5ZFFQUjg0YW5hMGowMGtrcVo1TUZzWlZJNHJMOHBrcVBKSk9DV2ZZZkt6XzBTRng4dXNNUk9hVnFwSGExUjUxVHB0dWpPMTIwMndBeV85czFFdlNGYlBReDZtTWlnakZpV1cxWTFNLWJyTnZGbFBDd1pJRFhsMk9PT2NOTUxoX083V1g0MExTTi1hakcyNmx1QURsSkNCSmNBUk41R0tOaHJGSl9RZXo0ejZIVVhXOWwzSVVraEpKb0I4R0JyLVZIeFFISjNnQ3dFYlA?oc=5",
+      "desc": "【永豐金證券】台達電（2308）做什麼？營收創歷史新高，股價卻重挫跌停？從電源龍頭到 AI 資料中心布局一次看｜股市話題",
       "impactTargets": [
-        "t_2330"
+        "t_2308"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_server_power",
+        "t_2308"
       ]
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 美股收盤》全收黑！輝達重挫5.72％ 台...",
+      "name": "⚡ 台日攜手「晶」進！台積電2030年在地採...",
       "date": "12-08",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "美股收盤》全收黑！輝達重挫5.72％ 台積電ADR跌4.91％",
-      "newsSource": "自由財經",
-      "newsDate": "Mon, 07 Dec 2026 22:41:59 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zMVZrY3hTYUlibnpDLTRLU1BCQVMtNHIwa1NNejhIMEJOeGc4dnA5aHhuZWRWZzdfY0hZSUJnblZpdlY1VXBHRlU4d3lYMWdtVWY2bFIwcWFkSVpQUnFB0gFkQVVfeXFMTnlGaW45R3B1R2VUZlgyTDdlLXNLR3h5QmQ3LUlrTjZKRzFDbXJXQTBZZkp6U191bDU3Y3RZNkF4RUJ5S0hsYW1uSzEtR1hnS2RMdC1ib2pXdXdyZWgtVlktSnVZdg?oc=5",
-      "desc": "【自由財經】美股收盤》全收黑！輝達重挫5.72％ 台積電ADR跌4.91％",
+      "newsTitle": "台日攜手「晶」進！台積電2030年在地採購拚6成 日系半導體廠擴大來台投資",
+      "newsSource": "鉅亨網",
+      "newsDate": "Tue, 08 Dec 2026 13:13:41 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlN3F4cUdObzFjRXJZRkxYSi1iNmRCbmFvZVVXX3F3aWVSUG9PMTdpakNiVGc1cnhlbktjb0JaUUpMbEp0Y2hZRUpQR2FpTVk?oc=5",
+      "desc": "【鉅亨網】台日攜手「晶」進！台積電2030年在地採購拚6成 日系半導體廠擴大來台投資",
       "impactTargets": [
         "t_2330"
       ],
@@ -60,15 +60,15 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 美股四大指數全數走低！與SpaceX合併...",
+      "name": "⚡ 台積電在內！半導體產業崩盤 外媒點名「這...",
       "date": "12-08",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "美股四大指數全數走低！與SpaceX合併案告吹「特斯拉崩12%」 輝達續挫8%、台積電ADR跌5%",
-      "newsSource": "Yahoo股市",
-      "newsDate": "Mon, 07 Dec 2026 14:53:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxPQjFuaEJqcVJybEc4WXktOG40aXUwVnJ5MjNBeDVhSWJneVk0MlRZNnNDQmxMQjR6UmQ5Z1phN01KTjczQTdSazNwRjVLV2FrLTB1U3BXbmd3MEo3MEIyLVVvT2tTc1BJT1hoWV92NlJwY2NGS3hsVTB0b0tBbUJJU25BYlRLYkk4Tmx6MUlQaVlXeVMwVDJfRk80UmhMcGpxVDdZNnVtUUgxV3BHeFc0UDhIQ1IxNC1xTUdtVmxFN0N0aV9LdnpmeGhuR1hJaHo3Z1NJR0k3VXJCZHN0aWFTWloxekxEVUYwanFGUG5fcFlZQUJmTmRLNVZZdEN5ZW9MN3ZEaTViOHRUVWpwTDBWM1pUT3BSQmdBQnl1MF8xQksteFZrVHZQdmIyVFI0YVJGYnlnUTM3MGdGUy1qa3hkMklkRVJaRy1HWTVkbWQ3UWk4R2tmWU5GUHdZY2RVZ0hIZlBOVVJ4anNUVkVseUVieDRZMERYZ2pGYlRPQ09WeU01eXNDYVBMelFDX3Y3VXB4UmtEUlFNRnY0Ul9ueXlZMXhia3gtYUJTczVJU3ktM1h4TjItY0pyOTlicnNsMVRZbWc?oc=5",
-      "desc": "【Yahoo股市】美股四大指數全數走低！與SpaceX合併案告吹「特斯拉崩12%」 輝達續挫8%、台積電ADR跌5%",
+      "newsTitle": "台積電在內！半導體產業崩盤 外媒點名「這3檔贏家」反而值得買進",
+      "newsSource": "自由財經",
+      "newsDate": "Wed, 02 Dec 2026 05:43:55 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5SGZsX28wSXNDUDl5UnBlQTJ6Qms3YnlIYlhTbjM5OFl5TjJyYVdBLXJndFY4X053OFVuOUhhVGlfdEI3OE1CMWYzeXo1RVk4YWNLTVhmbG8tYWFqUHdB0gFkQVVfeXFMUHpHNC1pa2ZVVElZZ2RSWGQ3aDRjXzUtQXU2ckNHYklQMFV4LUpyVU5pbHhrSjNCNGtTRWQySlllWmFBczlKaXdkZHI0MnQtcHVwcDZMQXpsRi1PVUR5dGVUNjl3TQ?oc=5",
+      "desc": "【自由財經】台積電在內！半導體產業崩盤 外媒點名「這3檔贏家」反而值得買進",
       "impactTargets": [
         "t_2330"
       ],
@@ -282,14 +282,14 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3814.3,
+      "price": 3800.3,
       "currency": "美元",
-      "change_pct": 3.66,
+      "change_pct": 0.78,
       "gold_units": {
-        "oz_usd": 3814.3,
-        "gram_twd": 4044.4,
-        "qian_twd": 15166,
-        "usdtwd": 32.98
+        "oz_usd": 3800.3,
+        "gram_twd": 4025.9,
+        "qian_twd": 15097,
+        "usdtwd": 32.95
       }
     },
     {
@@ -301,9 +301,9 @@
       "score": 100,
       "color": "#38bdf8",
       "summary": "高度權重於 Google、Tesla、NVIDIA 等科技七雄，受美債殖利率、AI 資本支出與美股四巫日直接牽動。",
-      "price": 644.16,
+      "price": 644.815,
       "currency": "美元",
-      "change_pct": -2.13
+      "change_pct": -3.76
     },
     {
       "id": "t_voo",
@@ -314,9 +314,9 @@
       "score": 100,
       "color": "#60a5fa",
       "summary": "美國整體經濟與大盤風向球，均衡涵蓋科技、金融、傳產，防禦與成長並重。",
-      "price": 662.89,
+      "price": 662.155,
       "currency": "美元",
-      "change_pct": -1.48
+      "change_pct": -2.53
     },
     {
       "id": "t_googl",
@@ -327,9 +327,9 @@
       "score": 100,
       "color": "#f97316",
       "summary": "AI 搜尋、YouTube 廣告、Google Cloud 以及自研 TPU 算力生態，直接向外牽動台灣代工與散熱鏈。",
-      "price": 287.75,
+      "price": 284.865,
       "currency": "美元",
-      "change_pct": -2.51
+      "change_pct": -5.04
     },
     {
       "id": "t_tsla",
@@ -340,9 +340,9 @@
       "score": 100,
       "color": "#ef4444",
       "summary": "交車數據、FSD 自動駕駛商業化進度、Dojo 算力中心與能源儲能 Megapack 成長動能。",
-      "price": 368.12,
+      "price": 355.61,
       "currency": "美元",
-      "change_pct": -11.02
+      "change_pct": -16.22
     },
     {
       "id": "t_spacex",
@@ -366,9 +366,9 @@
       "score": 100,
       "color": "#f59e0b",
       "summary": "全球先進製程獨家王者，吃下 Google TPU、蘋果、輝達、超微訂單，為台股 0050 與 00935 第一大靈魂標的。",
-      "price": 2135.0,
+      "price": 2130.0,
       "currency": "台幣",
-      "change_pct": -7.58
+      "change_pct": -7.79
     },
     {
       "id": "t_2308",
@@ -392,9 +392,9 @@
       "score": 100,
       "color": "#3b82f6",
       "summary": "台灣市值前五十大企業集合，台積電權重突破五成，與外資進出台股脈動亦步亦趨。",
-      "price": 91.65,
+      "price": 91.3,
       "currency": "台幣",
-      "change_pct": -5.81
+      "change_pct": -6.17
     },
     {
       "id": "t_00935",
@@ -405,9 +405,9 @@
       "score": 100,
       "color": "#8b5cf6",
       "summary": "聚焦研發費用佔比高、專利實力強的台股創新高科技黑馬，具備強大進攻彈性。",
-      "price": 45.44,
+      "price": 45.38,
       "currency": "台幣",
-      "change_pct": -5.06
+      "change_pct": -5.18
     },
     {
       "id": "t_1101",
@@ -418,9 +418,9 @@
       "score": 100,
       "color": "#14b8a6",
       "summary": "從傳統水泥龍頭積極轉型為能元科技三元鋰電池、儲能電廠、歐洲低碳建材供應商，高度受碳費政策牽動。",
-      "price": 24.35,
+      "price": 24.4,
       "currency": "台幣",
-      "change_pct": -2.79
+      "change_pct": -2.59
     },
     {
       "id": "t_bank_sp",
@@ -431,9 +431,9 @@
       "score": 100,
       "color": "#06b6d4",
       "summary": "百年企金外匯老字號，資產品質優異、受美台利差與台商跨國貿易金流帶動，具備穩健股利保護。",
-      "price": 51.0,
+      "price": 50.6,
       "currency": "台幣",
-      "change_pct": -0.78
+      "change_pct": -1.56
     },
     {
       "id": "t_bank_sinopac",
@@ -444,9 +444,9 @@
       "score": 100,
       "color": "#ec4899",
       "summary": "大戶投證券數位市佔高、太陽能電廠融資龍頭，兼具台股量能收益與降息週期配息亮點。",
-      "price": 37.4,
+      "price": 37.35,
       "currency": "台幣",
-      "change_pct": -1.58
+      "change_pct": -1.71
     }
   ],
   "links": [
@@ -458,9 +458,9 @@
     },
     {
       "source": "e_breaking_2",
-      "target": "f_foundry",
+      "target": "f_server_power",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發基建"
     },
     {
       "source": "e_breaking_3",
