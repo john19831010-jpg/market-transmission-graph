@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-10 06:35",
+  "updatedAt": "2026-12-10 23:49",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 快訊！台積電11月營收年增逾6成 前11...",
+      "name": "⚡ 快訊／台積電11月營收5619億元創歷史...",
       "date": "12-10",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "快訊！台積電11月營收年增逾6成 前11月衝破5兆大關",
+      "newsTitle": "快訊／台積電11月營收5619億元創歷史次高！前11月突破5兆元 除息日卻翻黑收場",
       "newsSource": "Yahoo股市",
-      "newsDate": "Thu, 10 Dec 2026 05:44:31 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNRTZJNThIRlRVdXE2SE9OUlF0VFVUTEZfaFdXR0FraGRXRW1LUC0yTGNNZk5lX2RHSkJ6a2hFU3Bia0Nlb0xROHlUOW1oNHJkWkkxNVpGZzBPeGwtbHc5QS1MRzhlU2FLUno4VlFISjVNRnZQd0gycXYxNzhENmw4a2tBdjBmVzE5M3lCZnAzMVcwbkxhRE1mSTJpWnFGZUpCcmZKdFBvNktMU3JkcllZSHRjUFdDeVpTYXNxdjgtV0lhQ0Z4TVpNNFo4YnRpSnctN0NISlZudlhmSkxIbW1EcTY0M0lfekFUNVRtNldmcmliU2FRcS1wNW9mLXlaZXNiZF9PNWZILWFwNC1RTW9pOHRrZjFrMnIyOVFYSFJjMDhiWm50VUJ3T3pWSHRLTVN0bUJXWHI2WFVuNlpzb25yNWZJZTQ5WllyNWc?oc=5",
-      "desc": "【Yahoo股市】快訊！台積電11月營收年增逾6成 前11月衝破5兆大關",
+      "newsDate": "Thu, 10 Dec 2026 05:45:20 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQLXU1cjg3TkZLTjdvSEJGQXF2SUFDaHptMmM4eldOWHNWYW1RQ1Bzem9BM3A0RTU4SmluYWF4azEtdTE4Zm5qaW5iWW44RExZRmotbWVUd2xlUEVEcXU4OEN5X0dyQU1FNEptdEQ3dEp3RnF2NTI1UElWSDdpRVpEazk0alk5bjNrd1gzMmRYRC02bkpLVEhLUWd2eG1kMHhlQ1I5eEg3OFNEUHRZWUJHdU5BQWZjSEtDMUxHUUhwdnc1YzVwWkZjV3hkcnE1ckZpdDk1OXAwUmtGNnlqbFQ3OFlZUkFKU1AzbDdUR0lhMUtHcnJFcXg1bXdfWFBFU2dqa2paYkVKemJRQmIzcDh2aUtiTjl4OFBGLTJKeFp0Q01ldmx2MlRCNmV4OE44SGdzVmdwU0JFNjVEb0Z6c0RIYTFSWkdhSkJEaHN1OVQ0T1QxWUEwdThHelZlYW91WUxIazFPdUVyb2FHS05xRFBhT21qakxiZUtwQzhiNlF0Z0dEdzN2aVhlUHh3YUdwZUU3M3cwT29ZRGJRRjEzZEs0X0c2RlNGbGNScXdSa3ZYei1GVjZES1hNZ282TlY3b2JNSDVOZ3VsTQ?oc=5",
+      "desc": "【Yahoo股市】快訊／台積電11月營收5619億元創歷史次高！前11月突破5兆元 除息日卻翻黑收場",
       "impactTargets": [
         "t_2330"
       ],
@@ -41,15 +41,15 @@
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 台積電 11 月營收 5,619 億元年...",
+      "name": "⚡ 台積電第4季營收恐落後預期 伯恩斯坦：美...",
       "date": "12-10",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電 11 月營收 5,619 億元年增 63.5%，Q4 財測已達近七成",
-      "newsSource": "鏈新聞 ABMedia",
-      "newsDate": "Thu, 10 Dec 2026 05:31:57 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sa051ZWw1YlVvSXRpZnlyYTViM25QVkM0MmNFRGZwOVNSeG1JeHVLUHZrejBwd2JUd3JZeVJRSURNR0RRa1VXeEdtRUdlMzFrS1BRc09LSkg?oc=5",
-      "desc": "【鏈新聞 ABMedia】台積電 11 月營收 5,619 億元年增 63.5%，Q4 財測已達近七成",
+      "newsTitle": "台積電第4季營收恐落後預期 伯恩斯坦：美晶片禁令衝擊出貨 | 國際焦點 | 國際",
+      "newsSource": "經濟日報",
+      "newsDate": "Thu, 10 Dec 2026 23:39:03 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdUFQdlJpS0Y1N1hoc0VLMEt6RGlJekRZZk43cnN0OWxDUElVbFRiZVBBSG12RHlIa05rRjBjMEFpaW5CSW1lQTRWaEJacjFDZUtsbVhybnVENm93MnBTcm1Db2lubkxIeEktVUt3eEVYZ3lQVWt1UzljdXNaMXlTS1U2eDI?oc=5",
+      "desc": "【經濟日報】台積電第4季營收恐落後預期 伯恩斯坦：美晶片禁令衝擊出貨 | 國際焦點 | 國際",
       "impactTargets": [
         "t_2330"
       ],
@@ -60,21 +60,21 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 台積電營收／11月逾5,619億元 創歷...",
+      "name": "⚡ 【美股盤前1209】聯準會(FOMC)即...",
       "date": "12-10",
-      "category": "突發半導體",
+      "category": "突發總經",
       "isBreaking": true,
-      "newsTitle": "台積電營收／11月逾5,619億元 創歷年同期新高 前十一月破5兆元紀錄",
-      "newsSource": "UDN",
-      "newsDate": "Thu, 10 Dec 2026 05:33:52 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43a2daaDA5Q1MyUmtjWlY3UUNpempnNzdGdzdFS25NeGFtVm1wYnRNdWlib0MwQ0VodW5vdk5Yd05JWlA4R2JKME50eGRXbUVL0gFWQVVfeXFMT014OVZBWlkwcjY5VERhdDYtZ0QwZlRPNzBBVkZCa3p6SHZwLVVpMjRpYl96STFuRWlyRDlRN0Z4d2RNdGM0X2N2VDFwT0RMY0JkWENDenc?oc=5",
-      "desc": "【UDN】台積電營收／11月逾5,619億元 創歷年同期新高 前十一月破5兆元紀錄",
+      "newsTitle": "【美股盤前1209】聯準會(FOMC)即將展開！點陣圖將成今晚重點！｜豐雲學堂 2026 年 12 月",
+      "newsSource": "永豐金證券",
+      "newsDate": "Thu, 10 Dec 2026 18:24:26 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNd25YMlQ3X2FNVG9IZFVhRkNXNmtHQWtMWUtISTNRdVRsdUZkWmVCRklEZTVydWF6aHoxX2VSc1Q2dzAwcG9ITzlETGVoSzFPUVZYYXY3MFZNencwUUczUW9NSDE0QnlCRnhBbEk5d1ViMDlMRnVndWU4VEpiU2NjQUxOWTdJaTN5VHBEMzZaSUgyc1pSeWpMNjd6aWg1Z3pabXNfS21oNmEydXEzWGUyalRmdGpILUp1NFA1UjM1WTV4RU5hcDIzeUpNbVlGZWp5TDFLNnFBUV9sTk9pRjR6NWYya3lZd3J1ckpzS0haNHZmN29RdjA0eUlUQlIyYjFDVHJZQk5sLUVUckt4S0ViR2YtcmgyUk9HbDNsY3ZUSmg5V0FmdzBmSXNzTGdIc2pwWG5VeWdaMGFMY0NZSTlocTJiZ2hxUDN1dXlIY2Vya3FwS2d5WFFYbmcxN3p5MzdqSlUxdkhWZ2lnbm9DM1d3MEZZcnhPWF9Jb2Rzb1Izbk9yMFBxcHNj?oc=5",
+      "desc": "【永豐金證券】【美股盤前1209】聯準會(FOMC)即將展開！點陣圖將成今晚重點！｜豐雲學堂 2026 年 12 月",
       "impactTargets": [
-        "t_2330"
+        "t_gold"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_rates",
+        "t_gold"
       ]
     },
     {
@@ -282,14 +282,14 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3799.6,
+      "price": 3699.3,
       "currency": "美元",
-      "change_pct": 0.39,
+      "change_pct": -2.26,
       "gold_units": {
-        "oz_usd": 3799.6,
-        "gram_twd": 4034.9,
-        "qian_twd": 15131,
-        "usdtwd": 33.03
+        "oz_usd": 3699.3,
+        "gram_twd": 3929.6,
+        "qian_twd": 14736,
+        "usdtwd": 33.04
       }
     },
     {
@@ -301,9 +301,9 @@
       "score": 100,
       "color": "#38bdf8",
       "summary": "高度權重於 Google、Tesla、NVIDIA 等科技七雄，受美債殖利率、AI 資本支出與美股四巫日直接牽動。",
-      "price": 653.69,
+      "price": 632.6,
       "currency": "美元",
-      "change_pct": -1.89
+      "change_pct": -5.89
     },
     {
       "id": "t_voo",
@@ -314,9 +314,9 @@
       "score": 100,
       "color": "#60a5fa",
       "summary": "美國整體經濟與大盤風向球，均衡涵蓋科技、金融、傳產，防禦與成長並重。",
-      "price": 666.08,
+      "price": 646.73,
       "currency": "美元",
-      "change_pct": -1.93
+      "change_pct": -4.82
     },
     {
       "id": "t_googl",
@@ -327,9 +327,9 @@
       "score": 100,
       "color": "#f97316",
       "summary": "AI 搜尋、YouTube 廣告、Google Cloud 以及自研 TPU 算力生態，直接向外牽動台灣代工與散熱鏈。",
-      "price": 282.54,
+      "price": 271.98,
       "currency": "美元",
-      "change_pct": -3.12
+      "change_pct": -6.76
     },
     {
       "id": "t_tsla",
@@ -340,9 +340,9 @@
       "score": 100,
       "color": "#ef4444",
       "summary": "交車數據、FSD 自動駕駛商業化進度、Dojo 算力中心與能源儲能 Megapack 成長動能。",
-      "price": 349.02,
+      "price": 347.87,
       "currency": "美元",
-      "change_pct": -17.8
+      "change_pct": -18.1
     },
     {
       "id": "t_spacex",
@@ -470,9 +470,9 @@
     },
     {
       "source": "e_breaking_4",
-      "target": "f_foundry",
+      "target": "f_rates",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發總經"
     },
     {
       "source": "e_fomc",
