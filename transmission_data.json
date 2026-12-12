@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11 14:09",
+  "updatedAt": "2026-12-12 07:27",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 買台積電、0050都曾賺錢！ 他「1原因...",
-      "date": "12-11",
+      "name": "⚡ 台積電（2330）配息時間表｜一年配幾次...",
+      "date": "12-12",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "買台積電、0050都曾賺錢！ 他「1原因」全賣了：不想再玩",
-      "newsSource": "Yahoo股市",
-      "newsDate": "Fri, 11 Dec 2026 10:54:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaHhqa3V4djlsZldQaUtob181d1BTYUpHSndfYUF3WTYtSklLcmw2aGEzamJNTnpEdUlXVEI4dGlfTEczbHVTLTN1dXA0RWg1clVET2Zjam94b21uN2RNM0p1LUNjdEhmQUducGxIcTRONmdMblFRRjlHRVdRSkIzVHg0Umo0ZVYzVkFwMGpKRVJCX1N4NG5vNkhTaTFGUEs1SkRjS1dBX1U2bW1PYjBOc2hXVzh6eXBMRUcwTU9hT1k1ZE1fV1QxVzBIX3B2VVhWU3FqcjZyS1hpeEtPZjJRaVpQV0RDV2llbE1SeW11Ymp3VEFKR0JWQ0hLY1JBdkJmWllEMTM4NXVZX0ticlFj?oc=5",
-      "desc": "【Yahoo股市】買台積電、0050都曾賺錢！ 他「1原因」全賣了：不想再玩",
+      "newsTitle": "台積電（2330）配息時間表｜一年配幾次？最後買進日怎麼看？",
+      "newsSource": "口袋證券",
+      "newsDate": "Fri, 11 Dec 2026 14:10:48 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ndzh2djV2WGxtZ1IwSzIyZWpjV1hCZlJ2R05GX08xR0NmMEFETDNhbnA3bGN3cnFfdF9NdWZtRnRsM2J3Z1lQTmZENHlvb2FaSHZVWEJR?oc=5",
+      "desc": "【口袋證券】台積電（2330）配息時間表｜一年配幾次？最後買進日怎麼看？",
       "impactTargets": [
         "t_2330"
       ],
@@ -22,15 +22,15 @@
     },
     {
       "id": "e_breaking_2",
-      "name": "⚡ 台積電第4季營收恐落後預期伯恩斯坦：美晶...",
-      "date": "12-11",
+      "name": "⚡ 不用再羨慕平均年薪433萬元！台積電元月...",
+      "date": "12-12",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電第4季營收恐落後預期伯恩斯坦：美晶片禁令衝擊出貨| 全球財經| 全球",
-      "newsSource": "UDN",
-      "newsDate": "Thu, 10 Dec 2026 23:39:02 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iYjhmTXo2SVgwSDAzcTNHQXY3ZnlSVzFCUXdyWmh5U3duLTJoOXJzMXpEektfbmdiNDdJQmRoMjhOX0wxemhIQUVNWkVpUmFD?oc=5",
-      "desc": "【UDN】台積電第4季營收恐落後預期伯恩斯坦：美晶片禁令衝擊出貨| 全球財經| 全球",
+      "newsTitle": "不用再羨慕平均年薪433萬元！台積電元月啟動3場徵才",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Fri, 11 Dec 2026 13:34:58 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOODBBcks3OGctQnI5UmRfbnNvaXVpSVFMdW9BTlJsMkYzR0x6TFhSbnNQS01GYnFVbXZUbGF1VzJXcDlwYU5xeGs3RExlV25KRFFvRTBOZ2ZRUUtkQ2JPTlF5MnRBdXloQ3daVm1INVk2U1JIak5xMGlpSXRYRGNJaFRTal9jQkp5NDJETWFJSkR3T3ZZSm44d2JPcC1aUzZEYl9zMW5qeDFIMVoyYjVObllQa05FZm9pN2FvMWdJcTYyQXI2TVA3SDZMb3BXeW5NNURxWlBhck5xMENpbjlUTmpTemhGR2o2VjZlblJXR0tiMkRvS1FBN0M5ZFNyTVB1ZDJ2VjQza1ZEWkRBVDA5M21GNFduMmg1LS1FZkN1MzdaMFVYOHk0Zlo0TXJsSjhtZlR3eGFZV2o0U0ZtZDQzX25yYmJNb3VYNVJUWjBadml1cnNUVmRJaHo2THBqUEM3S2NDRzBPdDg?oc=5",
+      "desc": "【Yahoo股市】不用再羨慕平均年薪433萬元！台積電元月啟動3場徵才",
       "impactTargets": [
         "t_2330"
       ],
@@ -41,15 +41,15 @@
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 台積電真正護城河曝光！中芯前高層謝志峰：...",
-      "date": "12-11",
+      "name": "⚡ 中芯可成「中國版台積電」？矢板明夫點關鍵...",
+      "date": "12-12",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電真正護城河曝光！中芯前高層謝志峰：最難複製不是技術 而是「這3大關鍵」",
+      "newsTitle": "中芯可成「中國版台積電」？矢板明夫點關鍵：現在說還太早",
       "newsSource": "自由財經",
-      "newsDate": "Fri, 11 Dec 2026 04:55:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DcTRZeGNURUJNQ3BabWhlWHBqcVNobHk0WHc1OTV4d1ZHTS1ES0hBMWE2YnFOSTV6bjIxWjZ3Uk92Q3lmUFhscWNhZkZOeTU3dnVDWmt4OTRKLUxQZi1r0gFkQVVfeXFMTXgtUTdNRllGeVhFbUdfYzNIUTZqZXNtajdHNWVoNjFGQWZRc19MY2RnWEZNZFpEdE91eVhfY3hhb1RVNzZKRHVCV1F0ZGlscTlvQXdpSG9SdHJVT2JuWUZhcE5VSw?oc=5",
-      "desc": "【自由財經】台積電真正護城河曝光！中芯前高層謝志峰：最難複製不是技術 而是「這3大關鍵」",
+      "newsDate": "Sat, 12 Dec 2026 02:26:45 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OODAtYmZZRkFLNnhReVJYSU5EcDdURGpmTmF2ZnpTWDN5Tjk0SDV3X3NTbEN3T2t1OE1kakZDLV81aE5qMnNrWlpfYlNvNVdnM1Q4aVJLZ3FqY3lmLWFB0gFkQVVfeXFMUGlobjY2Q2IxRXp4WGowT2JJc3dib3R3T3hDaWlQcHVEc0pnX0FldnJKVjhQSktlby00eXpSUmxqVDVaNlhKOG0xdDJfSG43WWtEM2ZtNlBjZTFPZkVKUE9JTGpqRg?oc=5",
+      "desc": "【自由財經】中芯可成「中國版台積電」？矢板明夫點關鍵：現在說還太早",
       "impactTargets": [
         "t_2330"
       ],
@@ -60,21 +60,21 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 輝達 10-Q 重查台灣出貨，台積電、鴻...",
-      "date": "12-11",
-      "category": "突發半導體",
+      "name": "⚡ 台達電（2308）做什麼？營收創歷史新高...",
+      "date": "12-12",
+      "category": "突發基建",
       "isBreaking": true,
-      "newsTitle": "輝達 10-Q 重查台灣出貨，台積電、鴻海、緯創 11 月營收卻逆勢創高！AI 伺服器 ODM 與電源供應鏈衝擊全解析｜股市話題",
+      "newsTitle": "台達電（2308）做什麼？營收創歷史新高，股價卻重挫跌停？從電源龍頭到 AI 資料中心布局一次看｜股市話題",
       "newsSource": "永豐金證券",
-      "newsDate": "Fri, 11 Dec 2026 03:10:25 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMihwVBVV95cUxQTTllbXExZzg2UnNodW9SS0FhampPU0VZN0YxQ2xvVzlPOENCckM4dUJtSzl2RkRRdzBjbGc1azQ5aHlCX3JTUnZfTm9TdGNXNnJJcVVFRmJzbWJfSGV4T0w2Y09Sd0dTRXhrdEw0OTRHcTc3RWN5TDhRRXBpS2Vjakt4ZnJ2dlk0WmtMZ2pQd0JWUjViX1BPYWRuM0N5dWY0VE0xREliVUNoSTZQUzZ4ZnZ4Q1JWQjVydHdVNEQwRGhkQ25WQWhEY3VLSjdHRW1KOF9aSFc4dWlVTEloMTYxUnhBSXRfRFlodHJPcFF6Ukk2YUNOS2JjOU5uWDY0RGFGVlV0NXhlVkxvT3RXVmRYU19YM0lheTJwSmZuVjNLcDBrQmJNRlVxbHZ1a2NUNTI3TVR1cXM1REhkUHE4cFNHcmFVRFRqY29LTWdoZGkzeDFhdHRaMC11dkU5aUtSeXhzenpWN0loeW02RFVRYXFVSVY5SGpUbk1RSDViemYwOHRESXNrZGFZQW5nTVZlMWdTeFBiejR1MWx2dHAydjQ0MnNNYzhRWmdQZzA4OS1BeExsSWhJWmwta2toOG9YMjhtX1o1MW81WVNxVHRGOFF2MnBGbkRua1RFLWlIRTdaVTh2UU1RaGhLakJZSllwRWRva2ZUaW5fSzQ4T3REZmdjejhHNnZpTGFzbU9XOGZ3X2ZPc0JKQXM2b3ZLYnRqMXVXQmFIbV9mU0tfbWMzcG1MdVpReGVwOERzWkxHZkdtRTdVZ1ZETTRjd09YNEVSMVhVVThqLVpiRU1oOHltVExPaE0yU0lyWlFUUjQyeUxGdnp1eTFzTkdVc2tpOTBhZnpCZTR5QlNxcw?oc=5",
-      "desc": "【永豐金證券】輝達 10-Q 重查台灣出貨，台積電、鴻海、緯創 11 月營收卻逆勢創高！AI 伺服器 ODM 與電源供應鏈衝擊全解析｜股市話題",
+      "newsDate": "Mon, 07 Dec 2026 07:51:19 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxQOUQ3M19oTVZQV1FGdl9JdFRCcFgweGYtcjQ2bUI4akQwNVpYdTRjR3BMOV9ZTlAyaHFEVTl2RV9RUVdsMFN1XzFwVHZHdUtHczJzdk5UWmJHX1dyWXV2YUV6My0zdjNxcU1YVkM4NnFZX1MyVkpPNzVjb216WVBFSTYtc3BvOG1oVURVTDMyd290dzg2ZXljYlFUdHpnTExCd0hiNXlPRXUyZ2F5eGVaSkl2c3Z0d240d096X0JPWGRBOEpUM0UyblBRbUFIeE1pYUJVSXg5MWxGY2F2RFlMVFdMSFhjNXVGZVZZdG9meENCR0daaVdJTXhSZG5oWVozRTVaQWRwUmZTakF0LWxBNC03ZU9iQlhrMmF6cWxjXzViRHY5cnk1YWtJSktKeTJ5THFrcmc5VWEwLURXN0dOeE9haXFvbERoTy0xZHFabUplWUY4cXJkOUExaXJibEVqejBQbE1mX3dzalJQdHFlbm51b00teHJWWC13WUNVNk10Y00yS2MyeXNjMDNlUXlJLUFGVFdUWUt5ZFFQUjg0YW5hMGowMGtrcVo1TUZzWlZJNHJMOHBrcVBKSk9DV2ZZZkt6XzBTRng4dXNNUk9hVnFwSGExUjUxVHB0dWpPMTIwMndBeV85czFFdlNGYlBReDZtTWlnakZpV1cxWTFNLWJyTnZGbFBDd1pJRFhsMk9PT2NOTUxoX083V1g0MExTTi1hakcyNmx1QURsSkNCSmNBUk41R0tOaHJGSl9RZXo0ejZIVVhXOWwzSVVraEpKb0I4R0JyLVZIeFFISjNnQ3dFYlA?oc=5",
+      "desc": "【永豐金證券】台達電（2308）做什麼？營收創歷史新高，股價卻重挫跌停？從電源龍頭到 AI 資料中心布局一次看｜股市話題",
       "impactTargets": [
-        "t_2330"
+        "t_2308"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_server_power",
+        "t_2308"
       ]
     },
     {
@@ -282,14 +282,14 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3742.9,
+      "price": 3743.7,
       "currency": "美元",
-      "change_pct": -1.11,
+      "change_pct": -1.09,
       "gold_units": {
-        "oz_usd": 3742.9,
-        "gram_twd": 3979.5,
-        "qian_twd": 14923,
-        "usdtwd": 33.07
+        "oz_usd": 3743.7,
+        "gram_twd": 3976.8,
+        "qian_twd": 14913,
+        "usdtwd": 33.04
       }
     },
     {
@@ -301,9 +301,9 @@
       "score": 100,
       "color": "#38bdf8",
       "summary": "高度權重於 Google、Tesla、NVIDIA 等科技七雄，受美債殖利率、AI 資本支出與美股四巫日直接牽動。",
-      "price": 632.6,
+      "price": 640.57,
       "currency": "美元",
-      "change_pct": -5.89
+      "change_pct": -2.11
     },
     {
       "id": "t_voo",
@@ -314,9 +314,9 @@
       "score": 100,
       "color": "#60a5fa",
       "summary": "美國整體經濟與大盤風向球，均衡涵蓋科技、金融、傳產，防禦與成長並重。",
-      "price": 646.73,
+      "price": 648.43,
       "currency": "美元",
-      "change_pct": -4.82
+      "change_pct": -3.13
     },
     {
       "id": "t_googl",
@@ -327,9 +327,9 @@
       "score": 100,
       "color": "#f97316",
       "summary": "AI 搜尋、YouTube 廣告、Google Cloud 以及自研 TPU 算力生態，直接向外牽動台灣代工與散熱鏈。",
-      "price": 271.98,
+      "price": 268.85,
       "currency": "美元",
-      "change_pct": -6.76
+      "change_pct": -5.8
     },
     {
       "id": "t_tsla",
@@ -340,9 +340,9 @@
       "score": 100,
       "color": "#ef4444",
       "summary": "交車數據、FSD 自動駕駛商業化進度、Dojo 算力中心與能源儲能 Megapack 成長動能。",
-      "price": 347.87,
+      "price": 349.17,
       "currency": "美元",
-      "change_pct": -18.1
+      "change_pct": -14.97
     },
     {
       "id": "t_spacex",
@@ -470,9 +470,9 @@
     },
     {
       "source": "e_breaking_4",
-      "target": "f_foundry",
+      "target": "f_server_power",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發基建"
     },
     {
       "source": "e_fomc",
