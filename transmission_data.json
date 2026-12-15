@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14 22:03",
+  "updatedAt": "2026-12-15 16:28",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 6大外資送暖！台積電樂觀目標價上看4字頭...",
-      "date": "12-14",
+      "name": "⚡ 【國防部指教召選員公平且隨機 但台積電員...",
+      "date": "12-15",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "6大外資送暖！台積電樂觀目標價上看4字頭 股民狂酸：召喚接盤俠的咒語？",
-      "newsSource": "Yahoo股市",
-      "newsDate": "Mon, 14 Dec 2026 12:45:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNakEydS1GN2NLNWRYRktEcWQ2RXVkYmgtejdPWTh0MlAxZUlwdFRmUG1ZQThZTGpUUUpCWGFMR25kQTdVdVlseXdTMm95RWhwU2VxVWdCQ2RrTVNzVE55ZEZFRFVxdFVZUnNobXVTM2N6dURRX2loQVhZajk2eW9QckFsNlhuY3B4eEI4N2plNzhucFhCUVFDc2VKdk9vX2dxQm11bU80ZldVcGFmT00wa0xqNFFsUGJucHR1ajZxWENoejU2eDdLUU0ycFVLbHA1ZUZRcGJVc3UxbWU2dUJZa1BsZ29oa2hHQ3dWMjlaLXhuMzRtRUxUdk1ocTQxZFNCQTZIYnMyWVRZSTlTM2V6RlMwZVBTQ1NpNnZzTnd6VkczQVVkSk5yVWxPX3VYeFpRR3J6Ym1Td2hfLUNFUXRXeVJwYW9SZy1nNmZvRTR2ZmRxRVhGdnR4bzhERWJzM0VSVmdieGFxU2RvMmlwZ0xSNkV5cGNwWnZpWGdzQld1bWtaSFFoTDE3Y3VxLWpHZ0htdWFkREtDNm8yaHk5UGFKVTFsRHdCR05vVDZZdG01U2FQY2VELTljelZvTEtmQQ?oc=5",
-      "desc": "【Yahoo股市】6大外資送暖！台積電樂觀目標價上看4字頭 股民狂酸：召喚接盤俠的咒語？",
+      "newsTitle": "【國防部指教召選員公平且隨機 但台積電員工可優先「緩召」】\n（#嘴邊肉）",
+      "newsSource": "Facebook",
+      "newsDate": "Tue, 15 Dec 2026 11:02:57 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQTnJRdE04ZVB4X0YtSmFwa01FZ1ZWOTJQeWh1ai1DNUZSM3dEbGVpVWR1cnZnYnl3dGFpTHhWakl6LTQ3OEg4YmlpS1hydGtjaVNObjhDUFFUWmpzdjRROHAtdXBXUlFhVkFUUkpza0FQVUpZUlBzMHg4cWJ5eklwUjBORmFzZGgtcHZvdm9jalI3Wm5XaFlSYmh0TWphak04WExCUHJDSGtGMWV6VFkyYVNUVVBNVVFmODhoSTFXNTduV0FNNXFUS2NqZER2cG84Qy1rMWtIYXFQVFdsdG95V3lsaHVfbnpucFpoVVU2U1Z5MnNBMWNVR1NaRW1adm1YMnRpTVc5WnBva09VRVVGVzdLdksxNEdkUTNLbDBhQkQzN0s1T3oxRkxrSUszUXRnb3REa00wb0RDdWI2QW9Zak1zazJBbUNjclpiSTc5cFUtY193b1FIS2Fxa3d0X3MyRkdabGlKMnNzclN4UVlrV0NiVEtZb2doR3ZybU04MjcxVHVvMEJWSmhDdmtrRVU5d2ctOUM1NURUdU0ySUxsRzVyLVB1S1ljQTJIZ0R0OA?oc=5",
+      "desc": "【Facebook】【國防部指教召選員公平且隨機 但台積電員工可優先「緩召」】\n（#嘴邊肉）",
       "impactTargets": [
         "t_2330"
       ],
@@ -22,34 +22,34 @@
     },
     {
       "id": "e_breaking_2",
-      "name": "⚡ 台達電11月營收創歷史次高仍被看衰？網見...",
-      "date": "12-14",
-      "category": "突發基建",
+      "name": "⚡ 【Hot台股】台積電一度跌回1字頭！網喊...",
+      "date": "12-15",
+      "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台達電11月營收創歷史次高仍被看衰？網見「這數字」嘆：這下撐不住了",
-      "newsSource": "自由財經",
-      "newsDate": "Wed, 09 Dec 2026 08:13:58 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85QXljWmhIVHpra084YTlxeEtGck01aUFSOFVrR1lPM09RbzUtVEhCaFVsRHpZUTNacUd1T3kwZ1NXeWl5LS1GY2ZoRWpNeWg5N0tiSWVzYmxkcFVRa2hv0gFkQVVfeXFMTlJEeENQTlptdk9XUFFCSENUN3I4TnI3UTlaS1ZYakpiMzZmNGNEbnBXR0hNYkN1b0FhSDdOMjVtRXNHWEpaaG1Ua3hmU0Y3NU03eWFkcnRsd1RGYUQ5Z2QxSXZhZA?oc=5",
-      "desc": "【自由財經】台達電11月營收創歷史次高仍被看衰？網見「這數字」嘆：這下撐不住了",
+      "newsTitle": "【Hot台股】台積電一度跌回1字頭！網喊「大特價不要錯過」 分析師：不必急著進場",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Tue, 15 Dec 2026 03:44:16 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMihgRBVV95cUxPN0c5R21IM1AxNUhOVnF3THN3MWIwYWdvVmVucTcwRVdFNU5VWGhMRHhBVklDbkxaQ3lYMFlZa3VPWWpSckR3ZkgtNjQyYU1PMUdQLUt3QkZYNHctRW9lT3gya0RwWlNzM1RvalNZWXdvN1RFazBWTDAzTmMzdk5xaEJ4dWctVU11aEFtaEdqY3NabHd0NnlRRmJaaVcwN0x5ZHQ3OWxKd2JwVkJsZHVqVE44dVJZbV9nTEVYRWdrZGVhSUMtMGR4UmdLb2RsSXdBcDd1UmNjRDV5c2V0TGVNWlFFUXR0TWxaS09Vakd1MzJ4WVJPVUE3X3A3djU1WmY4S0RMTnFLUGFsdm9GY0hVc3l5Qy1EY0VQaXhYaHVxbDc5dEtzc0pRZ3g2MnBWdUVnSzZhb2hweHpjUmFWV1I1U0w3RTQtN1dvX2JMR3IwQkotNVlJbzZTQ1J4bHBPanp2S2N4SnZfSEdYMDZRSFBtUGZFdW9wUUQ5M3JwY2ZHdGFsOFc0MExNcl9fNGQ5eEh0VE0yYi0wSTNqSHdRMjJZMGo1ck1UNERGNXViTFhjRjNkZEI3SnNqOVd0SlZzX29XVTVSNFhKRy1xM2R5QjltM0pDTEEzX1BzRnJxQl9KNndoaWRXMDZGbDZCamVWNTlCT1Q4MFJHVkJoZ0NWVjB3NzNNSEpRdw?oc=5",
+      "desc": "【Yahoo股市】【Hot台股】台積電一度跌回1字頭！網喊「大特價不要錯過」 分析師：不必急著進場",
       "impactTargets": [
-        "t_2308"
+        "t_2330"
       ],
       "primaryChain": [
-        "f_server_power",
-        "t_2308"
+        "f_foundry",
+        "t_2330"
       ]
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 假的！護盤台積電慘賠104億？臺銀火速澄...",
-      "date": "12-14",
+      "name": "⚡ 半導體本益比為什麼變低？從甲骨文財報看台...",
+      "date": "12-15",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "假的！護盤台積電慘賠104億？臺銀火速澄清：揭分點籌碼真實來源",
-      "newsSource": "鉅亨網",
-      "newsDate": "Mon, 14 Dec 2026 06:55:48 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KZ0xBM3lTTG95V2x3c2xnV21HcmdTSF9MM18yekZSU0tMTjVfRHh6S2t0M0ZNM25OZFcwazRfc093eHVFRlVFNkNuUUx4OFE?oc=5",
-      "desc": "【鉅亨網】假的！護盤台積電慘賠104億？臺銀火速澄清：揭分點籌碼真實來源",
+      "newsTitle": "半導體本益比為什麼變低？從甲骨文財報看台積電、輝達的基本面",
+      "newsSource": "口袋證券",
+      "newsDate": "Tue, 15 Dec 2026 02:06:06 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEV3Rxb1dXS0RsQ3o4Yl96eE5OOTNIaDUyT1NOOHdWR0hTa29TamxGdHdPeVM3eGYyX0NaMXp0aDJEY2piNG84VGxvQl85MjUzTU5leHpTREE0dktvaGNYRW1rUlhzUQ?oc=5",
+      "desc": "【口袋證券】半導體本益比為什麼變低？從甲骨文財報看台積電、輝達的基本面",
       "impactTargets": [
         "t_2330"
       ],
@@ -60,21 +60,21 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 美股早盤／耶誕行情蓄勢待發？費半上攻 台...",
-      "date": "12-14",
-      "category": "突發半導體",
+      "name": "⚡ 美股大盤漲銀行股卻逆勢挫 高盛大摩年跌約...",
+      "date": "12-15",
+      "category": "突發金融",
       "isBreaking": true,
-      "newsTitle": "美股早盤／耶誕行情蓄勢待發？費半上攻 台積電ADR漲約0.5%",
-      "newsSource": "UDN",
-      "newsDate": "Mon, 14 Dec 2026 14:39:01 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tc05ONWRtNmNzazBXUTJ2cUNaRTg5SlBfTlJ6TnRXQmx4QVBYTGM0eUtPY2ExYkVJMWNUNVM0LVFvb3pOOXhETEMwR2VMaXZ4?oc=5",
-      "desc": "【UDN】美股早盤／耶誕行情蓄勢待發？費半上攻 台積電ADR漲約0.5%",
+      "newsTitle": "美股大盤漲銀行股卻逆勢挫 高盛大摩年跌約一成敲響警鐘",
+      "newsSource": "SUN MEDIA",
+      "newsDate": "Tue, 15 Dec 2026 14:39:58 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPSnBZVVd5S0xGTUxnTmFzendlZjQzeDBQQnd1SWE4eElER1NzcmtnOXBhd3hWNlFRMUZZZ2tqeFpfcTFXRnJEYWZYM0FLWm5vVlE2YmQwUnVRYXRlNDRkNG5ZYnphM0RhX1ZZRmhPalVweTVLQ3dnNHNnZ3VMZTI0T0FrS085UEpsSnZzeUN5cUlIVGVEdVdDRWZPOGVJNFBmSk1mNzNhM1IyUi15M004SE9jZUV6VjI5ckdzaW9Ib1hNV0lXZ2t6VzA4dk9jQ2tJUzR6SGpFb05mQnczbGp3RmRlcmpWal9vNFV4WUFDWEdUQXRDWFkzdVRpVVFrSVpma3FsTEJ0YTZEbEJnSFdIb2JaQnhlY2lBM2lHNHRPVG9Ibk5YSHUyZFBFcmtkS2ZsN1pVbkJaUTFyTlVKYm9wak1TQ29qbldHbmp3cFZJMzNpTk9qZzJaR3dyR0tZX3lzeGtCenZqV1NkbHY3Y0piMWdXWFFuazE4aWhzYjZhcWxHUzBJMFFJR01VdHI0bW8?oc=5",
+      "desc": "【SUN MEDIA】美股大盤漲銀行股卻逆勢挫 高盛大摩年跌約一成敲響警鐘",
       "impactTargets": [
-        "t_2330"
+        "t_bank_sinopac"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_banking_spread",
+        "t_bank_sinopac"
       ]
     },
     {
@@ -282,14 +282,14 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3686.1,
+      "price": 3721.4,
       "currency": "美元",
-      "change_pct": -3.04,
+      "change_pct": -0.65,
       "gold_units": {
-        "oz_usd": 3686.1,
-        "gram_twd": 3916.8,
-        "qian_twd": 14688,
-        "usdtwd": 33.05
+        "oz_usd": 3721.4,
+        "gram_twd": 3959.1,
+        "qian_twd": 14847,
+        "usdtwd": 33.09
       }
     },
     {
@@ -301,9 +301,9 @@
       "score": 100,
       "color": "#38bdf8",
       "summary": "高度權重於 Google、Tesla、NVIDIA 等科技七雄，受美債殖利率、AI 資本支出與美股四巫日直接牽動。",
-      "price": 631.8,
+      "price": 634.92,
       "currency": "美元",
-      "change_pct": -1.92
+      "change_pct": -2.28
     },
     {
       "id": "t_voo",
@@ -314,9 +314,9 @@
       "score": 100,
       "color": "#60a5fa",
       "summary": "美國整體經濟與大盤風向球，均衡涵蓋科技、金融、傳產，防禦與成長並重。",
-      "price": 641.02,
+      "price": 639.575,
       "currency": "美元",
-      "change_pct": -3.3
+      "change_pct": -3.95
     },
     {
       "id": "t_googl",
@@ -327,9 +327,9 @@
       "score": 100,
       "color": "#f97316",
       "summary": "AI 搜尋、YouTube 廣告、Google Cloud 以及自研 TPU 算力生態，直接向外牽動台灣代工與散熱鏈。",
-      "price": 266.59,
+      "price": 266.53,
       "currency": "美元",
-      "change_pct": -7.35
+      "change_pct": -6.33
     },
     {
       "id": "t_tsla",
@@ -340,9 +340,9 @@
       "score": 100,
       "color": "#ef4444",
       "summary": "交車數據、FSD 自動駕駛商業化進度、Dojo 算力中心與能源儲能 Megapack 成長動能。",
-      "price": 362.57,
+      "price": 369.66,
       "currency": "美元",
-      "change_pct": -1.51
+      "change_pct": 1.36
     },
     {
       "id": "t_spacex",
@@ -366,9 +366,9 @@
       "score": 100,
       "color": "#f59e0b",
       "summary": "全球先進製程獨家王者，吃下 Google TPU、蘋果、輝達、超微訂單，為台股 0050 與 00935 第一大靈魂標的。",
-      "price": 2050.0,
+      "price": 2000.0,
       "currency": "台幣",
-      "change_pct": -3.76
+      "change_pct": -5.66
     },
     {
       "id": "t_2308",
@@ -379,9 +379,9 @@
       "score": 100,
       "color": "#10b981",
       "summary": "通吃 AI 伺服器 DC/DC 電源架構、液冷散熱系統、電動車驅動馬達與 SpaceX 星鏈衛星電源零組件。",
-      "price": 940.0,
+      "price": 919.0,
       "currency": "台幣",
-      "change_pct": -12.56
+      "change_pct": -11.63
     },
     {
       "id": "t_0050",
@@ -392,9 +392,9 @@
       "score": 100,
       "color": "#3b82f6",
       "summary": "台灣市值前五十大企業集合，台積電權重突破五成，與外資進出台股脈動亦步亦趨。",
-      "price": 87.05,
+      "price": 85.0,
       "currency": "台幣",
-      "change_pct": -4.65
+      "change_pct": -6.03
     },
     {
       "id": "t_00935",
@@ -405,9 +405,9 @@
       "score": 100,
       "color": "#8b5cf6",
       "summary": "聚焦研發費用佔比高、專利實力強的台股創新高科技黑馬，具備強大進攻彈性。",
-      "price": 42.1,
+      "price": 40.92,
       "currency": "台幣",
-      "change_pct": -7.23
+      "change_pct": -7.84
     },
     {
       "id": "t_1101",
@@ -418,9 +418,9 @@
       "score": 100,
       "color": "#14b8a6",
       "summary": "從傳統水泥龍頭積極轉型為能元科技三元鋰電池、儲能電廠、歐洲低碳建材供應商，高度受碳費政策牽動。",
-      "price": 23.5,
+      "price": 23.0,
       "currency": "台幣",
-      "change_pct": -3.69
+      "change_pct": -4.96
     },
     {
       "id": "t_bank_sp",
@@ -431,9 +431,9 @@
       "score": 100,
       "color": "#06b6d4",
       "summary": "百年企金外匯老字號，資產品質優異、受美台利差與台商跨國貿易金流帶動，具備穩健股利保護。",
-      "price": 50.7,
+      "price": 49.1,
       "currency": "台幣",
-      "change_pct": 0.2
+      "change_pct": -4.29
     },
     {
       "id": "t_bank_sinopac",
@@ -444,9 +444,9 @@
       "score": 100,
       "color": "#ec4899",
       "summary": "大戶投證券數位市佔高、太陽能電廠融資龍頭，兼具台股量能收益與降息週期配息亮點。",
-      "price": 36.8,
+      "price": 35.65,
       "currency": "台幣",
-      "change_pct": -1.47
+      "change_pct": -0.97
     }
   ],
   "links": [
@@ -458,9 +458,9 @@
     },
     {
       "source": "e_breaking_2",
-      "target": "f_server_power",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發基建"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_breaking_3",
@@ -470,9 +470,9 @@
     },
     {
       "source": "e_breaking_4",
-      "target": "f_foundry",
+      "target": "f_banking_spread",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發金融"
     },
     {
       "source": "e_fomc",
