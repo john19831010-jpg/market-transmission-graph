@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-17 06:56",
+  "updatedAt": "2026-12-17 14:06",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 台積電前工程師躲過股災！　他看到1出場訊...",
+      "name": "⚡ SpaceX傳聯手博通研發AI晶片！台積...",
       "date": "12-17",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電前工程師躲過股災！　他看到1出場訊號守住億元身價",
-      "newsSource": "ETtoday財經雲",
-      "newsDate": "Wed, 16 Dec 2026 23:19:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DbnItV3ZoNmV4R0J2RlFRQUpGVVU1TFRfR0xMajlDZnVIbXNyd1FmS2FlNGxWQjhOMS12TlBSd0Y4WFd2UndwTWxLN2lNZ3Q3MXfSAVBBVV95cUxPVzZ6MWx2bi1LTi1ENnc4bXQ5SWVUczJCck8zQzBIN3FJaDRrUGRtbEtETXpsTkl6ZmFjcjNwX0NvM1FzZHNucFRtRmg0cC0zVg?oc=5",
-      "desc": "【ETtoday財經雲】台積電前工程師躲過股災！　他看到1出場訊號守住億元身價",
+      "newsTitle": "SpaceX傳聯手博通研發AI晶片！台積電恐接代工 馬斯克回應了",
+      "newsSource": "自由財經",
+      "newsDate": "Thu, 17 Dec 2026 05:38:22 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXUC1DQ2JYd1NyMWN0cmZqTXpneXhsbzYtYkItQlVUYmtuelBPNlZlNGZKbWwwMnN3VmxKSjRNdnplUC1HaHAwYWRyaC0zY01fdGhMOHVvQ0dfMVIwSUpv0gFkQVVfeXFMTUNKRVJ4V19oOHhDRURlemVabmVVLS1qeWdFemxQUDJVbHZyVEtQaTN4QWIyZDZpSWw2Z05sN01jLXBlUHV5anhoV25IWlQ3cTNrWEY5QzZ2enlsV2JzRkxLZVU2cA?oc=5",
+      "desc": "【自由財經】SpaceX傳聯手博通研發AI晶片！台積電恐接代工 馬斯克回應了",
       "impactTargets": [
         "t_2330"
       ],
@@ -22,53 +22,53 @@
     },
     {
       "id": "e_breaking_2",
-      "name": "⚡ 台股肯定不健康！前大摩分析師王安亞警告：...",
+      "name": "⚡ 【即時新聞】Google(GOOG)推G...",
       "date": "12-17",
-      "category": "突發半導體",
+      "category": "突發AI",
       "isBreaking": true,
-      "newsTitle": "台股肯定不健康！前大摩分析師王安亞警告：傾全國之力給一家公司，台積電赴美恐成最大風險？ 《雅筑會客室》EP76｜王安亞、張雅筑｜豐雲學堂2026 年 12 月",
-      "newsSource": "永豐金證券",
-      "newsDate": "Thu, 17 Dec 2026 00:26:56 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMi7wVBVV95cUxNbWpKb0tFVFl6TnUyNWNvWTRiR0MxS2JndGFUZmNJNmg4bE1FeFkyVTgxejg2ek9JQVhUQ3IxYW1rSkNzRnU5WTFUVTY5NGdiMlllendkbTBnX0E4cFJlQ0FhSzN2NE02a0RURUFpRS1HZ3RiRVkwekVVVWhPcVpzQ0xYbWNucDhSb3RNaWlUUFdSOEFOUGZZSTZxMlo1dDV3X3dqTmtZTTdLOTFSYVFRcmZYaGh4NDFrRVRCV3g2WlUtNlNJcGI0RXhGRjNmalJaRDhhTnF6cHJzZzRwNE8waU1fazk2YnREYUp2RHk3dUNVWjRvSENsbnEwanNzQllZT3B5SnlBMDJpamhKaVM0RG5uUEgzWmhndmpHWGkzR3N1NW1WOWlOYVVCMTNuOGY2d0VHY2xQckVhc1NvbEM2cHpGLUtmMXhpV0xSN0t3TnlzNEFTUHN1X0U2Q3E1MkN3R282NDhSX2VGLW1WVXI5SzhYTk1vRjhFNl9vZ3BnQ3VVSFpJLWk2RWdPZUxqOWhsQkZSeHNFeXU0TWFqSXdJcEEtSkM1bHFHeHdndXFTV3lxSTRoNWlvVmNTU0I4M1hienRnMDZIRHN1ZTlNTnVBQ1NqNWdWM1pXbGJxQ2ZHekcxemo3Uk9LOC0wYnNNdzBXeU1RRU45Mi1FemM5Xy0ydG9lZnRwTElmaUNlWk1WLXRCYzhVNzFiNHU2ZEMwR3pNMVZLTS1FZGNEWGwzaGdCbVBoSHp2VW50Z3lwUnVnR2I5SmlEZVJxWjVnSlZoYmxHbGVzZHpWTm9JeVYxQ0U1YjdUN3pZTEs0RTJrWUh3bUVIZ3NsOXhycUdVQndDVFlLZ2NFa1AwblBYVUNRcEp2a056c1ZERE9aX3l4V1NZYnFYdXkwU1RlUlBVaWRxaGN3d1poQ2VEZ1FPN1FmXy1oMEJ3enJOMFA1VmRUMEg0b3JuMGJwTTVvZ2lvMFhkZjlHbXNZNnZ3VDhmY0pQdENV?oc=5",
-      "desc": "【永豐金證券】台股肯定不健康！前大摩分析師王安亞警告：傾全國之力給一家公司，台積電赴美恐成最大風險？ 《雅筑會客室》EP76｜王安亞、張雅筑｜豐雲學堂2026 年 12 月",
+      "newsTitle": "【即時新聞】Google(GOOG)推Gemini助理，美銀看好AI長期獲利超越傳統搜尋！",
+      "newsSource": "CMoney投資網誌",
+      "newsDate": "Thu, 17 Dec 2026 11:57:26 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnA3eEdqM3p2dXZwd3FncjNKY083aXZCTUVrUUpJYmpkenZaZHFrRXRSdS1sS1M4NGkzdy1ET2FuZkZLMnhjUS1MU0hJS0JtNmlwdTc1SkxSdXNVdmxpcTZVSXcwTFRPSVpqRXNLbnBCbHNzcjZHcDVFQnNKeW9GTjBScExVU2xnV3FwaHRmdDM?oc=5",
+      "desc": "【CMoney投資網誌】【即時新聞】Google(GOOG)推Gemini助理，美銀看好AI長期獲利超越傳統搜尋！",
       "impactTargets": [
-        "t_2330"
+        "t_googl"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_ai_cloud",
+        "t_googl"
       ]
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 台積電砸 226 億美元前進德州 獲逾 ...",
+      "name": "⚡ SpaceX 傳攜手博通自研 AI 晶片...",
       "date": "12-17",
-      "category": "突發半導體",
+      "category": "突發自駕",
       "isBreaking": true,
-      "newsTitle": "台積電砸 226 億美元前進德州 獲逾 2.6 億補助建新晶圓廠",
-      "newsSource": "Yahoo股市",
-      "newsDate": "Thu, 17 Dec 2026 06:06:18 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONGR3T2dmMHZLd3FYZ3J1STFoZzRrcWI3T2NWaDZVNkpoNHNRNTYzYXQyTkxteTVWaDJVUlF6UTV2M1hKaTJ6Mi12Y2QteGpqQkhvWXFKVXNLWFlUMzByTVdOVmFFdXpwUWhSSEtfSDRFa1ZGQ0RSOE1Kelo4RzQ1a2NuMUVNTEN6eGdNa2I0Ti1nNWFqcXZqUHhOZWwtaXlJa0p0ajZnRDVBX3k5eU9wNkx3b2hSYTlMVzFoQ01GNVhmdWJsZ0g0b1BMQ0U4VlVzeTdsZGVwbmlwU2U0cmkzejNzMGNueTU0Yld6ZjVvMGxkUjRjT1dkVTQ1ejI0c21neXc?oc=5",
-      "desc": "【Yahoo股市】台積電砸 226 億美元前進德州 獲逾 2.6 億補助建新晶圓廠",
+      "newsTitle": "SpaceX 傳攜手博通自研 AI 晶片，馬斯克出面否認",
+      "newsSource": "TechNews 科技新報",
+      "newsDate": "Thu, 17 Dec 2026 03:47:09 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUk8xM3VaWmNZSmRZQk1Xb1kzYlRtSmVtZGJabzBZc3MxOEFnOU45bVFraFFsWi1DdFFxUWtCMXlTSFRHcFNvQzBCVURIeEU1OEpuTWpRQndzUVRBY0Z2ZDB3MTlTbnZvcUxreEt1dXBIdHJZcXFEeVJOc1VLZmQtLQ?oc=5",
+      "desc": "【TechNews 科技新報】SpaceX 傳攜手博通自研 AI 晶片，馬斯克出面否認",
       "impactTargets": [
-        "t_2330"
+        "t_tsla"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_ev_auto",
+        "t_tsla"
       ]
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 台積電前進德州，專家：Terafab 與...",
+      "name": "⚡ 降低對輝達依賴？傳SpaceX攜手博通自...",
       "date": "12-17",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電前進德州，專家：Terafab 與三星、英特爾將漸行漸遠",
-      "newsSource": "TechNews 科技新報",
-      "newsDate": "Thu, 17 Dec 2026 05:09:57 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOEJUUG44d3l4QjRJY2hqMVp4TDFsMU9TenFzOUZISTRwN2RvMDRwNTBWWGZHaDhsT1J4UjNyWmRBeWZmb29oLUZOTk5yRlpNTFlfMHVOREdCSC1mbWZVeTdKZFpaU3l4dFBBLUtqdVlFRTRrTmpIdXZCaU9Gb04weV9qT0EwdXR3YXc?oc=5",
-      "desc": "【TechNews 科技新報】台積電前進德州，專家：Terafab 與三星、英特爾將漸行漸遠",
+      "newsTitle": "降低對輝達依賴？傳SpaceX攜手博通自研AI晶片 擬交台積電代工",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Thu, 17 Dec 2026 05:49:30 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOMzRBZnprTmd1bWlzOWVzWXg1R1FLTC0xdmhuX3RHLTRER0pjelh6R2twNkhRMVNSVXRwLXNjYTFWQ0lnXzNWbWpUMkd2ei0ybWhSVVBtM1ZTdl9Fa2R6WDNqTHo5N2dDTk02dHhnQjFvbnotQlU0d0lxdzJ4M0pnR3JQSGd1OHdSTEtBMVJFS0dsdXQ5MUsxZEFrcGdJM2RHems0MzVrQzFkaVhUN1JGOVZvLU5xbGNRTG5qcVlJYVI2Vkl5RWd6Rjl0MzRQcEJVLWFNekxDeG1ZOEZJRTVORnhBb0syZVV2NUVXVVU0T242ZlVOMmR5Mk9uanIyZ0JoY29kVmtNSG9aVFNHMndsekc2bXNqLWFXb1NkNXAydWNaOW90MThnOU1aZU9iRXF6R2ozdGdFUTd0dmk5d1I2WGkzaFRVQk4ybVlNV2JQVE9WNzNIVkFtVDZWUExYV2lVVUNXRnBxSDJxbmp6al9EQkJrQ2RBaEtUSFBqZA?oc=5",
+      "desc": "【Yahoo股市】降低對輝達依賴？傳SpaceX攜手博通自研AI晶片 擬交台積電代工",
       "impactTargets": [
         "t_2330"
       ],
@@ -282,14 +282,14 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3700.8,
+      "price": 3692.8,
       "currency": "美元",
-      "change_pct": 0.3,
+      "change_pct": 0.09,
       "gold_units": {
-        "oz_usd": 3700.8,
-        "gram_twd": 3936.0,
-        "qian_twd": 14760,
-        "usdtwd": 33.08
+        "oz_usd": 3692.8,
+        "gram_twd": 3932.2,
+        "qian_twd": 14746,
+        "usdtwd": 33.12
       }
     },
     {
@@ -458,15 +458,15 @@
     },
     {
       "source": "e_breaking_2",
-      "target": "f_foundry",
+      "target": "f_ai_cloud",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發AI"
     },
     {
       "source": "e_breaking_3",
-      "target": "f_foundry",
+      "target": "f_ev_auto",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發自駕"
     },
     {
       "source": "e_breaking_4",
