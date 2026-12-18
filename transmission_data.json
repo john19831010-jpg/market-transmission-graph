@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18 10:58",
+  "updatedAt": "2026-12-18 16:41",
   "events": [
     {
       "id": "e_breaking_1",
@@ -47,7 +47,7 @@
       "isBreaking": true,
       "newsTitle": "三大法人買賣超 – 外資買超(2330)台積電、(2891)中信金，投信買超(6669)緯穎、(1301)台塑，法人合計買超205.02億元",
       "newsSource": "永豐金證券",
-      "newsDate": "Fri, 18 Dec 2026 09:00:58 GMT",
+      "newsDate": "Fri, 18 Dec 2026 11:56:46 GMT",
       "newsUrl": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxQcXVKWkVFeFV0YUpQOVVNeW55RmI0bGpORzNlRFZuUk8xTzl3T0p5cWstMzVZN1JXcVQydkpkeVFIRGZuVkZSMVVicXJaWGd0M3pZRWJaNW1haUgySXlxd1o5VjJ4Rm5YaDZrRlE1TVZOeWxQZ0lPQTNtM3FhWl9WX2FoMjY4Mi03bkk0anlFQU5pdzVHaGJ6QTJtQjJrNXZyU0ZQWHZpc0VXSEFCVWN3YThEZlVtQTg1UjlMRTVhcVRnV0lDYzdFQi1PYUI2ZEV0NGMzMzExb1ZaWkYxZ3V2MU5mZXRHS05YVDUzWUp3cGRpTVdDZmVxYkhwRXktOHM1WVN1VEt1TDZXWWkzMjNrN3NfbkVQXzlHV2Zta2lNSFowYjUxcXZYZmJlWUVrSWFyeFFQSGpPM29YU2RDZzUzeTBpU2lieTV3SFRrLTA5VmxhcWE4VGhwclEtY012LXotVG9hMTNyTHBJQTdRU3BHSnB5dEVCclR3dHJDRWRGS2Vzbk9paW03VVh4REZWREVEbzlzMzF4NTdlWlEzaTN1ZnZnUzhSaS1ZSExocGdnQWs4bnVUR2ZhXy1YNEZFeGQzX19GXzJvY0laN3NGVmNBNWlxTjg4cHl3UUh2LVhUbXJ1VXNDN2JIcjNYUXVORnB3S3NhaWdPdWF5MTdZeFlaRFl2OVY2b3RueTkxX0JNVjlOVU5Qc3RwT2huRFctX3ZCWnh4b29JRHlGRGhYVXdybG80RFczVDFyaXVGS0NUMTNTRklFNkVOWHZDcnFvZVRaZTBB?oc=5",
       "desc": "【永豐金證券】三大法人買賣超 – 外資買超(2330)台積電、(2891)中信金，投信買超(6669)緯穎、(1301)台塑，法人合計買超205.02億元",
       "impactTargets": [
@@ -60,15 +60,15 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 與台積電競爭17年！中芯創辦人嘆「三大關...",
+      "name": "⚡ 【即時新聞】台積電認可唯一安全矽智財供應...",
       "date": "12-18",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "與台積電競爭17年！中芯創辦人嘆「三大關鍵」難複製：張忠謀早已定調",
-      "newsSource": "財訊",
-      "newsDate": "Fri, 18 Dec 2026 07:12:35 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBpeGpLY2pCT1dVRFg0Y0JVRFl1QXQteVp1VFUwTjFiVGpoMVNjUUFQTEVmVElDNDFLSFNjWVgwa2hIZTEzbkl3NXdfNlpnTnUxaHdyRFp1V0hMT3U0bFNKRkh4cmZJVENqeWMzWlk2U2NWelZiWFZfTmdNRQ?oc=5",
-      "desc": "【財訊】與台積電競爭17年！中芯創辦人嘆「三大關鍵」難複製：張忠謀早已定調",
+      "newsTitle": "【即時新聞】台積電認可唯一安全矽智財供應商，協助客戶加速量產時程！",
+      "newsSource": "CMoney投資網誌",
+      "newsDate": "Fri, 18 Dec 2026 14:56:41 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1pIcEhxQlU2ejB0MUNKZTUyN0tBM1dsRUNBWDJ1azdmX0c5ZE1wT0kwMGtNTXJEMGRQb3dwYXFwa3ppTkgwOG1yQjhXLWVxb041ZmdRLXE5RjQ0STZSQ2R2ZzdqendxQ3FNcmtkNlQxMkxlWXVtY3QxUlpDTzNDN1BQQWE5RFBKZmFBaWFCMnk?oc=5",
+      "desc": "【CMoney投資網誌】【即時新聞】台積電認可唯一安全矽智財供應商，協助客戶加速量產時程！",
       "impactTargets": [
         "t_2330"
       ],
@@ -282,14 +282,14 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3664.5,
+      "price": 3662.9,
       "currency": "美元",
-      "change_pct": -0.68,
+      "change_pct": -0.72,
       "gold_units": {
-        "oz_usd": 3664.5,
-        "gram_twd": 3902.1,
-        "qian_twd": 14633,
-        "usdtwd": 33.12
+        "oz_usd": 3662.9,
+        "gram_twd": 3894.5,
+        "qian_twd": 14604,
+        "usdtwd": 33.07
       }
     },
     {
@@ -301,9 +301,9 @@
       "score": 100,
       "color": "#38bdf8",
       "summary": "高度權重於 Google、Tesla、NVIDIA 等科技七雄，受美債殖利率、AI 資本支出與美股四巫日直接牽動。",
-      "price": 667.39,
+      "price": 674.49,
       "currency": "美元",
-      "change_pct": 5.5
+      "change_pct": 5.3
     },
     {
       "id": "t_voo",
@@ -314,9 +314,9 @@
       "score": 100,
       "color": "#60a5fa",
       "summary": "美國整體經濟與大盤風向球，均衡涵蓋科技、金融、傳產，防禦與成長並重。",
-      "price": 660.95,
+      "price": 670.29,
       "currency": "美元",
-      "change_pct": 2.2
+      "change_pct": 3.37
     },
     {
       "id": "t_googl",
@@ -327,9 +327,9 @@
       "score": 100,
       "color": "#f97316",
       "summary": "AI 搜尋、YouTube 廣告、Google Cloud 以及自研 TPU 算力生態，直接向外牽動台灣代工與散熱鏈。",
-      "price": 279.92,
+      "price": 281.38,
       "currency": "美元",
-      "change_pct": 2.92
+      "change_pct": 4.66
     },
     {
       "id": "t_tsla",
@@ -340,9 +340,9 @@
       "score": 100,
       "color": "#ef4444",
       "summary": "交車數據、FSD 自動駕駛商業化進度、Dojo 算力中心與能源儲能 Megapack 成長動能。",
-      "price": 376.03,
+      "price": 390.28,
       "currency": "美元",
-      "change_pct": 8.09
+      "change_pct": 11.77
     },
     {
       "id": "t_spacex",
