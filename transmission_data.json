@@ -1,8 +1,65 @@
 {
-  "updatedAt": "2026-12-19 11:51",
+  "updatedAt": "2026-12-19 16:41",
   "events": [
     {
       "id": "e_breaking_1",
+      "name": "⚡ 台積電國泰65購01 亮眼",
+      "date": "12-19",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "台積電國泰65購01 亮眼",
+      "newsSource": "經濟日報",
+      "newsDate": "Sat, 19 Dec 2026 15:21:46 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xb3ZQUE01eHMwRk9Ra2YtYVpIWXBYcFVEc2F0c3JRRUZlYXNyR3Q5dDR0cFQtMGNjU0tFR1U1OF8ySkVDZkt2dVhrVjFwN09jaWhSS0MxcFpwZ9IBX0FVX3lxTE8tTnByRVBqYXhPX3NRNEl1cnk0TDhTSy00X0ZWY0s1enJ6YV83ZTJpYzNuWTJsT3Raay04UHh6Wmd4YTI5ajNydkVFdGFqR1VhRE1aUnpBbDVvX3J3cmRV?oc=5",
+      "desc": "【經濟日報】台積電國泰65購01 亮眼",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_2",
+      "name": "⚡ 台積電2030年股價至少翻倍？外媒估算3...",
+      "date": "12-19",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "台積電2030年股價至少翻倍？外媒估算3種情境 樂觀目標上看914美元",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Fri, 18 Dec 2026 06:41:27 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMilANBVV95cUxQeF9CY2ZJc0xaVi0tcTNWN1lhU21KTXlsek4zZGdWc1V1ZllYa2F1MkJRR1dJeDc5Rk5zZkFEVU9aZnpIUjlOMkdIazFFclN4Y2IwS01LVHNoWUtub291UDFkNTQwSnFVMDhxVEd3SzJnaktDR0dWaThpdGhwZm1uM2Fna2Y4WjhYRUxlWFExRzJOWDg5NGFKMHAyYm1hQm9tLTVTUEVNVmRmYXdyMW1DM2FWUktxVWFwd284VWluLW9EYVJLbEZXa2lndHZwcWtYaVJCZW10R0pZSHpxb3lvbWY3dHBYU2ZFdWVUQmR5S3Y1MDk2cWJ0RS1pMk00bVhkNDFoTFZpS2FCa1RDeGxBRlI0VVFpektLSjR1QnZCNFdnQnptbmdqcGZWSVFCNmwxeUVmenlsZlJvN25uMldpSm9teEY4S00zRVlpb3FZSkhvWXJZRnpVWlJHMU45eUpPc0xSTXhRR0xpRUlDR3hRVFlxYXJUSHg4dFRhUlB2THB0TGxPRmlLd2s4b3dFYXl1MVNJWQ?oc=5",
+      "desc": "【Yahoo股市】台積電2030年股價至少翻倍？外媒估算3種情境 樂觀目標上看914美元",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_3",
+      "name": "⚡ 輝達風波未歇！台積電獲利成長強勁 美媒點...",
+      "date": "12-19",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "輝達風波未歇！台積電獲利成長強勁 美媒點名AI股投資首選",
+      "newsSource": "自由時報",
+      "newsDate": "Sat, 19 Dec 2026 16:30:12 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96R05ZbndwLXZqU3R5NTRoZGxVaGxxTXZlTVl4bDlROGY4Rk1FZFZGVFdFSkpHR0Ftb09vaUlzYWcwRThKN3lVajAzbTltWThlSjZ1ZGNJMHg?oc=5",
+      "desc": "【自由時報】輝達風波未歇！台積電獲利成長強勁 美媒點名AI股投資首選",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_4",
       "name": "⚡ 美股收盤》道瓊漲逾600點連三紅！台積電...",
       "date": "12-19",
       "category": "突發半導體",
@@ -18,63 +75,6 @@
       "primaryChain": [
         "f_foundry",
         "t_2330"
-      ]
-    },
-    {
-      "id": "e_breaking_2",
-      "name": "⚡ Google發表輕量AI模型Gemini...",
-      "date": "12-19",
-      "category": "突發AI",
-      "isBreaking": true,
-      "newsTitle": "Google發表輕量AI模型Gemini Helium 輸出Token砍四成搶攻企業市場",
-      "newsSource": "Yahoo股市",
-      "newsDate": "Sat, 19 Dec 2026 00:40:12 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNbHc0Umd4MG5SWXgzMVZWT1FXXzJkc1B3b0tKR1N3alA3dUJVSmFpRVc0bWJBWjEwd2MzcUpGZ2o5eU80OEt5SWhpc250bUhBM1pKaVlsbGx1NHp1R1I0VmE3SXJ0ZHA0aXpIQ2RFSWZ2NkhsQm9CMUdoVEFEQzRXR3lPZE1tLTRzNjNwTTZjRWFxaUVyenM1b2Mzb1QyMmlyYUV5YXVkQjdHemJ0cmV3bnB6bTZyLWkyX0g0RW1pc3VNUXNMdkdOUS15enF0Z0VDcml3V0JjN2VEN2wzeWdoWUdDVDM2TDhwdU5zbjVkZG1iUHU5aXlLNEZZM3pST2NYZEZ6ZVltQUdIR1RYVzVud2xMRTR6OXJRUFQ4OHNrZ0NIajdfY2lLaDIxRnpSa1hmbWpYcThkaE1CN01HQlJLUW9tR3Z2MERZc1U4?oc=5",
-      "desc": "【Yahoo股市】Google發表輕量AI模型Gemini Helium 輸出Token砍四成搶攻企業市場",
-      "impactTargets": [
-        "t_googl"
-      ],
-      "primaryChain": [
-        "f_ai_cloud",
-        "t_googl"
-      ]
-    },
-    {
-      "id": "e_breaking_3",
-      "name": "⚡ 憂心AI安全疑慮Google再有工程師公...",
-      "date": "12-19",
-      "category": "突發AI",
-      "isBreaking": true,
-      "newsTitle": "憂心AI安全疑慮Google再有工程師公開請辭| 全球財經| 全球",
-      "newsSource": "UDN",
-      "newsDate": "Sat, 19 Dec 2026 07:45:25 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xQVFjVEszQWxjVU9McVVySWxINVVBRHZheVhyX2lkbkhidGh5dldDTGJVaFFnOUZNZmxQZlFtc0U0VTNUN2ZHVEZ2ZTczNlZG?oc=5",
-      "desc": "【UDN】憂心AI安全疑慮Google再有工程師公開請辭| 全球財經| 全球",
-      "impactTargets": [
-        "t_googl"
-      ],
-      "primaryChain": [
-        "f_ai_cloud",
-        "t_googl"
-      ]
-    },
-    {
-      "id": "e_breaking_4",
-      "name": "⚡ Google AI Studio 免費用...",
-      "date": "12-19",
-      "category": "突發AI",
-      "isBreaking": true,
-      "newsTitle": "Google AI Studio 免費用！10大指令新手必學",
-      "newsSource": "遠見雜誌",
-      "newsDate": "Tue, 15 Dec 2026 08:24:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16eDNXbUVGT1FWZ1d2VFRqWVFoVlpMemttOU5OSEFySWllaTVFTFNNTlJWalg4bFBKeU5yOEMyQ09IeGJ6OFdfamUzZGZBdw?oc=5",
-      "desc": "【遠見雜誌】Google AI Studio 免費用！10大指令新手必學",
-      "impactTargets": [
-        "t_googl"
-      ],
-      "primaryChain": [
-        "f_ai_cloud",
-        "t_googl"
       ]
     },
     {
@@ -458,21 +458,21 @@
     },
     {
       "source": "e_breaking_2",
-      "target": "f_ai_cloud",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發AI"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_breaking_3",
-      "target": "f_ai_cloud",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發AI"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_breaking_4",
-      "target": "f_ai_cloud",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發AI"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_fomc",
