@@ -125,7 +125,7 @@
       </button>
       <div class="hidden lg:flex items-center space-x-2 text-xs text-slate-400 bg-slate-900/80 px-2.5 py-1 rounded-full border border-slate-800">
         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-        <span id="lastUpdateBadge">2026-12-20 04:07 實時更新</span>
+        <span id="lastUpdateBadge">2026-12-20 10:38 實時更新</span>
       </div>
       <button id="resetViewBtn" class="text-xs px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 transition flex items-center space-x-1">
         <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
@@ -336,10 +336,29 @@
 
     // 內嵌完整資料，避免本地 file:// 協議被瀏覽器 CORS 阻擋
     const embeddedGraphData = {
-  "updatedAt": "2026-12-20 04:07",
+  "updatedAt": "2026-12-20 10:38",
   "events": [
     {
       "id": "e_breaking_1",
+      "name": "⚡ 把竹科搬進沙漠 台積電喚醒鳳凰城的半導體魂",
+      "date": "12-20",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "把竹科搬進沙漠 台積電喚醒鳳凰城的半導體魂",
+      "newsSource": "經濟日報",
+      "newsDate": "Sun, 20 Dec 2026 09:21:24 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIQ0RuVndGYWRKSTBKVWtWQUMxVkF6ZkFfVEoyMGZxaElIMEV4OTBPRVloUk81cV9WQ1NPNTNJQVV6YUFoMGIzNXczNUNqLXA3OWVCQmhLcHZVZ9IBX0FVX3lxTE9aWVY3M1A1Yk56MkpNbnNKYXVpMXdCMF80MzhKVEFsQW1HOGFySTg0NktGM24za3ljYlhXaUVLZ0xfWEMzOTdzN0NiSUFzaXdiMGFrMjRmR3JZSTRNV0Nj?oc=5",
+      "desc": "【經濟日報】把竹科搬進沙漠 台積電喚醒鳳凰城的半導體魂",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_2",
       "name": "⚡ 輝達風波未歇！台積電獲利成長強勁 美媒點...",
       "date": "12-20",
       "category": "突發半導體",
@@ -358,35 +377,16 @@
       ]
     },
     {
-      "id": "e_breaking_2",
-      "name": "⚡ 台積電國泰65購01 亮眼",
-      "date": "12-20",
-      "category": "突發半導體",
-      "isBreaking": true,
-      "newsTitle": "台積電國泰65購01 亮眼",
-      "newsSource": "經濟日報",
-      "newsDate": "Sat, 19 Dec 2026 15:10:44 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xb3ZQUE01eHMwRk9Ra2YtYVpIWXBYcFVEc2F0c3JRRUZlYXNyR3Q5dDR0cFQtMGNjU0tFR1U1OF8ySkVDZkt2dVhrVjFwN09jaWhSS0MxcFpwZ9IBX0FVX3lxTE8tTnByRVBqYXhPX3NRNEl1cnk0TDhTSy00X0ZWY0s1enJ6YV83ZTJpYzNuWTJsT3Raay04UHh6Wmd4YTI5ajNydkVFdGFqR1VhRE1aUnpBbDVvX3J3cmRV?oc=5",
-      "desc": "【經濟日報】台積電國泰65購01 亮眼",
-      "impactTargets": [
-        "t_2330"
-      ],
-      "primaryChain": [
-        "f_foundry",
-        "t_2330"
-      ]
-    },
-    {
       "id": "e_breaking_3",
-      "name": "⚡ 台積電2030年股價至少翻倍？外媒估算3...",
+      "name": "⚡ 不是輝達、台積電！外媒點名「這3檔怪獸股...",
       "date": "12-20",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電2030年股價至少翻倍？外媒估算3種情境 樂觀目標上看914美元",
-      "newsSource": "Yahoo股市",
-      "newsDate": "Fri, 18 Dec 2026 06:41:27 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMilANBVV95cUxQeF9CY2ZJc0xaVi0tcTNWN1lhU21KTXlsek4zZGdWc1V1ZllYa2F1MkJRR1dJeDc5Rk5zZkFEVU9aZnpIUjlOMkdIazFFclN4Y2IwS01LVHNoWUtub291UDFkNTQwSnFVMDhxVEd3SzJnaktDR0dWaThpdGhwZm1uM2Fna2Y4WjhYRUxlWFExRzJOWDg5NGFKMHAyYm1hQm9tLTVTUEVNVmRmYXdyMW1DM2FWUktxVWFwd284VWluLW9EYVJLbEZXa2lndHZwcWtYaVJCZW10R0pZSHpxb3lvbWY3dHBYU2ZFdWVUQmR5S3Y1MDk2cWJ0RS1pMk00bVhkNDFoTFZpS2FCa1RDeGxBRlI0VVFpektLSjR1QnZCNFdnQnptbmdqcGZWSVFCNmwxeUVmenlsZlJvN25uMldpSm9teEY4S00zRVlpb3FZSkhvWXJZRnpVWlJHMU45eUpPc0xSTXhRR0xpRUlDR3hRVFlxYXJUSHg4dFRhUlB2THB0TGxPRmlLd2s4b3dFYXl1MVNJWQ?oc=5",
-      "desc": "【Yahoo股市】台積電2030年股價至少翻倍？外媒估算3種情境 樂觀目標上看914美元",
+      "newsTitle": "不是輝達、台積電！外媒點名「這3檔怪獸股」　值得穩抱20年",
+      "newsSource": "ETtoday財經雲",
+      "newsDate": "Sun, 20 Dec 2026 08:28:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOclpoOUcyNEp4MXU2cVFjenB0eWR6aFI5RUJNUGhhU1ZPb0JST0dwb2VVQkhuenZzNDYzVk9vZ1JRS1JQcVRDbTN5MTJDZUpBVlHSAVBBVV95cUxPWkJoQXNkbW4tMGJBZlNRNy1wY2RMZldqR2t1Mm5zTUxQWk91bEVyUzJGc2ttN1hOLUJ6ek5sRnJ4VTBKQl9fd0ljRHBRQmtlSw?oc=5",
+      "desc": "【ETtoday財經雲】不是輝達、台積電！外媒點名「這3檔怪獸股」　值得穩抱20年",
       "impactTargets": [
         "t_2330"
       ],
@@ -397,15 +397,15 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 2330 台積電",
+      "name": "⚡ 台積電2030年股價至少翻倍？外媒估算3...",
       "date": "12-20",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "2330 台積電",
-      "newsSource": "CMoney",
-      "newsDate": "Sun, 20 Dec 2026 03:16:08 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tQW9MMWNoc05BSWtiRWZpTXltdk91Nll4M3hTQWhsT3hGUnFyTW9rTVJlaURWN0JTWlVTcUw1MnVXemJ0X1JRU2JFelFDWkxzYkxEVjJ0Zk0?oc=5",
-      "desc": "【CMoney】2330 台積電",
+      "newsTitle": "台積電2030年股價至少翻倍？外媒估算3種情境 樂觀目標上看914美元",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Fri, 18 Dec 2026 06:41:27 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMilANBVV95cUxQeF9CY2ZJc0xaVi0tcTNWN1lhU21KTXlsek4zZGdWc1V1ZllYa2F1MkJRR1dJeDc5Rk5zZkFEVU9aZnpIUjlOMkdIazFFclN4Y2IwS01LVHNoWUtub291UDFkNTQwSnFVMDhxVEd3SzJnaktDR0dWaThpdGhwZm1uM2Fna2Y4WjhYRUxlWFExRzJOWDg5NGFKMHAyYm1hQm9tLTVTUEVNVmRmYXdyMW1DM2FWUktxVWFwd284VWluLW9EYVJLbEZXa2lndHZwcWtYaVJCZW10R0pZSHpxb3lvbWY3dHBYU2ZFdWVUQmR5S3Y1MDk2cWJ0RS1pMk00bVhkNDFoTFZpS2FCa1RDeGxBRlI0VVFpektLSjR1QnZCNFdnQnptbmdqcGZWSVFCNmwxeUVmenlsZlJvN25uMldpSm9teEY4S00zRVlpb3FZSkhvWXJZRnpVWlJHMU45eUpPc0xSTXhRR0xpRUlDR3hRVFlxYXJUSHg4dFRhUlB2THB0TGxPRmlLd2s4b3dFYXl1MVNJWQ?oc=5",
+      "desc": "【Yahoo股市】台積電2030年股價至少翻倍？外媒估算3種情境 樂觀目標上看914美元",
       "impactTargets": [
         "t_2330"
       ],
@@ -621,7 +621,7 @@
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
       "price": 3677.9,
       "currency": "美元",
-      "change_pct": -0.32,
+      "change_pct": -1.61,
       "gold_units": {
         "oz_usd": 3677.9,
         "gram_twd": 3910.4,
