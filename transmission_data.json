@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-19 23:45",
+  "updatedAt": "2026-12-20 04:07",
   "events": [
     {
       "id": "e_breaking_1",
       "name": "⚡ 輝達風波未歇！台積電獲利成長強勁 美媒點...",
-      "date": "12-19",
+      "date": "12-20",
       "category": "突發半導體",
       "isBreaking": true,
       "newsTitle": "輝達風波未歇！台積電獲利成長強勁 美媒點名AI股投資首選",
@@ -23,12 +23,12 @@
     {
       "id": "e_breaking_2",
       "name": "⚡ 台積電國泰65購01 亮眼",
-      "date": "12-19",
+      "date": "12-20",
       "category": "突發半導體",
       "isBreaking": true,
       "newsTitle": "台積電國泰65購01 亮眼",
       "newsSource": "經濟日報",
-      "newsDate": "Sat, 19 Dec 2026 15:21:46 GMT",
+      "newsDate": "Sat, 19 Dec 2026 15:10:44 GMT",
       "newsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xb3ZQUE01eHMwRk9Ra2YtYVpIWXBYcFVEc2F0c3JRRUZlYXNyR3Q5dDR0cFQtMGNjU0tFR1U1OF8ySkVDZkt2dVhrVjFwN09jaWhSS0MxcFpwZ9IBX0FVX3lxTE8tTnByRVBqYXhPX3NRNEl1cnk0TDhTSy00X0ZWY0s1enJ6YV83ZTJpYzNuWTJsT3Raay04UHh6Wmd4YTI5ajNydkVFdGFqR1VhRE1aUnpBbDVvX3J3cmRV?oc=5",
       "desc": "【經濟日報】台積電國泰65購01 亮眼",
       "impactTargets": [
@@ -42,7 +42,7 @@
     {
       "id": "e_breaking_3",
       "name": "⚡ 台積電2030年股價至少翻倍？外媒估算3...",
-      "date": "12-19",
+      "date": "12-20",
       "category": "突發半導體",
       "isBreaking": true,
       "newsTitle": "台積電2030年股價至少翻倍？外媒估算3種情境 樂觀目標上看914美元",
@@ -60,15 +60,15 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 台積電帶動效應德國薩克森邦21機構打造台...",
-      "date": "12-19",
+      "name": "⚡ 2330 台積電",
+      "date": "12-20",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電帶動效應德國薩克森邦21機構打造台灣樞紐| 國際",
-      "newsSource": "中央社 CNA",
-      "newsDate": "Sat, 19 Dec 2026 08:47:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPZGktRk5zRndBQk9TTEFPRHZuVGVYblQ0QW4xcGUtWU9QdGxlMll5TUU2emJPazNVczJkTHNmdjJieDBNaUQtLXJXVXV3SlJieks5RU9QX01LcG9lUndn?oc=5",
-      "desc": "【中央社 CNA】台積電帶動效應德國薩克森邦21機構打造台灣樞紐| 國際",
+      "newsTitle": "2330 台積電",
+      "newsSource": "CMoney",
+      "newsDate": "Sun, 20 Dec 2026 03:16:08 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tQW9MMWNoc05BSWtiRWZpTXltdk91Nll4M3hTQWhsT3hGUnFyTW9rTVJlaURWN0JTWlVTcUw1MnVXemJ0X1JRU2JFelFDWkxzYkxEVjJ0Zk0?oc=5",
+      "desc": "【CMoney】2330 台積電",
       "impactTargets": [
         "t_2330"
       ],
