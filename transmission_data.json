@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 10:38",
+  "updatedAt": "2026-12-20 15:58",
   "events": [
     {
       "id": "e_breaking_1",
@@ -41,15 +41,15 @@
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 不是輝達、台積電！外媒點名「這3檔怪獸股...",
+      "name": "⚡ 【即時新聞】外資積極回補敲進，台積電盤中...",
       "date": "12-20",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "不是輝達、台積電！外媒點名「這3檔怪獸股」　值得穩抱20年",
-      "newsSource": "ETtoday財經雲",
-      "newsDate": "Sun, 20 Dec 2026 08:28:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOclpoOUcyNEp4MXU2cVFjenB0eWR6aFI5RUJNUGhhU1ZPb0JST0dwb2VVQkhuenZzNDYzVk9vZ1JRS1JQcVRDbTN5MTJDZUpBVlHSAVBBVV95cUxPWkJoQXNkbW4tMGJBZlNRNy1wY2RMZldqR2t1Mm5zTUxQWk91bEVyUzJGc2ttN1hOLUJ6ek5sRnJ4VTBKQl9fd0ljRHBRQmtlSw?oc=5",
-      "desc": "【ETtoday財經雲】不是輝達、台積電！外媒點名「這3檔怪獸股」　值得穩抱20年",
+      "newsTitle": "【即時新聞】外資積極回補敲進，台積電盤中出面穩盤上漲35元收2,125元！",
+      "newsSource": "CMoney投資網誌",
+      "newsDate": "Sun, 20 Dec 2026 14:31:52 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSTZQQmxXeEhtX0RXUjBwbWNJVG4ybV9EMWJ5ak4wNUJPSjNFZjI4WExiOVlqTEwxYkx0WjZYQkxOZWxnNVJmaksxV0xxRlZJeFNMaTUwRF80a1JUZExYeklTdXBqclB6dzhCY09kSmhxNGtsbExNdjZMZlFDbllUSkZ2YzVZeE83Z0dxUVBsa3A?oc=5",
+      "desc": "【CMoney投資網誌】【即時新聞】外資積極回補敲進，台積電盤中出面穩盤上漲35元收2,125元！",
       "impactTargets": [
         "t_2330"
       ],
