@@ -125,7 +125,7 @@
       </button>
       <div class="hidden lg:flex items-center space-x-2 text-xs text-slate-400 bg-slate-900/80 px-2.5 py-1 rounded-full border border-slate-800">
         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-        <span id="lastUpdateBadge">2026-12-20 19:55 實時更新</span>
+        <span id="lastUpdateBadge">2026-12-20 23:12 實時更新</span>
       </div>
       <button id="resetViewBtn" class="text-xs px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 transition flex items-center space-x-1">
         <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
@@ -336,7 +336,7 @@
 
     // 內嵌完整資料，避免本地 file:// 協議被瀏覽器 CORS 阻擋
     const embeddedGraphData = {
-  "updatedAt": "2026-12-20 19:55",
+  "updatedAt": "2026-12-20 23:12",
   "events": [
     {
       "id": "e_breaking_1",
@@ -359,6 +359,25 @@
     },
     {
       "id": "e_breaking_2",
+      "name": "⚡ 【即時新聞】台積電股價力守平盤之上！法人...",
+      "date": "12-20",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "【即時新聞】台積電股價力守平盤之上！法人點名看好先進製程長線佈局契機",
+      "newsSource": "CMoney投資網誌",
+      "newsDate": "Sun, 20 Dec 2026 22:34:53 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZXg2dWpwQl9QZkZfV3VaOHVSSGVoYUZURDgxYkg3cDlUU2N4UkI1LTI4S1ItQ1hadWwxX0ktWkpXR3dsNFd1NzRncGZrbXNwdnhOY3hvb203Y18tSlZfaFFpTDMybzhSYlhQTzhLNENXdmduQU1QejZEamEyTU9VejB4aTJMRmhhNXl3WGV1M2E?oc=5",
+      "desc": "【CMoney投資網誌】【即時新聞】台積電股價力守平盤之上！法人點名看好先進製程長線佈局契機",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_3",
       "name": "⚡ 台積電花大錢德州設廠「背後1隱憂」！　外...",
       "date": "12-20",
       "category": "突發半導體",
@@ -377,7 +396,7 @@
       ]
     },
     {
-      "id": "e_breaking_3",
+      "id": "e_breaking_4",
       "name": "⚡ 輝達風波未歇！台積電獲利成長強勁 美媒點...",
       "date": "12-20",
       "category": "突發半導體",
@@ -387,25 +406,6 @@
       "newsDate": "Sat, 19 Dec 2026 16:35:10 GMT",
       "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04X2N3VEFUdGNrUml1MllWVFpCaVZpUlNWYkNOcWh2bGVORWJ2bWNVY2lZa1p5b1VqUXlrRXBFeE1yQW5rRUcwOENvVEhMVkE0c1IyQnVpVHFGSzdzQ3RZ0gFkQVVfeXFMTllNNVkxTTZZT2JuY0tVR1NpN1dRcjZCNkRXbnFTLXpzdk5HMXRzajF2ZnEzdmZXbm5aM3RId3NJTHY1bGlpUUItNk13LVVEM2lSaXRJc0RRQTI3UWU0NkdJZ184dg?oc=5",
       "desc": "【自由財經】輝達風波未歇！台積電獲利成長強勁 美媒點名AI股投資首選",
-      "impactTargets": [
-        "t_2330"
-      ],
-      "primaryChain": [
-        "f_foundry",
-        "t_2330"
-      ]
-    },
-    {
-      "id": "e_breaking_4",
-      "name": "⚡ 台積電2030年股價至少翻倍？外媒估算3...",
-      "date": "12-20",
-      "category": "突發半導體",
-      "isBreaking": true,
-      "newsTitle": "台積電2030年股價至少翻倍？外媒估算3種情境 樂觀目標上看914美元",
-      "newsSource": "Yahoo股市",
-      "newsDate": "Fri, 18 Dec 2026 06:41:27 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMilANBVV95cUxQeF9CY2ZJc0xaVi0tcTNWN1lhU21KTXlsek4zZGdWc1V1ZllYa2F1MkJRR1dJeDc5Rk5zZkFEVU9aZnpIUjlOMkdIazFFclN4Y2IwS01LVHNoWUtub291UDFkNTQwSnFVMDhxVEd3SzJnaktDR0dWaThpdGhwZm1uM2Fna2Y4WjhYRUxlWFExRzJOWDg5NGFKMHAyYm1hQm9tLTVTUEVNVmRmYXdyMW1DM2FWUktxVWFwd284VWluLW9EYVJLbEZXa2lndHZwcWtYaVJCZW10R0pZSHpxb3lvbWY3dHBYU2ZFdWVUQmR5S3Y1MDk2cWJ0RS1pMk00bVhkNDFoTFZpS2FCa1RDeGxBRlI0VVFpektLSjR1QnZCNFdnQnptbmdqcGZWSVFCNmwxeUVmenlsZlJvN25uMldpSm9teEY4S00zRVlpb3FZSkhvWXJZRnpVWlJHMU45eUpPc0xSTXhRR0xpRUlDR3hRVFlxYXJUSHg4dFRhUlB2THB0TGxPRmlLd2s4b3dFYXl1MVNJWQ?oc=5",
-      "desc": "【Yahoo股市】台積電2030年股價至少翻倍？外媒估算3種情境 樂觀目標上看914美元",
       "impactTargets": [
         "t_2330"
       ],
