@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 04:39",
+  "updatedAt": "2026-12-21 12:43",
   "events": [
     {
       "id": "e_breaking_1",
@@ -22,34 +22,34 @@
     },
     {
       "id": "e_breaking_2",
-      "name": "⚡ 台積電領軍！權值4強勁揚　台股飆1100...",
+      "name": "⚡ 台達電AI智慧製造方案 斬獲國際電感大廠訂單",
       "date": "12-21",
-      "category": "突發半導體",
+      "category": "突發基建",
       "isBreaking": true,
-      "newsTitle": "台積電領軍！權值4強勁揚　台股飆1100點衝破39500",
-      "newsSource": "ETtoday財經雲",
-      "newsDate": "Mon, 21 Dec 2026 03:11:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNc3JvRUhLUUxRTW1CTi1OcjNFcHVVWGp1VEtmbi1oajVCVGUzWWZRUDlNSWVpOEF6QkItZmJHeFpEaGZndG5QOUF2Q0dTZjdhWVHSAVBBVV95cUxQSXFHS2V1cjBVa0VqOGNiTENuZ3EwaGlNbXNTeGlaZm1Jbk9aOU5FeWxoUFpVaDRUWGZLbzBBNkUzZlY3R1pRbm1OaWFhYklWWg?oc=5",
-      "desc": "【ETtoday財經雲】台積電領軍！權值4強勁揚　台股飆1100點衝破39500",
+      "newsTitle": "台達電AI智慧製造方案 斬獲國際電感大廠訂單",
+      "newsSource": "自由財經",
+      "newsDate": "Mon, 21 Dec 2026 11:49:04 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aOEswZERVWExDNzZQczlieXQ5cEZGZDNSZWFVdms1MEE3WUZ6R3FoTXJsSFdpOXZMZnA4RDl4UWxXdlk3TXFwcFBPQUtzakc4aGdJT0RHekUxaTBlX2xB0gFkQVVfeXFMTnBJdEFxWS1MbzNNZ3BXeEwyTkFiZmVOR3loQjZ0QmFrci1XekF4N1ppMzdORUVVWVZvTGtYQW1mQkx0cE52T29Ta2J0Vm1aTmVyVUNvRXIyendvdVhHb0FuWW90ag?oc=5",
+      "desc": "【自由財經】台達電AI智慧製造方案 斬獲國際電感大廠訂單",
       "impactTargets": [
-        "t_2330"
+        "t_2308"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_server_power",
+        "t_2308"
       ]
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 台積電小心！川普把「台灣製造」扯上中國 ...",
+      "name": "⚡ 〈台幣〉外資回來了！狂掃台股472億點火...",
       "date": "12-21",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電小心！川普把「台灣製造」扯上中國 外媒曝背後代價",
-      "newsSource": "自由財經",
-      "newsDate": "Mon, 21 Dec 2026 02:08:46 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16RjMzd1RRZFkyMXZIbU0zZG41ejc1Zk1DWHd6am5tczhfMGxCNjNNVk9VdXl3M3lxc3pzWG9QOWVrZ05hbk1xMHlVU0ZlNWV3S3lBYnp2SnRhUVJITXlJ0gFkQVVfeXFMUE9NU2g2R1EwLTBLTDVrUGZrVVRheTB2d3V4UHg4dlBFaUpjUFpjc1BRRDdYQWx0RGdBMmxveEpiTmdIQk03d2JfZl9wdEFyUm42YkxUcWY4bFBhdmFYendoSFdrdA?oc=5",
-      "desc": "【自由財經】台積電小心！川普把「台灣製造」扯上中國 外媒曝背後代價",
+      "newsTitle": "〈台幣〉外資回來了！狂掃台股472億點火台積電 台幣急升收33.032元",
+      "newsSource": "鉅亨網",
+      "newsDate": "Mon, 21 Dec 2026 10:19:50 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sSWVFem9ZVU9BczNzeXY1Ny1oTjVXWUJRUXRGQjlubm5kQ01DVXlPcEJGaW9tM2MyV1RzN3doNmhDV3ZsOUhMRmowYjJFN3c?oc=5",
+      "desc": "【鉅亨網】〈台幣〉外資回來了！狂掃台股472億點火台積電 台幣急升收33.032元",
       "impactTargets": [
         "t_2330"
       ],
@@ -60,21 +60,21 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 川普再催Fed降息3個百分點 聲稱10年...",
+      "name": "⚡ 三大法人買賣超 – 外資買超(2330)...",
       "date": "12-21",
-      "category": "突發總經",
+      "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "川普再催Fed降息3個百分點 聲稱10年可為美國賺進20兆美元",
-      "newsSource": "鉅亨網",
-      "newsDate": "Mon, 21 Dec 2026 03:25:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jT01OUExSNjU2QjFGT0RzTk1CRGx4Mk9Ga25fa3p5SEtHYnZ6aXJjYklBU1FPc0NmbE1uNFc1bU5KNVZBUjRQWjRaZGkxMjg?oc=5",
-      "desc": "【鉅亨網】川普再催Fed降息3個百分點 聲稱10年可為美國賺進20兆美元",
+      "newsTitle": "三大法人買賣超 – 外資買超(2330)台積電、(2454)聯發科，投信買超(6669)緯穎、(2382)廣達，法人合計買超602.88億元",
+      "newsSource": "永豐金證券",
+      "newsDate": "Mon, 21 Dec 2026 08:52:29 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMi0wRBVV95cUxNNkVvNWR1NWpCLUNCMmlYTUg3aHFhMEJ4T0xuMExYUGN3eHBjUXBaaHNNTEJBZHBnVHJiS3pWdDlqUlJOLVlKU25CVldreElqVEVKNmh6MXlneUI1WVhibDRCU0xuUWtOREVXTE9aUXJqVHBKeEtUN3FjOTRIZndGbFpENWI4YWlqMmNyOHpIeEtUYjN3bndNcUpWLTRSSnZHOEtvZnUzUmhtNlhJY1phTEVrdmhkU3A5TUhzZkxsVU1zNlBqd25ub0xLWDJxeHB1eFB4V0l3bmp1ajBWQTVOTnYxeXVGMDFIWGhmLWgxaUtveGtBN2VyVG1ZakRNVGxGcWlQc2Y4QnpHdnowYnNkRXZoRkVNOVI4ak45QnRRTVdQS2g1UlcxNnhrc2piUmlnQi1qc190VVFBU1otMnNrdi1RU2VnbG1DT0UweWJOVDdEX09jcWVhTG13a3BIQlJva2otUXpIS0Rzc2U4eUZYY0oyN2NUbTFkd2tUdFRxYmJhWlo3SmpxakNXVmZta0ZmWWFKTjRWdUNsY1M5dmowc2ZhNXBBV0hkMmh1YzZrWHRudnlPb0tMTTNDb0ptb2pFOHUwTmNrNXc4U2ZNVzQ2TWpxeVBLb0ppeXFjUzRfZmwySzhkMk9zY3N3T0JzRXFCNDV3Z29nWnZ1cklTeDNlaHBGUnJsdlNzdkw2TmFibFhtRUduYy1VMnNOSlIzRFM1bnhhMWNMdGNfOFJZZUVCWEZwNFhBbF9NS1VfRWg4NnhORmdHbGt2TWhXQ2EtZUhuZTBV?oc=5",
+      "desc": "【永豐金證券】三大法人買賣超 – 外資買超(2330)台積電、(2454)聯發科，投信買超(6669)緯穎、(2382)廣達，法人合計買超602.88億元",
       "impactTargets": [
-        "t_gold"
+        "t_2330"
       ],
       "primaryChain": [
-        "f_rates",
-        "t_gold"
+        "f_foundry",
+        "t_2330"
       ]
     },
     {
@@ -282,13 +282,13 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3674.0,
+      "price": 3654.1,
       "currency": "美元",
-      "change_pct": -1.71,
+      "change_pct": 0.42,
       "gold_units": {
-        "oz_usd": 3674.0,
-        "gram_twd": 3902.7,
-        "qian_twd": 14635,
+        "oz_usd": 3654.1,
+        "gram_twd": 3881.6,
+        "qian_twd": 14556,
         "usdtwd": 33.04
       }
     },
@@ -366,9 +366,9 @@
       "score": 100,
       "color": "#f59e0b",
       "summary": "全球先進製程獨家王者，吃下 Google TPU、蘋果、輝達、超微訂單，為台股 0050 與 00935 第一大靈魂標的。",
-      "price": 2200.0,
+      "price": 2195.0,
       "currency": "台幣",
-      "change_pct": 10.0
+      "change_pct": 9.75
     },
     {
       "id": "t_2308",
@@ -379,9 +379,9 @@
       "score": 100,
       "color": "#10b981",
       "summary": "通吃 AI 伺服器 DC/DC 電源架構、液冷散熱系統、電動車驅動馬達與 SpaceX 星鏈衛星電源零組件。",
-      "price": 1115.0,
+      "price": 1110.0,
       "currency": "台幣",
-      "change_pct": 21.33
+      "change_pct": 20.78
     },
     {
       "id": "t_0050",
@@ -392,9 +392,9 @@
       "score": 100,
       "color": "#3b82f6",
       "summary": "台灣市值前五十大企業集合，台積電權重突破五成，與外資進出台股脈動亦步亦趨。",
-      "price": 93.1,
+      "price": 93.15,
       "currency": "台幣",
-      "change_pct": 9.53
+      "change_pct": 9.59
     },
     {
       "id": "t_00935",
@@ -405,9 +405,9 @@
       "score": 100,
       "color": "#8b5cf6",
       "summary": "聚焦研發費用佔比高、專利實力強的台股創新高科技黑馬，具備強大進攻彈性。",
-      "price": 45.95,
+      "price": 45.84,
       "currency": "台幣",
-      "change_pct": 12.29
+      "change_pct": 12.02
     },
     {
       "id": "t_1101",
@@ -418,9 +418,9 @@
       "score": 100,
       "color": "#14b8a6",
       "summary": "從傳統水泥龍頭積極轉型為能元科技三元鋰電池、儲能電廠、歐洲低碳建材供應商，高度受碳費政策牽動。",
-      "price": 23.9,
+      "price": 23.95,
       "currency": "台幣",
-      "change_pct": 3.91
+      "change_pct": 4.13
     },
     {
       "id": "t_bank_sp",
@@ -431,9 +431,9 @@
       "score": 100,
       "color": "#06b6d4",
       "summary": "百年企金外匯老字號，資產品質優異、受美台利差與台商跨國貿易金流帶動，具備穩健股利保護。",
-      "price": 50.9,
+      "price": 50.8,
       "currency": "台幣",
-      "change_pct": 3.67
+      "change_pct": 3.46
     },
     {
       "id": "t_bank_sinopac",
@@ -444,9 +444,9 @@
       "score": 100,
       "color": "#ec4899",
       "summary": "大戶投證券數位市佔高、太陽能電廠融資龍頭，兼具台股量能收益與降息週期配息亮點。",
-      "price": 34.15,
+      "price": 34.05,
       "currency": "台幣",
-      "change_pct": -4.21
+      "change_pct": -4.49
     }
   ],
   "links": [
@@ -458,9 +458,9 @@
     },
     {
       "source": "e_breaking_2",
-      "target": "f_foundry",
+      "target": "f_server_power",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發基建"
     },
     {
       "source": "e_breaking_3",
@@ -470,9 +470,9 @@
     },
     {
       "source": "e_breaking_4",
-      "target": "f_rates",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發總經"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_fomc",
