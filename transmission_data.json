@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23 13:19",
+  "updatedAt": "2026-12-23 19:49",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 台積電將超車輝達？美媒點名「3檔AI股」...",
+      "name": "⚡ 晶片管制殺聲隆隆！ 外媒曝「台積電高層看...",
       "date": "12-23",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電將超車輝達？美媒點名「3檔AI股」挑戰7.1兆美元市值 「護國神山」成長門檻最低",
+      "newsTitle": "晶片管制殺聲隆隆！ 外媒曝「台積電高層看多」已悄悄掃貨",
       "newsSource": "Yahoo股市",
-      "newsDate": "Wed, 23 Dec 2026 06:02:43 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOc2haVElCOVVVMnZCa3E1Y2EyUjJXaXRadHRVeGVESHRpbGpFR1FnR2wxYkpFSkt0SUVXMHY2NVA0SE8wLWJSWF9ZU0VIdWdGNzYyaFVWN0ZMYlNNRmhXbktJcjNUa2daUXd6bnozb0k2NFI4NjE0dlA1UExsZjBVSUVYenNBLW5ORmVmNE5qVmlJeklFVDJlZUlVOUVUVXNwUXhISTNwbUhIOGNQY3VJSzJscFdENnJxVTV3MEM5TFR4b3VqS1lZa1FoT3oxT3ZlSlBUVUpVSVpkMDZLY05ld0VQM1lfNlAyaG4xV3NhV2FpYmZCNlpWd3EyVzFocHZjVzVEdWRWWWttdnRYTmVtY1V3aXd4OWkxRFRrVjA1dll2dkhONE5RRGF2eU5YaGZvb3pQbFpNX0ZycllNcEt6ZUU5Q0FGMGVwZ3l6dG9jSEk3QTRRVEJ4a2ZLSDhHcnhMaTMw?oc=5",
-      "desc": "【Yahoo股市】台積電將超車輝達？美媒點名「3檔AI股」挑戰7.1兆美元市值 「護國神山」成長門檻最低",
+      "newsDate": "Wed, 23 Dec 2026 06:49:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQMVFNaXVpWDh2Y0lCZkFuUnRXcGpWeU1zc3MtcVFYdF9reFJLNUVtN3NtMWNYakdpVE5CMTlGTE1iaERhV21VZ2xxb29XX3ZSZVpqcU1vQzFYb2N5blF3dWdGVklzZWp5MXljREFiSTVuRVpOSDdZallvYkRSYUEwamcwejVISHA0SWhsWDBVLVgxbXlhR2JRaEhpSVZkeTRrWmFOVDAxZDhVQzJ0d1JEZGczTXgzcGM3UHJwYm9FNVRISDBjTXRLVHFpUVVjenBXSzNfR2ZWWVEtalh1NTlRUnQwQXpxcDhXMTRWZWRwclc5UXBuVGE0NGIxUzBBWXFleEtvdVdJbTBhM0VJQzJUX2J2OU1EQnRxeHY2MnJwMEZOWDdvdFNTNVY4eUkxLTdEWVd6Ql80bGFoLWZCbHpRWG5vUWx4dEZJUktNSnFXWmU3Z19nWnNkeUNFREF2eVpSeWtzaXVPQ2phUVllcmt2RHJ4aw?oc=5",
+      "desc": "【Yahoo股市】晶片管制殺聲隆隆！ 外媒曝「台積電高層看多」已悄悄掃貨",
       "impactTargets": [
         "t_2330"
       ],
@@ -41,15 +41,15 @@
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 台化攻半導體材料大突破 碳化矽晶圓已達功...",
+      "name": "⚡ 美股早盤／美11月核心PCE創3年以來新...",
       "date": "12-23",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台化攻半導體材料大突破 碳化矽晶圓已達功率晶片規格",
-      "newsSource": "經濟日報",
-      "newsDate": "Tue, 22 Dec 2026 18:20:25 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hM1R1Y3NOYk9WYTJ2ck45TkdfdkxmaTdWMFNaTFo2ZlhDNVp1dkRZNE5oVmpZQUlBQkJQUks5YlhtcU9KaDJwVEk4NVg5WjBWRC12ZFR3RXRFUdIBX0FVX3lxTE1hV2lFcWF6b1h2cWhXV1M1SlBuMHZsV0dzMU9NSndsajVEZ1JUYU5JUzBRQUpCckhUNS1UNm8xR1otTnV6TE0wSHM4Q2U0eXhValVGNE5oNy1ReWRLbkJv?oc=5",
-      "desc": "【經濟日報】台化攻半導體材料大突破 碳化矽晶圓已達功率晶片規格",
+      "newsTitle": "美股早盤／美11月核心PCE創3年以來新高！費半跌近1%、Anthropic反漲近5% 台積電ADR跌逾1%、夜盤漲175點",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Wed, 23 Dec 2026 14:50:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMitANBVV95cUxQa01peEZ6bVNxLVU4UEluY2JXdDlSbUNqVDltTW9YeGc0QUo5WEF3dW5vOUtHYVI0TFdnSWRqMzFnQnFsU1k3NlRMNExNM2pVQXRrSjgzSWVtQk5tS2lLWVhHajRWNzRTVnVkS1dYSFoyb2dUMWl0UXpyZHpIclVELUJuZkNmSGQ2OTM0UkVkZHJYSFdzWUlqVDNiVmtHMVR0WXpKQUxRNTFheUUtbVhMVDVUQlF6NkhFV1VNQXRfbXlxSmxHcU5ncXdxem05VDhvMHU0MGY2Mm96R2dxM1E5UFJmZG80R0lUa0EzV2JmWkI4SE9FQ2g5SG9xa2hlM0pmbkpWRktYc25FQXlRMlNFV3RfZlhMUDl3dmlsbEVUUi12RDFVNWlURjBvbGM0S2w4VmhNSnJCbXQ0VXczeUVheFpXTEFRNll2aDM4aHg5MWdoemlQY21GVkpSVFFydHl2SHpDcmZLUnBJRmVrRU1WM1h1ZTh2c2RuT08tU0JfdnZobkllaXpyMzNjdm1HSkdiQ1RMZlNzR3d3bkpmX3Y0TlJQNFppdVFwTUR4QjRINTJ0OGdS?oc=5",
+      "desc": "【Yahoo股市】美股早盤／美11月核心PCE創3年以來新高！費半跌近1%、Anthropic反漲近5% 台積電ADR跌逾1%、夜盤漲175點",
       "impactTargets": [
         "t_2330"
       ],
@@ -60,21 +60,21 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 美股收盤》晶片管制法案衝擊！費半重挫4....",
+      "name": "⚡ 美11月核心PCE創3年新高 加劇聯準會...",
       "date": "12-23",
-      "category": "突發半導體",
+      "category": "突發總經",
       "isBreaking": true,
-      "newsTitle": "美股收盤》晶片管制法案衝擊！費半重挫4.57％ 台積電ADR跌逾3％",
+      "newsTitle": "美11月核心PCE創3年新高 加劇聯準會明年升息壓力",
       "newsSource": "自由財經",
-      "newsDate": "Tue, 22 Dec 2026 21:58:19 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKd2NxckRiUVhueG9ueHNuWGJwQldKUXFURWFwVERTOUdBa2xCSEN3YnF5QnhMTE4wR3Q3N0taQTdSQTI5VHlVeHptZGxMRTJ6cUJkSWpKZHVBMUZRZ2400gFkQVVfeXFMTXA0VEFUcmFCaVpEby1ubVQ1N09QM1FmaGN0ekNPZXBEaUZ3MmRNdDB2Y2pTbkJpWGktRWpkSDJ3dzUwMXV3RmZPbUlJS0tSU0kyWjkzM3JUQXYxUlg4RTZTdUl0Uw?oc=5",
-      "desc": "【自由財經】美股收盤》晶片管制法案衝擊！費半重挫4.57％ 台積電ADR跌逾3％",
+      "newsDate": "Wed, 23 Dec 2026 14:19:31 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MY1hGY1RzX2pPbmQ0VHZUNTEyWEZ5aGJNRmQ0TUZITUpjMmhfc3lrUDBmX1RkdHVZdlMydnhaZmtod2EwV3Vpa0Mzdy1JWlZJc19wSk5LM3hYQ0ZCeF9N0gFkQVVfeXFMTXJLTVA3SkZwb1IwRnhrNXlVUEhDSmRtZ1d6bjE5UU1rZ3VOUEl3WWI1UUt2b3p2Qkt2MS1tdXFROEx6RWh0Ql85SjZBbDN1MFhVUnJIci04WS1BT3VWTDI5cTNnXw?oc=5",
+      "desc": "【自由財經】美11月核心PCE創3年新高 加劇聯準會明年升息壓力",
       "impactTargets": [
-        "t_2330"
+        "t_gold"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_rates",
+        "t_gold"
       ]
     },
     {
@@ -282,14 +282,14 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3615.5,
+      "price": 3622.6,
       "currency": "美元",
-      "change_pct": -1.7,
+      "change_pct": -1.5,
       "gold_units": {
-        "oz_usd": 3615.5,
-        "gram_twd": 3840.6,
-        "qian_twd": 14402,
-        "usdtwd": 33.04
+        "oz_usd": 3622.6,
+        "gram_twd": 3850.5,
+        "qian_twd": 14439,
+        "usdtwd": 33.06
       }
     },
     {
@@ -301,9 +301,9 @@
       "score": 100,
       "color": "#38bdf8",
       "summary": "高度權重於 Google、Tesla、NVIDIA 等科技七雄，受美債殖利率、AI 資本支出與美股四巫日直接牽動。",
-      "price": 669.19,
+      "price": 674.51,
       "currency": "美元",
-      "change_pct": 6.81
+      "change_pct": 5.57
     },
     {
       "id": "t_voo",
@@ -314,9 +314,9 @@
       "score": 100,
       "color": "#60a5fa",
       "summary": "美國整體經濟與大盤風向球，均衡涵蓋科技、金融、傳產，防禦與成長並重。",
-      "price": 669.94,
+      "price": 673.54,
       "currency": "美元",
-      "change_pct": 5.83
+      "change_pct": 5.27
     },
     {
       "id": "t_googl",
@@ -327,9 +327,9 @@
       "score": 100,
       "color": "#f97316",
       "summary": "AI 搜尋、YouTube 廣告、Google Cloud 以及自研 TPU 算力生態，直接向外牽動台灣代工與散熱鏈。",
-      "price": 289.92,
+      "price": 289.07,
       "currency": "美元",
-      "change_pct": 10.42
+      "change_pct": 8.67
     },
     {
       "id": "t_tsla",
@@ -340,9 +340,9 @@
       "score": 100,
       "color": "#ef4444",
       "summary": "交車數據、FSD 自動駕駛商業化進度、Dojo 算力中心與能源儲能 Megapack 成長動能。",
-      "price": 392.16,
+      "price": 392.915,
       "currency": "美元",
-      "change_pct": 7.09
+      "change_pct": 8.07
     },
     {
       "id": "t_spacex",
@@ -470,9 +470,9 @@
     },
     {
       "source": "e_breaking_4",
-      "target": "f_foundry",
+      "target": "f_rates",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發總經"
     },
     {
       "source": "e_fomc",
