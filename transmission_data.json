@@ -1,8 +1,46 @@
 {
-  "updatedAt": "2026-12-23 05:16",
+  "updatedAt": "2026-12-23 13:19",
   "events": [
     {
       "id": "e_breaking_1",
+      "name": "⚡ 台積電將超車輝達？美媒點名「3檔AI股」...",
+      "date": "12-23",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "台積電將超車輝達？美媒點名「3檔AI股」挑戰7.1兆美元市值 「護國神山」成長門檻最低",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Wed, 23 Dec 2026 06:02:43 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOc2haVElCOVVVMnZCa3E1Y2EyUjJXaXRadHRVeGVESHRpbGpFR1FnR2wxYkpFSkt0SUVXMHY2NVA0SE8wLWJSWF9ZU0VIdWdGNzYyaFVWN0ZMYlNNRmhXbktJcjNUa2daUXd6bnozb0k2NFI4NjE0dlA1UExsZjBVSUVYenNBLW5ORmVmNE5qVmlJeklFVDJlZUlVOUVUVXNwUXhISTNwbUhIOGNQY3VJSzJscFdENnJxVTV3MEM5TFR4b3VqS1lZa1FoT3oxT3ZlSlBUVUpVSVpkMDZLY05ld0VQM1lfNlAyaG4xV3NhV2FpYmZCNlpWd3EyVzFocHZjVzVEdWRWWWttdnRYTmVtY1V3aXd4OWkxRFRrVjA1dll2dkhONE5RRGF2eU5YaGZvb3pQbFpNX0ZycllNcEt6ZUU5Q0FGMGVwZ3l6dG9jSEk3QTRRVEJ4a2ZLSDhHcnhMaTMw?oc=5",
+      "desc": "【Yahoo股市】台積電將超車輝達？美媒點名「3檔AI股」挑戰7.1兆美元市值 「護國神山」成長門檻最低",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_2",
+      "name": "⚡ 台積電2董事抄底！共砸2640萬加碼AD...",
+      "date": "12-23",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "台積電2董事抄底！共砸2640萬加碼ADR　外媒曝AI怕過頭",
+      "newsSource": "ETtoday財經雲",
+      "newsDate": "Wed, 23 Dec 2026 07:29:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCOUwwZndVT3huNzNpWmRBcFowRjFIQUpRVXVFUDlYQnFhUkdlcERUaDlndnoyb1VwMG9fNndodHJkaWtOaFJON2h1VHp5MnQyZ3fSAVBBVV95cUxPYkl6ZmVEWWN6VVBSN0xwaUJUeW5XTmNsSmVMdlZ4b0s4b0M0eTFXUzMwVThiSml6eFhWcTA4UEt2THozTlpKb0JkVERKYXdFOA?oc=5",
+      "desc": "【ETtoday財經雲】台積電2董事抄底！共砸2640萬加碼ADR　外媒曝AI怕過頭",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_3",
       "name": "⚡ 台化攻半導體材料大突破 碳化矽晶圓已達功...",
       "date": "12-23",
       "category": "突發半導體",
@@ -21,54 +59,16 @@
       ]
     },
     {
-      "id": "e_breaking_2",
-      "name": "⚡ 台股又摜破3萬8！台積電領逾1100家跳...",
-      "date": "12-23",
-      "category": "突發半導體",
-      "isBreaking": true,
-      "newsTitle": "台股又摜破3萬8！台積電領逾1100家跳水 指數跌逾千點",
-      "newsSource": "自由財經",
-      "newsDate": "Wed, 23 Dec 2026 01:50:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlYnJsTUhwcGJPQzZiYnhMaVJmbGpDaVo4OFVVZVZSR2RUMkszU3ppQjQ3RUxRMk1sN3F1UGpWX2xhMFJKMXpUMEVlRGlRQ0FkVTdJdkpyNEtWSGQySXg40gFkQVVfeXFMT0NwN29CUEhnaFBqWHNqUS1yRkNQaTBSclVwb1Rmdl9odnRkWmdlTXowSkhOaXdOaVNBdi0zb21zX0E0UlhrVjEyd0F2emRzYmdxbWlkSUhGbnNuNWNzTnVLZWZadA?oc=5",
-      "desc": "【自由財經】台股又摜破3萬8！台積電領逾1100家跳水 指數跌逾千點",
-      "impactTargets": [
-        "t_2330"
-      ],
-      "primaryChain": [
-        "f_foundry",
-        "t_2330"
-      ]
-    },
-    {
-      "id": "e_breaking_3",
-      "name": "⚡ 台積電鳳凰城廠效應南擴10家供應商布局1...",
-      "date": "12-23",
-      "category": "突發半導體",
-      "isBreaking": true,
-      "newsTitle": "台積電鳳凰城廠效應南擴10家供應商布局1.5小時車程外| 產經",
-      "newsSource": "中央社 CNA",
-      "newsDate": "Wed, 23 Dec 2026 01:16:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xMm5RaDJaWHdoM3VNRmU4aDZDdFoxYVJ2VUxYLTRDdVN6bkd5RXFqS1Vxb0hDajIxLUU4bVoyS3Q2bWwtNmV4UWFLa1FCUjVuazF6Qmw5bnhQdWRySkE?oc=5",
-      "desc": "【中央社 CNA】台積電鳳凰城廠效應南擴10家供應商布局1.5小時車程外| 產經",
-      "impactTargets": [
-        "t_2330"
-      ],
-      "primaryChain": [
-        "f_foundry",
-        "t_2330"
-      ]
-    },
-    {
       "id": "e_breaking_4",
-      "name": "⚡ 台股盤中暴跌逾千點！台積電重挫60元，A...",
+      "name": "⚡ 美股收盤》晶片管制法案衝擊！費半重挫4....",
       "date": "12-23",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台股盤中暴跌逾千點！台積電重挫60元，AI高價股慘摔 原因曝光",
-      "newsSource": "財訊",
-      "newsDate": "Wed, 23 Dec 2026 02:33:32 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9zSTcweTFndDI5U1NoeHFWSnlpa3g3clg4QmpFWjZrLU45MHZNNU5vRjJaeW9jM1NkaDZJUzlPSGFvdHUtUUdBR09lbTVDbGlaOEFaWjhidUlWeXFjYzFhQ0JJNTFpaC14UzdkaUpnblliLUtudUFfd0VBYw?oc=5",
-      "desc": "【財訊】台股盤中暴跌逾千點！台積電重挫60元，AI高價股慘摔 原因曝光",
+      "newsTitle": "美股收盤》晶片管制法案衝擊！費半重挫4.57％ 台積電ADR跌逾3％",
+      "newsSource": "自由財經",
+      "newsDate": "Tue, 22 Dec 2026 21:58:19 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKd2NxckRiUVhueG9ueHNuWGJwQldKUXFURWFwVERTOUdBa2xCSEN3YnF5QnhMTE4wR3Q3N0taQTdSQTI5VHlVeHptZGxMRTJ6cUJkSWpKZHVBMUZRZ2400gFkQVVfeXFMTXA0VEFUcmFCaVpEby1ubVQ1N09QM1FmaGN0ekNPZXBEaUZ3MmRNdDB2Y2pTbkJpWGktRWpkSDJ3dzUwMXV3RmZPbUlJS0tSU0kyWjkzM3JUQXYxUlg4RTZTdUl0Uw?oc=5",
+      "desc": "【自由財經】美股收盤》晶片管制法案衝擊！費半重挫4.57％ 台積電ADR跌逾3％",
       "impactTargets": [
         "t_2330"
       ],
@@ -282,14 +282,14 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3598.9,
+      "price": 3615.5,
       "currency": "美元",
-      "change_pct": -2.15,
+      "change_pct": -1.7,
       "gold_units": {
-        "oz_usd": 3598.9,
-        "gram_twd": 3832.2,
-        "qian_twd": 14371,
-        "usdtwd": 33.12
+        "oz_usd": 3615.5,
+        "gram_twd": 3840.6,
+        "qian_twd": 14402,
+        "usdtwd": 33.04
       }
     },
     {
@@ -366,9 +366,9 @@
       "score": 100,
       "color": "#f59e0b",
       "summary": "全球先進製程獨家王者，吃下 Google TPU、蘋果、輝達、超微訂單，為台股 0050 與 00935 第一大靈魂標的。",
-      "price": 2085.0,
+      "price": 2065.0,
       "currency": "台幣",
-      "change_pct": -0.24
+      "change_pct": -1.2
     },
     {
       "id": "t_2308",
@@ -379,9 +379,9 @@
       "score": 100,
       "color": "#10b981",
       "summary": "通吃 AI 伺服器 DC/DC 電源架構、液冷散熱系統、電動車驅動馬達與 SpaceX 星鏈衛星電源零組件。",
-      "price": 1010.0,
+      "price": 990.0,
       "currency": "台幣",
-      "change_pct": -2.42
+      "change_pct": -4.35
     },
     {
       "id": "t_0050",
@@ -392,9 +392,9 @@
       "score": 100,
       "color": "#3b82f6",
       "summary": "台灣市值前五十大企業集合，台積電權重突破五成，與外資進出台股脈動亦步亦趨。",
-      "price": 87.6,
+      "price": 87.05,
       "currency": "台幣",
-      "change_pct": -2.61
+      "change_pct": -3.22
     },
     {
       "id": "t_00935",
@@ -405,9 +405,9 @@
       "score": 100,
       "color": "#8b5cf6",
       "summary": "聚焦研發費用佔比高、專利實力強的台股創新高科技黑馬，具備強大進攻彈性。",
-      "price": 42.41,
+      "price": 42.11,
       "currency": "台幣",
-      "change_pct": -4.7
+      "change_pct": -5.37
     },
     {
       "id": "t_1101",
@@ -431,9 +431,9 @@
       "score": 100,
       "color": "#06b6d4",
       "summary": "百年企金外匯老字號，資產品質優異、受美台利差與台商跨國貿易金流帶動，具備穩健股利保護。",
-      "price": 49.85,
+      "price": 49.95,
       "currency": "台幣",
-      "change_pct": 0.0
+      "change_pct": 0.2
     },
     {
       "id": "t_bank_sinopac",
@@ -444,9 +444,9 @@
       "score": 100,
       "color": "#ec4899",
       "summary": "大戶投證券數位市佔高、太陽能電廠融資龍頭，兼具台股量能收益與降息週期配息亮點。",
-      "price": 31.75,
+      "price": 31.95,
       "currency": "台幣",
-      "change_pct": -11.31
+      "change_pct": -10.75
     }
   ],
   "links": [
