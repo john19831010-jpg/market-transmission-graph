@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24 19:50",
+  "updatedAt": "2026-12-24 23:58",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 川普：晶片來自台灣 台積電市占近100%",
+      "name": "⚡ 美股收盤》迎耶誕行情！道瓊上漲432點 ...",
       "date": "12-24",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "川普：晶片來自台灣 台積電市占近100%",
-      "newsSource": "中央社 CNA",
-      "newsDate": "Thu, 24 Dec 2026 09:09:39 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nckI0NnowTUJ5cmRQWjZoUmVfZjl0MEJrUHluam1zT3hfckpYT1EyT3pDc1BnZmh0bV8tWVNCUHkza19yQ2JGdUxKdHREZ1l3UWJOeWIydlJfVGc?oc=5",
-      "desc": "【中央社 CNA】川普：晶片來自台灣 台積電市占近100%",
+      "newsTitle": "美股收盤》迎耶誕行情！道瓊上漲432點 台積電ADR反跌",
+      "newsSource": "自由財經",
+      "newsDate": "Thu, 24 Dec 2026 22:01:26 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJMEdZbm1wR0pQWjVQSHp0Z1BOWS1zWHhVWnZ4SHU4Ui1oSTVLMHItUUpzSWlTZVdubGxmSE9oczFYMThhdzJHLWdXdHpIc3hLZl9CS0tOZmZPdkxnaC1Z0gFkQVVfeXFMTjhSM0lFOXFtOUg5OXM4NmJSaTVBd0t1cTNveHVyR2ZYZnFLdkd2RGROSFRWRmxsd3VGZlZrVy1hd2QxSy1tcDBxY1pBcGU3d0VYZHBfeHZGMHl6MUh2bFMwRy1uag?oc=5",
+      "desc": "【自由財經】美股收盤》迎耶誕行情！道瓊上漲432點 台積電ADR反跌",
       "impactTargets": [
         "t_2330"
       ],
@@ -41,15 +41,15 @@
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 美中延長貿易休戰啟動「耶誕行情」 美股早...",
+      "name": "⚡ 台積電明年產能傳早已賣光！專家示警「不敢...",
       "date": "12-24",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "美中延長貿易休戰啟動「耶誕行情」 美股早盤走高台積電ADR漲0.4％",
-      "newsSource": "自由財經",
-      "newsDate": "Thu, 24 Dec 2026 15:46:03 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0b2NiUW1jOGE3MnQtSUx0RnJfMXlmR01EemV5ZU4xMUQ4SDA3Yjhwb2VXMnFsemJ1c1NXR3paQ3R0czZFNGpUbnRZeUJzY3Z5MThxZDF5Um9aaTZQTVpB0gFkQVVfeXFMT3VMaF96dHRwd29rYzBrYkVNeFlvNFhObjcyS1RhZ1doUElUMF9GVERiQnRYMVFyVXRsUXh5YzdtR2tBMUNnWmRqbl95dzRyNDhROU9kUC1EaXM0UVU4bnZrdzJWVQ?oc=5",
-      "desc": "【自由財經】美中延長貿易休戰啟動「耶誕行情」 美股早盤走高台積電ADR漲0.4％",
+      "newsTitle": "台積電明年產能傳早已賣光！專家示警「不敢太樂觀」：2028年恐迎AI新考驗- 上市櫃",
+      "newsSource": "旺得富理財網",
+      "newsDate": "Thu, 24 Dec 2026 22:39:43 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDdko1TmFZWVR1dDVOeUI2aDVrc3RZZVpWR3QtVWRWeWx2eGg0NWdRMUN6b1ROeGxjM053SEprQzFNWndlU0pCMTdBQmhaYW5MbUp1TDlmdVJONHZfZU04VnRMcTR0NXRvMWc?oc=5",
+      "desc": "【旺得富理財網】台積電明年產能傳早已賣光！專家示警「不敢太樂觀」：2028年恐迎AI新考驗- 上市櫃",
       "impactTargets": [
         "t_2330"
       ],
@@ -287,9 +287,9 @@
       "change_pct": 0.3,
       "gold_units": {
         "oz_usd": 3646.7,
-        "gram_twd": 3867.9,
-        "qian_twd": 14505,
-        "usdtwd": 32.99
+        "gram_twd": 3866.7,
+        "qian_twd": 14500,
+        "usdtwd": 32.98
       }
     },
     {
