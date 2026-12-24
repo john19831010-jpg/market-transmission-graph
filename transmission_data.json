@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24 00:00",
+  "updatedAt": "2026-12-24 05:53",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 晶片管制殺聲隆隆！ 外媒曝「台積電高層看...",
+      "name": "⚡ 台積電美國客戶營收占比約七成，美國力拚半...",
       "date": "12-24",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "晶片管制殺聲隆隆！ 外媒曝「台積電高層看多」已悄悄掃貨",
-      "newsSource": "Yahoo股市",
-      "newsDate": "Wed, 23 Dec 2026 06:49:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQMVFNaXVpWDh2Y0lCZkFuUnRXcGpWeU1zc3MtcVFYdF9reFJLNUVtN3NtMWNYakdpVE5CMTlGTE1iaERhV21VZ2xxb29XX3ZSZVpqcU1vQzFYb2N5blF3dWdGVklzZWp5MXljREFiSTVuRVpOSDdZallvYkRSYUEwamcwejVISHA0SWhsWDBVLVgxbXlhR2JRaEhpSVZkeTRrWmFOVDAxZDhVQzJ0d1JEZGczTXgzcGM3UHJwYm9FNVRISDBjTXRLVHFpUVVjenBXSzNfR2ZWWVEtalh1NTlRUnQwQXpxcDhXMTRWZWRwclc5UXBuVGE0NGIxUzBBWXFleEtvdVdJbTBhM0VJQzJUX2J2OU1EQnRxeHY2MnJwMEZOWDdvdFNTNVY4eUkxLTdEWVd6Ql80bGFoLWZCbHpRWG5vUWx4dEZJUktNSnFXWmU3Z19nWnNkeUNFREF2eVpSeWtzaXVPQ2phUVllcmt2RHJ4aw?oc=5",
-      "desc": "【Yahoo股市】晶片管制殺聲隆隆！ 外媒曝「台積電高層看多」已悄悄掃貨",
+      "newsTitle": "台積電美國客戶營收占比約七成，美國力拚半導體製造自主壓力大",
+      "newsSource": "TechNews 科技新報",
+      "newsDate": "Thu, 24 Dec 2026 04:14:43 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWVpck5pcG5NeHlpSTIwUVVoRjJtaXhscDhXTFVlNGZnQmtMUEd3MFVGN3pyZ0Z1dnFtRHI1X05YQmJKdHpQcURlZkVMUWVmQkJWWHdxMTdmdkZrVDBzdHA2VWF2RnVmY0dRTEprcTU3b0NFVzY3REpTVjlXc1BCWEM5MG1YVnJCLUhfdzJXR2VuZw?oc=5",
+      "desc": "【TechNews 科技新報】台積電美國客戶營收占比約七成，美國力拚半導體製造自主壓力大",
       "impactTargets": [
         "t_2330"
       ],
@@ -22,6 +22,44 @@
     },
     {
       "id": "e_breaking_2",
+      "name": "⚡ 美國出口管制升級 法人看半導體客戶規畫台...",
+      "date": "12-24",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "美國出口管制升級 法人看半導體客戶規畫台積電可豁免直接責任",
+      "newsSource": "UDN",
+      "newsDate": "Thu, 24 Dec 2026 04:07:38 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SNHFTRU5mbmtwcldUQmlIWm9WU1NNbGJBWFlpNnRtUzNaa09DNFRSNVl5Smxna2RZYTNrVVpiT0hBRkRCUWlRNm9GQzh2ZXdD0gFWQVVfeXFMTXppSFZNWUhfUWtlTmVLRTVRZTltLVF6T0dWZUpsb05HUndFZFFJNk9UUU1DRndDelNkZWFXUXFJQUZQM2ZUR0oxNjFpb21oOEpsdGZhN3c?oc=5",
+      "desc": "【UDN】美國出口管制升級 法人看半導體客戶規畫台積電可豁免直接責任",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_3",
+      "name": "⚡ 【Hot台股】台積電漲75元強撐台股 網...",
+      "date": "12-24",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "【Hot台股】台積電漲75元強撐台股 網喊「國安不要只會拉台積啊」分析師：拉回再找買點",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Thu, 24 Dec 2026 03:54:15 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOWmQ3cFpuV05GdHEwU09pTV9WNUJ6YXFDX2ZuclBqeHNYOXpHQW5jbllFeEl1ZTkxMFpGaWJTWEZHXzA3UFQybHdGaXZpR0xfNmRWZWdueTBfdlZCREZhUkk3VHhMSVk2ZDJ5OU56bTNqekJNMDB4N3lxQTRfNzEzaHMtbmQtZFZHeTBtbm5lUmI4aUU4TjVBa3FTQkZ3SFRHVDg5azQxTWIybmN6Y2dnbnF2TUhicUIwcTJkVGdTd0FWMmZmc05NaWdhWUFEdTRvenpnYTAyNzZuZnM1QmpXbUFvUDdZS08wWlJKczdNeEFlcnUwZTFnOUFweFpEUER1WG1GSG1kS3hObkhhdmdKXzZHMGZRQlJKQldFS29ENW1haGtJYnZTbThZMDB0a0swYktnYTZReHhuY2VzSkd1cFgwVFFNTnVVX2lxeVROcWdiV1VNQ0RaUzFERE42cmMwVU9aUkNLNDRMenNuY1cteHM2QXJqTkpWMXBKX0oweXd0NDByZm9GeURMZEVsQjhISHdTdFF3X19SV3lKX3k5c0tFQS1xNFdSNlk5eVVwNlB1V0FTNjY5SHFNX2d3R3hEeHFmS0N1VU9FS1N4SkNrLXNINEdBVHRaZkZ2TW1lMFVKTGVrNzRWMGN2TExoNE1uNERxZ2pjWEZINWNqQkpEVjRwLVhvN0tQaDdDVUJvQjV3dTBLMHlnTzNNdzNvb2c?oc=5",
+      "desc": "【Yahoo股市】【Hot台股】台積電漲75元強撐台股 網喊「國安不要只會拉台積啊」分析師：拉回再找買點",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_4",
       "name": "⚡ 美股收盤》美中貿易休戰延長！道瓊重返5萬...",
       "date": "12-24",
       "category": "突發半導體",
@@ -37,44 +75,6 @@
       "primaryChain": [
         "f_foundry",
         "t_2330"
-      ]
-    },
-    {
-      "id": "e_breaking_3",
-      "name": "⚡ 生前送兒子20張台積電 身故後併計遺產怎...",
-      "date": "12-24",
-      "category": "突發半導體",
-      "isBreaking": true,
-      "newsTitle": "生前送兒子20張台積電 身故後併計遺產怎麼多出1,260萬元？",
-      "newsSource": "財訊",
-      "newsDate": "Wed, 23 Dec 2026 23:00:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WRHFkYkMwWldJdFJVc19BMWVRMzV1SnV0NFZXVzlXMTAyWTdFZTYwRVpGVV85Ync3U1BPMlhYTkdwSGZMMlhvREg1aXlpclYybXphb05NOTNxbHRmTXhiMzFZMklSdEpDVHNfQWd2cjBSRXdTZDROMHJTWQ?oc=5",
-      "desc": "【財訊】生前送兒子20張台積電 身故後併計遺產怎麼多出1,260萬元？",
-      "impactTargets": [
-        "t_2330"
-      ],
-      "primaryChain": [
-        "f_foundry",
-        "t_2330"
-      ]
-    },
-    {
-      "id": "e_breaking_4",
-      "name": "⚡ 馬斯克AI布局再擴張！傳SpaceX將砸...",
-      "date": "12-24",
-      "category": "突發自駕",
-      "isBreaking": true,
-      "newsTitle": "馬斯克AI布局再擴張！傳SpaceX將砸2500億美元 掃貨輝達晶片 | 國際要聞 | 全球",
-      "newsSource": "NOWnews今日新聞",
-      "newsDate": "Wed, 23 Dec 2026 22:51:10 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PVkxBc3pZRmwxNE9waXhTYzdRbUFfM2YxYS1qNG45U0RZSi15ZDVXdkEyNkZhT1NYWGFpVERUNzdpTVk4VWk0dGNCRFU?oc=5",
-      "desc": "【NOWnews今日新聞】馬斯克AI布局再擴張！傳SpaceX將砸2500億美元 掃貨輝達晶片 | 國際要聞 | 全球",
-      "impactTargets": [
-        "t_tsla"
-      ],
-      "primaryChain": [
-        "f_ev_auto",
-        "t_tsla"
       ]
     },
     {
@@ -282,14 +282,14 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3635.0,
+      "price": 3661.3,
       "currency": "美元",
-      "change_pct": -1.17,
+      "change_pct": -0.45,
       "gold_units": {
-        "oz_usd": 3635.0,
-        "gram_twd": 3862.5,
-        "qian_twd": 14484,
-        "usdtwd": 33.05
+        "oz_usd": 3661.3,
+        "gram_twd": 3889.3,
+        "qian_twd": 14585,
+        "usdtwd": 33.04
       }
     },
     {
@@ -366,9 +366,9 @@
       "score": 100,
       "color": "#f59e0b",
       "summary": "全球先進製程獨家王者，吃下 Google TPU、蘋果、輝達、超微訂單，為台股 0050 與 00935 第一大靈魂標的。",
-      "price": 2065.0,
+      "price": 2120.0,
       "currency": "台幣",
-      "change_pct": -1.2
+      "change_pct": -0.24
     },
     {
       "id": "t_2308",
@@ -379,9 +379,9 @@
       "score": 100,
       "color": "#10b981",
       "summary": "通吃 AI 伺服器 DC/DC 電源架構、液冷散熱系統、電動車驅動馬達與 SpaceX 星鏈衛星電源零組件。",
-      "price": 990.0,
+      "price": 1035.0,
       "currency": "台幣",
-      "change_pct": -4.35
+      "change_pct": -1.43
     },
     {
       "id": "t_0050",
@@ -392,9 +392,9 @@
       "score": 100,
       "color": "#3b82f6",
       "summary": "台灣市值前五十大企業集合，台積電權重突破五成，與外資進出台股脈動亦步亦趨。",
-      "price": 87.05,
+      "price": 89.25,
       "currency": "台幣",
-      "change_pct": -3.22
+      "change_pct": -0.83
     },
     {
       "id": "t_00935",
@@ -405,9 +405,9 @@
       "score": 100,
       "color": "#8b5cf6",
       "summary": "聚焦研發費用佔比高、專利實力強的台股創新高科技黑馬，具備強大進攻彈性。",
-      "price": 42.11,
+      "price": 43.11,
       "currency": "台幣",
-      "change_pct": -5.37
+      "change_pct": -2.51
     },
     {
       "id": "t_1101",
@@ -418,9 +418,9 @@
       "score": 100,
       "color": "#14b8a6",
       "summary": "從傳統水泥龍頭積極轉型為能元科技三元鋰電池、儲能電廠、歐洲低碳建材供應商，高度受碳費政策牽動。",
-      "price": 23.45,
+      "price": 24.25,
       "currency": "台幣",
-      "change_pct": 1.3
+      "change_pct": 2.75
     },
     {
       "id": "t_bank_sp",
@@ -431,9 +431,9 @@
       "score": 100,
       "color": "#06b6d4",
       "summary": "百年企金外匯老字號，資產品質優異、受美台利差與台商跨國貿易金流帶動，具備穩健股利保護。",
-      "price": 49.95,
+      "price": 49.55,
       "currency": "台幣",
-      "change_pct": 0.2
+      "change_pct": -1.49
     },
     {
       "id": "t_bank_sinopac",
@@ -444,9 +444,9 @@
       "score": 100,
       "color": "#ec4899",
       "summary": "大戶投證券數位市佔高、太陽能電廠融資龍頭，兼具台股量能收益與降息週期配息亮點。",
-      "price": 31.95,
+      "price": 32.65,
       "currency": "台幣",
-      "change_pct": -10.75
+      "change_pct": -5.36
     }
   ],
   "links": [
@@ -470,9 +470,9 @@
     },
     {
       "source": "e_breaking_4",
-      "target": "f_ev_auto",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發自駕"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_fomc",
