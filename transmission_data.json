@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-25 05:42",
+  "updatedAt": "2026-12-25 13:17",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 阮慕驊點出AI最大隱憂！台積電訂單滿到2...",
+      "name": "⚡ 台積電明年產能傳早已賣光！專家示警「不敢...",
       "date": "12-25",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "阮慕驊點出AI最大隱憂！台積電訂單滿到2027年 小心供應鏈從缺貨走向過剩",
-      "newsSource": "Yahoo股市",
-      "newsDate": "Thu, 24 Dec 2026 23:45:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQd2JIaF9WdGhfYWhQZjI3UnBHSE8zT2dOMUlEU1JsLWllOVJBTi00TG9tdEtITW5HUl9yMDB0RG1FQnpmSFFMdVFJRk1YMHNGWF9GT1pHc3BRTk5oRkNZZ0lGWVV5dTdvWE01emNIdG14Vnd1ZTFkc0hjblZYTWQtQUdXZ3V0X3N4dENsZEtTVExZOGVzbFhFbHl6TGNweEJnYi1KVFJ0ZmYtVU54aERtel9WeF93ZFg4YVdBNFZNY2RZbGExVWNSbTJjY0lWaHprUU14ZGd6ejYtbGk3Qjh1WEljbVdmVTJyWjVSUzNtY1EwZzVndm9BaXlYdG9QbXVPQnRLc1B4N1Vod1ZIYlpKTW9YWERpX1l2c2RrTzJxWElmXzJyRTA2NFhSbTlBbEJ6WU1QSnRJb2FqREFlTWc3ZVdQYjJCWlVQOEF4Z3h5dExVTTVwYlQ2NEJoMVpQRGd4aGdJNEt1dnJwU1VHQWxWTkVnQ3RZU2s4d2JMR180NEdQU0trX045WVktYnJyTHBoWE9QdVhVTlhRalgtQzBTV0diODV2V3VXYmgwSmdBX1l5c1lkZHJjaVV3eUdQWHYyWVE?oc=5",
-      "desc": "【Yahoo股市】阮慕驊點出AI最大隱憂！台積電訂單滿到2027年 小心供應鏈從缺貨走向過剩",
+      "newsTitle": "台積電明年產能傳早已賣光！專家示警「不敢太樂觀」：2028年恐迎AI新考驗- 上市櫃",
+      "newsSource": "旺得富理財網",
+      "newsDate": "Thu, 24 Dec 2026 22:39:43 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDdko1TmFZWVR1dDVOeUI2aDVrc3RZZVpWR3QtVWRWeWx2eGg0NWdRMUN6b1ROeGxjM053SEprQzFNWndlU0pCMTdBQmhaYW5MbUp1TDlmdVJONHZfZU04VnRMcTR0NXRvMWc?oc=5",
+      "desc": "【旺得富理財網】台積電明年產能傳早已賣光！專家示警「不敢太樂觀」：2028年恐迎AI新考驗- 上市櫃",
       "impactTargets": [
         "t_2330"
       ],
@@ -22,15 +22,15 @@
     },
     {
       "id": "e_breaking_2",
-      "name": "⚡ 台積電有多強？一家營收抵同業加總近3倍！...",
+      "name": "⚡ 台積電JASM帶旺熊本卻陷人才荒 日本銀...",
       "date": "12-25",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電有多強？一家營收抵同業加總近3倍！全球半導體製造排名一次看",
-      "newsSource": "數位時代",
-      "newsDate": "Fri, 25 Dec 2026 03:57:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XUzJsb3VDQ0dkdEQ5RjdKeC1KR2UzX0UxeG9ialVpTHY4Zm5RanBjRXEyOHJYUC11SzA1YlNJSnlpUkV2SkxzNjNXUmpRRUFiMjNhOXZpMXE0OGVsR1ZWSVlDVmt1ZDB4N2k1d1JUVldJM2Jwb0FMemMwUXFIazQ?oc=5",
-      "desc": "【數位時代】台積電有多強？一家營收抵同業加總近3倍！全球半導體製造排名一次看",
+      "newsTitle": "台積電JASM帶旺熊本卻陷人才荒 日本銀行、地方攜手「救火」",
+      "newsSource": "民報",
+      "newsDate": "Fri, 25 Dec 2026 10:29:35 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3MENlNk00RFJSenlvaWhDRDRYQV83N0JldGF0X21SSzdkTEk2cExYbUZYcTc1YndLaHBjMFZHdWFrWmdBVnZpUlNGSV84MXY4bDFrTi1VUzVJSmVmc2Vadm5GRHk?oc=5",
+      "desc": "【民報】台積電JASM帶旺熊本卻陷人才荒 日本銀行、地方攜手「救火」",
       "impactTargets": [
         "t_2330"
       ],
@@ -41,15 +41,15 @@
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 「女股神」大舉加碼台積電、近日至少砸近2...",
+      "name": "⚡ 中國覬覦台灣晶片技術！紐時揭共諜盯上台積...",
       "date": "12-25",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "「女股神」大舉加碼台積電、近日至少砸近2,000萬美元輝達持股幾腰斬| 全球財經| 全球",
-      "newsSource": "UDN",
-      "newsDate": "Fri, 25 Dec 2026 03:51:47 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55elZNc2x1Sno1WEhTNVpmdVV2NjJ6RzFDZ0NjZXJwVTFyeU9lR2oxQUxrNlhrUGlpVlR6eGhXd1BaaWdCb04waDZMYXZkaTFH?oc=5",
-      "desc": "【UDN】「女股神」大舉加碼台積電、近日至少砸近2,000萬美元輝達持股幾腰斬| 全球財經| 全球",
+      "newsTitle": "中國覬覦台灣晶片技術！紐時揭共諜盯上台積電 檢方憂產業鏈遭「複製貼上」",
+      "newsSource": "自由財經",
+      "newsDate": "Fri, 25 Dec 2026 10:43:36 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yQTduNWdlZUYtR3Q2cnlnUTRZWjBVMHR6b0JWRDgzQXAwT1lISUhwZXVCS0J4ZWtjaUt4RE4zaWI4WDNGcTVHLTZiZHoyLUZfa3dXZW53bXdpSGtGVXlN0gFkQVVfeXFMT3JKckpGeGpKQ0U0ZEhuejlkZjMzbWdTZ2tmaFk1VVdXRU9pR1VlVEttd3RCLTE3WFJEZzVNbWpxZ2Q2X2x2TmhJWkRKcUx5N0RQSTJ3YjdHcFFRdnBpU2ZkVmQyLQ?oc=5",
+      "desc": "【自由財經】中國覬覦台灣晶片技術！紐時揭共諜盯上台積電 檢方憂產業鏈遭「複製貼上」",
       "impactTargets": [
         "t_2330"
       ],
@@ -60,15 +60,15 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 女股神伍德本月第2度出手！　加碼台積電股...",
+      "name": "⚡ 台積電美國客戶營收占比約七成，美國力拚半...",
       "date": "12-25",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "女股神伍德本月第2度出手！　加碼台積電股票砸近 3億",
-      "newsSource": "ETtoday財經雲",
-      "newsDate": "Fri, 25 Dec 2026 02:17:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5SallhdW1NQS1OTXNYNHMyZVQtOGdZeUF0bUMzNFk5SmpKOWhjMlZTWXVLejdoV3ViZHRDQ0xIMnFLV2psTUhBTjVQcVlVdFFoLXfSAVBBVV95cUxOM0NRYkJoVzgyM0k0cjRHZjdxZWVsQ2FwX0RrZGhuM0pQcWtrU2s0REY2Tm5zRFVXMEtHRDJ1TDJzUGhnMWNQOUtSV1VDd0d4NA?oc=5",
-      "desc": "【ETtoday財經雲】女股神伍德本月第2度出手！　加碼台積電股票砸近 3億",
+      "newsTitle": "台積電美國客戶營收占比約七成，美國力拚半導體製造自主壓力大",
+      "newsSource": "TechNews 科技新報",
+      "newsDate": "Fri, 25 Dec 2026 11:43:29 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWVpck5pcG5NeHlpSTIwUVVoRjJtaXhscDhXTFVlNGZnQmtMUEd3MFVGN3pyZ0Z1dnFtRHI1X05YQmJKdHpQcURlZkVMUWVmQkJWWHdxMTdmdkZrVDBzdHA2VWF2RnVmY0dRTEprcTU3b0NFVzY3REpTVjlXc1BCWEM5MG1YVnJCLUhfdzJXR2VuZw?oc=5",
+      "desc": "【TechNews 科技新報】台積電美國客戶營收占比約七成，美國力拚半導體製造自主壓力大",
       "impactTargets": [
         "t_2330"
       ],
@@ -287,9 +287,9 @@
       "change_pct": 0.3,
       "gold_units": {
         "oz_usd": 3646.7,
-        "gram_twd": 3865.5,
-        "qian_twd": 14496,
-        "usdtwd": 32.97
+        "gram_twd": 3867.9,
+        "qian_twd": 14505,
+        "usdtwd": 32.99
       }
     },
     {
