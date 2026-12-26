@@ -125,7 +125,7 @@
       </button>
       <div class="hidden lg:flex items-center space-x-2 text-xs text-slate-400 bg-slate-900/80 px-2.5 py-1 rounded-full border border-slate-800">
         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-        <span id="lastUpdateBadge">2026-12-25 23:45 實時更新</span>
+        <span id="lastUpdateBadge">2026-12-26 05:02 實時更新</span>
       </div>
       <button id="resetViewBtn" class="text-xs px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 transition flex items-center space-x-1">
         <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
@@ -336,12 +336,31 @@
 
     // 內嵌完整資料，避免本地 file:// 協議被瀏覽器 CORS 阻擋
     const embeddedGraphData = {
-  "updatedAt": "2026-12-25 23:45",
+  "updatedAt": "2026-12-26 05:02",
   "events": [
     {
       "id": "e_breaking_1",
+      "name": "⚡ 半導體未來10年靠誰拚效能？SEMI點名...",
+      "date": "12-26",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "半導體未來10年靠誰拚效能？SEMI點名先進封裝4大技術台積電、日月光卡位- 日報",
+      "newsSource": "工商時報",
+      "newsDate": "Fri, 25 Dec 2026 19:00:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQnVfVzV3WHhmR1BSZmtYUHZRU19jZ2tsZlFyWEFTcjZXei1jTEFCd2FqbzBpcUFHQzJWUm9XWGJEb2RLSll3Ym4tZWRVYVNPb1B4LTNYNk5qOGpMMnYw?oc=5",
+      "desc": "【工商時報】半導體未來10年靠誰拚效能？SEMI點名先進封裝4大技術台積電、日月光卡位- 日報",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_2",
       "name": "⚡ 台達電（2308）做什麼？營收創歷史新高...",
-      "date": "12-25",
+      "date": "12-26",
       "category": "突發基建",
       "isBreaking": true,
       "newsTitle": "台達電（2308）做什麼？營收創歷史新高，現在股價是合理價嗎？從電源龍頭到 AI 資料中心布局一次看｜股市話題",
@@ -358,54 +377,35 @@
       ]
     },
     {
-      "id": "e_breaking_2",
-      "name": "⚡ 台達電、廣達加碼美國投資鎖定AI電源、車...",
-      "date": "12-25",
-      "category": "突發基建",
-      "isBreaking": true,
-      "newsTitle": "台達電、廣達加碼美國投資鎖定AI電源、車用產品全球布局重點一次看- 日報",
-      "newsSource": "工商時報",
-      "newsDate": "Wed, 16 Dec 2026 08:00:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEZHJ1Qks3OU1sTFVsTlAzV0NPakxoOHBlMjI0Nk1CTE8xcGdjanBNVDFpT1NUOGQ1aXExbzhlMl84TjAzVGE4eVBtSGNYQVRNTk1hUHFhUExHR3ZXREJR?oc=5",
-      "desc": "【工商時報】台達電、廣達加碼美國投資鎖定AI電源、車用產品全球布局重點一次看- 日報",
-      "impactTargets": [
-        "t_2308"
-      ],
-      "primaryChain": [
-        "f_server_power",
-        "t_2308"
-      ]
-    },
-    {
       "id": "e_breaking_3",
-      "name": "⚡ 台積電JASM帶旺熊本卻陷人才荒 日本銀...",
-      "date": "12-25",
-      "category": "突發半導體",
+      "name": "⚡ 聯準會降息落空反升息兩次 美元指數年漲近...",
+      "date": "12-26",
+      "category": "突發總經",
       "isBreaking": true,
-      "newsTitle": "台積電JASM帶旺熊本卻陷人才荒 日本銀行、地方攜手「救火」",
-      "newsSource": "民報",
-      "newsDate": "Fri, 25 Dec 2026 10:29:35 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3MENlNk00RFJSenlvaWhDRDRYQV83N0JldGF0X21SSzdkTEk2cExYbUZYcTc1YndLaHBjMFZHdWFrWmdBVnZpUlNGSV84MXY4bDFrTi1VUzVJSmVmc2Vadm5GRHk?oc=5",
-      "desc": "【民報】台積電JASM帶旺熊本卻陷人才荒 日本銀行、地方攜手「救火」",
+      "newsTitle": "聯準會降息落空反升息兩次 美元指數年漲近8%創四年新高",
+      "newsSource": "SUN MEDIA",
+      "newsDate": "Sat, 26 Dec 2026 00:51:20 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQOWpOOE1aNkp1UlFBQWNkdHdNUFRjemFrMmRlVkNJd2JnLVRoMDRyNWZJOEpBRTVscUtfUlhadUxtaTZNbjRINk1xT1B3R2l3Y2FIV01vUVVoMzNhVGQ4emdkVm9xaHFBd2REZzZqQlF3RW9Ubjl0XzA4LXRsMmtXdVhWcFBmdjA3NXBQR05lSEM5TkF4bjJXaXY2Vl9yWlZwMUcxOTlXdEJBVTNWT2xPc1JRdHFENWZKdmhEajF6REFSdFlJQ3BZeS1YOHktQjlpYTFBOThQNjdkSkl4Wlh0cUlrc2c5c1dDRHM1UV93TTJteDl1T3lDdGYzQ1d1aTUyNFE2a2RvOXdPNXhSelZ2eXNqbnFMUGdaX2tVenVTVGcyVmpmb01yTjU4Y1U0XzA2WVVwajVhS3dHZkhQVmg4VmhJNGFhTjVFaVBDNk5SLVBEVlhuN2Mzb0JfRnJvOVMwUlhJWmZpemVJRDk1Z0ZTLVRSMnY3ZlpzRUhsaTdlcjQ1Q0dkME9NVQ?oc=5",
+      "desc": "【SUN MEDIA】聯準會降息落空反升息兩次 美元指數年漲近8%創四年新高",
       "impactTargets": [
-        "t_2330"
+        "t_gold"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_rates",
+        "t_gold"
       ]
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 阮慕驊點出AI最大隱憂！台積電訂單滿到2...",
-      "date": "12-25",
+      "name": "⚡ 美股收盤》川普稱將簽晶片管制法案！費半轉...",
+      "date": "12-26",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "阮慕驊點出AI最大隱憂！台積電訂單滿到2027年 小心供應鏈從缺貨走向過剩",
-      "newsSource": "Yahoo股市",
-      "newsDate": "Thu, 24 Dec 2026 23:45:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxQd2JIaF9WdGhfYWhQZjI3UnBHSE8zT2dOMUlEU1JsLWllOVJBTi00TG9tdEtITW5HUl9yMDB0RG1FQnpmSFFMdVFJRk1YMHNGWF9GT1pHc3BRTk5oRkNZZ0lGWVV5dTdvWE01emNIdG14Vnd1ZTFkc0hjblZYTWQtQUdXZ3V0X3N4dENsZEtTVExZOGVzbFhFbHl6TGNweEJnYi1KVFJ0ZmYtVU54aERtel9WeF93ZFg4YVdBNFZNY2RZbGExVWNSbTJjY0lWaHprUU14ZGd6ejYtbGk3Qjh1WEljbVdmVTJyWjVSUzNtY1EwZzVndm9BaXlYdG9QbXVPQnRLc1B4N1Vod1ZIYlpKTW9YWERpX1l2c2RrTzJxWElmXzJyRTA2NFhSbTlBbEJ6WU1QSnRJb2FqREFlTWc3ZVdQYjJCWlVQOEF4Z3h5dExVTTVwYlQ2NEJoMVpQRGd4aGdJNEt1dnJwU1VHQWxWTkVnQ3RZU2s4d2JMR180NEdQU0trX045WVktYnJyTHBoWE9QdVhVTlhRalgtQzBTV0diODV2V3VXYmgwSmdBX1l5c1lkZHJjaVV3eUdQWHYyWVE?oc=5",
-      "desc": "【Yahoo股市】阮慕驊點出AI最大隱憂！台積電訂單滿到2027年 小心供應鏈從缺貨走向過剩",
+      "newsTitle": "美股收盤》川普稱將簽晶片管制法案！費半轉跌 台積電ADR走低",
+      "newsSource": "自由財經",
+      "newsDate": "Thu, 24 Dec 2026 22:01:26 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJMEdZbm1wR0pQWjVQSHp0Z1BOWS1zWHhVWnZ4SHU4Ui1oSTVLMHItUUpzSWlTZVdubGxmSE9oczFYMThhdzJHLWdXdHpIc3hLZl9CS0tOZmZPdkxnaC1Z0gFkQVVfeXFMTjhSM0lFOXFtOUg5OXM4NmJSaTVBd0t1cTNveHVyR2ZYZnFLdkd2RGROSFRWRmxsd3VGZlZrVy1hd2QxSy1tcDBxY1pBcGU3d0VYZHBfeHZGMHl6MUh2bFMwRy1uag?oc=5",
+      "desc": "【自由財經】美股收盤》川普稱將簽晶片管制法案！費半轉跌 台積電ADR走低",
       "impactTargets": [
         "t_2330"
       ],
@@ -789,9 +789,9 @@
   "links": [
     {
       "source": "e_breaking_1",
-      "target": "f_server_power",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發基建"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_breaking_2",
@@ -801,9 +801,9 @@
     },
     {
       "source": "e_breaking_3",
-      "target": "f_foundry",
+      "target": "f_rates",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發總經"
     },
     {
       "source": "e_breaking_4",
