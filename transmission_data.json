@@ -1,46 +1,8 @@
 {
-  "updatedAt": "2026-12-26 12:38",
+  "updatedAt": "2026-12-26 17:56",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 半導體未來10年靠誰拚效能？SEMI點名...",
-      "date": "12-26",
-      "category": "突發半導體",
-      "isBreaking": true,
-      "newsTitle": "半導體未來10年靠誰拚效能？SEMI點名先進封裝4大技術台積電、日月光卡位- 日報",
-      "newsSource": "工商時報",
-      "newsDate": "Fri, 25 Dec 2026 19:00:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQnVfVzV3WHhmR1BSZmtYUHZRU19jZ2tsZlFyWEFTcjZXei1jTEFCd2FqbzBpcUFHQzJWUm9XWGJEb2RLSll3Ym4tZWRVYVNPb1B4LTNYNk5qOGpMMnYw?oc=5",
-      "desc": "【工商時報】半導體未來10年靠誰拚效能？SEMI點名先進封裝4大技術台積電、日月光卡位- 日報",
-      "impactTargets": [
-        "t_2330"
-      ],
-      "primaryChain": [
-        "f_foundry",
-        "t_2330"
-      ]
-    },
-    {
-      "id": "e_breaking_2",
-      "name": "⚡ 印度晶片夢遇大麻煩！業者看重台積電 疾呼...",
-      "date": "12-26",
-      "category": "突發半導體",
-      "isBreaking": true,
-      "newsTitle": "印度晶片夢遇大麻煩！業者看重台積電 疾呼在台設「半導體大使館」",
-      "newsSource": "自由財經",
-      "newsDate": "Sat, 26 Dec 2026 11:00:47 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hSW5lY2F6WnBQbDVnY0htbnFoX05yS1lRY3JUWWtSQ1d3bktaMnV4SHQtdFg1WDJyU25zbGZpcndsdGUzYmJwcVE5Q2liTGQ4OGJDSnJnWnY3ZXkzRzJV0gFkQVVfeXFMTWZYbVV5cnZHcXBWT1lPTE1fLXZKQnY4OG12Q1BmR3RGZjExZVVwVWxOZkxteVRIeEZPc3o3Ymc2YmtkcWpHWjUwQ0FMWk5zd3oySlhkS2ZNbkd2eFBzTTc1Nmp5RQ?oc=5",
-      "desc": "【自由財經】印度晶片夢遇大麻煩！業者看重台積電 疾呼在台設「半導體大使館」",
-      "impactTargets": [
-        "t_2330"
-      ],
-      "primaryChain": [
-        "f_foundry",
-        "t_2330"
-      ]
-    },
-    {
-      "id": "e_breaking_3",
       "name": "⚡ 台達電（2308）做什麼？營收創歷史新高...",
       "date": "12-26",
       "category": "突發基建",
@@ -59,22 +21,60 @@
       ]
     },
     {
-      "id": "e_breaking_4",
-      "name": "⚡ 美國11月核心PCE年增3.4%！華爾街...",
+      "id": "e_breaking_2",
+      "name": "⚡ 台積電難複製、更無法武力奪取！法國自媒體...",
       "date": "12-26",
-      "category": "突發總經",
+      "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "美國11月核心PCE年增3.4%！華爾街預期聯準會2027年至少再升息兩次 | 國際中心 | 新聞",
-      "newsSource": "風傳媒",
-      "newsDate": "Sat, 26 Dec 2026 12:30:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzREJtQVFkYXMxOV9jNmFvU0M3MGswY2lvZmV3dkhrZjd6RXNpR0FkU1U2RU95eEFpTmRxTDVQOWhmRjJPTWQ5WVJxUnZBZw?oc=5",
-      "desc": "【風傳媒】美國11月核心PCE年增3.4%！華爾街預期聯準會2027年至少再升息兩次 | 國際中心 | 新聞",
+      "newsTitle": "台積電難複製、更無法武力奪取！法國自媒體：中國攻台猶如經濟自殺",
+      "newsSource": "自由財經",
+      "newsDate": "Sat, 26 Dec 2026 13:52:11 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wRzBEVWl5QnFYTWZxTkRiY01LSUdZM0dabE1QeVhvZzEyZkFoZkUybzI1WEhhZU4xSHQ2MnRGekxHd2VicFZrc0dYM0FMQWN4ZEp5SWxuRWJiRVJaNzM40gFkQVVfeXFMTllyTDUtMFBRZHpaSjRZRHF6WXpwOTN4WHRYZ29xekg3eVVCRDVfSWFyS3FpdllGY3lrczdYbFNTWTVXSTNLQnJQa0VWQW5SSXhqUGRweDQ4eTVwSzRRMEFJMUgycg?oc=5",
+      "desc": "【自由財經】台積電難複製、更無法武力奪取！法國自媒體：中國攻台猶如經濟自殺",
       "impactTargets": [
-        "t_gold"
+        "t_2330"
       ],
       "primaryChain": [
-        "f_rates",
-        "t_gold"
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_3",
+      "name": "⚡ 分析師認「買台積電會辛苦一點」 恐這時才...",
+      "date": "12-26",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "分析師認「買台積電會辛苦一點」 恐這時才開始賺錢",
+      "newsSource": "三立新聞",
+      "newsDate": "Sat, 26 Dec 2026 13:16:50 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5VEFlbUd6TmdZNjl3eFk5MTlaVXJsMVFxX0lnMTJyWmNlakVJSmpOYzlIdG56VnBkUVNTSHhNelFpQmlwVWVrUG4xaw?oc=5",
+      "desc": "【三立新聞】分析師認「買台積電會辛苦一點」 恐這時才開始賺錢",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_4",
+      "name": "⚡ 半導體未來10年靠誰拚效能？SEMI點名...",
+      "date": "12-26",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "半導體未來10年靠誰拚效能？SEMI點名先進封裝4大技術台積電、日月光卡位- 日報",
+      "newsSource": "工商時報",
+      "newsDate": "Fri, 25 Dec 2026 19:00:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQnVfVzV3WHhmR1BSZmtYUHZRU19jZ2tsZlFyWEFTcjZXei1jTEFCd2FqbzBpcUFHQzJWUm9XWGJEb2RLSll3Ym4tZWRVYVNPb1B4LTNYNk5qOGpMMnYw?oc=5",
+      "desc": "【工商時報】半導體未來10年靠誰拚效能？SEMI點名先進封裝4大技術台積電、日月光卡位- 日報",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
       ]
     },
     {
@@ -452,9 +452,9 @@
   "links": [
     {
       "source": "e_breaking_1",
-      "target": "f_foundry",
+      "target": "f_server_power",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發基建"
     },
     {
       "source": "e_breaking_2",
@@ -464,15 +464,15 @@
     },
     {
       "source": "e_breaking_3",
-      "target": "f_server_power",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發基建"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_breaking_4",
-      "target": "f_rates",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發總經"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_fomc",
