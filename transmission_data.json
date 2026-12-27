@@ -1,15 +1,34 @@
 {
-  "updatedAt": "2026-12-27 08:25",
+  "updatedAt": "2026-12-27 15:56",
   "events": [
     {
       "id": "e_breaking_1",
+      "name": "⚡ 台積電下一個大商機！韓媒曝CoPoS供應...",
+      "date": "12-27",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "台積電下一個大商機！韓媒曝CoPoS供應鏈動起來了",
+      "newsSource": "自由財經",
+      "newsDate": "Sun, 27 Dec 2026 13:07:39 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QbkhOZVVBUmxmaXJDNmdhaVEwdHZGaDZVazdRSGxWQUR4bzd0ekxwMjhEdko5SzAxQVd5OHNpTEhuSU02bHlZb3lJa0NkTExWSXQ5MFFrRTlaa2pBLURB0gFkQVVfeXFMTk5uTTZWdDlOVkdYNG9Zbi1fZW1nWU1TQVJfdUMwZ0xRMHJLbmFMRTg0SEl3c3VKYVdCYzdzbWVjSk9RM2VkQW14clNMUmctV1VCSVhvZmNKVG1CaDFnYVg4a2NTYQ?oc=5",
+      "desc": "【自由財經】台積電下一個大商機！韓媒曝CoPoS供應鏈動起來了",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_2",
       "name": "⚡ 台積電先進製程布局台南 成大半導體學院育...",
       "date": "12-27",
       "category": "突發半導體",
       "isBreaking": true,
       "newsTitle": "台積電先進製程布局台南 成大半導體學院育才!開箱無塵室",
       "newsSource": "Yahoo股市",
-      "newsDate": "Sun, 27 Dec 2026 05:20:32 GMT",
+      "newsDate": "Sun, 27 Dec 2026 05:22:47 GMT",
       "newsUrl": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPZm5yY0Rwa1NrdzJsTGZ1Z3JXb0dKMTZ0bnktc04wTWMwTTBnX3RPTUxFbUJkbHRMR0UxaWpRSG9MLV9MWFpZdzlzUk55cWtsdEkzT0YwSENHbEpNN3IzNlItOVdMSi1URS1COGl5RGVSa1ZBWXU3NkZEby1XWHJNRjlNRkFEWFFMSFkxSkcxNFZROVhYT3FfazhrckFRY21OZk9Ydzg0cEh3aWtkLVNpM3Zkc3BaeUU4eWNDbzFVUHBYWmhrLXlFeHgwTnJFYWxWTkZxa1E4cFNFaE9uaHRybDQ0NW5PNzQzNTlIY0xtc3VqVng1TG83XzdKYXppREY2WTFkMnVOS2dqaHNiTmZ5SE9hQkE3aGFrTXM1YlR1ZFY4VHJfbURTN05HUDlZbEtPemFuNU01aS12aWFOa210SExlaVRRcTRBbldQUVFlZ1pDS2J2djJjWDE4LUhxTFdKV3VnS1ZkVjkwcjh3ZF9NR1VfV1pVU2NlYXZkS0Y1ME5tamd4X2lNajdB?oc=5",
       "desc": "【Yahoo股市】台積電先進製程布局台南 成大半導體學院育才!開箱無塵室",
       "impactTargets": [
@@ -21,7 +40,26 @@
       ]
     },
     {
-      "id": "e_breaking_2",
+      "id": "e_breaking_3",
+      "name": "⚡ 【「買台積電較辛苦一點」！分析師曝最快獲...",
+      "date": "12-27",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "【「買台積電較辛苦一點」！分析師曝最快獲利時間 短期恐難賺錢】\n問就是買！  （#起啵）",
+      "newsSource": "Facebook",
+      "newsDate": "Sat, 26 Dec 2026 23:00:15 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxNR3ZMTmNLNk5mV1dPNUI2eU5ObjBzelRGZEVQYXFnVHFObGdLYXFEV0VnRjVQQXRDODgydkl1Q0Zxc2o0bFpQVUpzM0oyb09odTRiOVk5VU1ZdlJkODMtcHcxZy1xMFNUaC02YzF5ZjY1Qko0MGRDOUNSbk1leE9nUVZRejJJVkhGVDJwNUZqYlhoQ29MVlZaZGFpME5RX1kwNExhWmZNckdpVDliUVZaMEc3T0w4cVdObnNRNjFwWVV6cWZzSHRWb29EaFN3enZuNWtsZmxiQ3RMeXNmNlBoS2pQd2lGWDBDNWF1M0I4eTRLUFRLa1pYZ2plR2gtbnhIQzhFV1JzYm5wejBJQV9OdHJrVzFFNmQ3aVpJY214Z2R1dEtMcGFRaE1VVXNIVzJXMlJTYjlaU2JiWmFwbHhtUnpzT2RFU1FaSXdQWS1jWmdhSy1RWDZMT2puVHhkYTJaR0NVb1VrQUtTME50NGNZR0REX2RPVUd4ZzdzZXRzTGJ5N2M2dGt1TURyVlUyWExwNWNoaDJiQ2xuaU1RMHc3Smxia1BleU1RNHNHSGFoVGU3QVQ5MXBZcktQZi1ocS13Ni1zNHVIQk8yanFUckhhdU5LSl9nVUVoMDh2d2Q4TWw?oc=5",
+      "desc": "【Facebook】【「買台積電較辛苦一點」！分析師曝最快獲利時間 短期恐難賺錢】\n問就是買！  （#起啵）",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_4",
       "name": "⚡ 台達電（2308）做什麼？營收創歷史新高...",
       "date": "12-27",
       "category": "突發基建",
@@ -37,44 +75,6 @@
       "primaryChain": [
         "f_server_power",
         "t_2308"
-      ]
-    },
-    {
-      "id": "e_breaking_3",
-      "name": "⚡ 半導體未來10年靠誰拚效能？SEMI點名...",
-      "date": "12-27",
-      "category": "突發半導體",
-      "isBreaking": true,
-      "newsTitle": "半導體未來10年靠誰拚效能？SEMI點名先進封裝4大技術台積電、日月光卡位- 日報",
-      "newsSource": "工商時報",
-      "newsDate": "Fri, 25 Dec 2026 19:00:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQnVfVzV3WHhmR1BSZmtYUHZRU19jZ2tsZlFyWEFTcjZXei1jTEFCd2FqbzBpcUFHQzJWUm9XWGJEb2RLSll3Ym4tZWRVYVNPb1B4LTNYNk5qOGpMMnYw?oc=5",
-      "desc": "【工商時報】半導體未來10年靠誰拚效能？SEMI點名先進封裝4大技術台積電、日月光卡位- 日報",
-      "impactTargets": [
-        "t_2330"
-      ],
-      "primaryChain": [
-        "f_foundry",
-        "t_2330"
-      ]
-    },
-    {
-      "id": "e_breaking_4",
-      "name": "⚡ 台股盤前／費半尾盤翻黑！台積電期貨跌17...",
-      "date": "12-27",
-      "category": "突發半導體",
-      "isBreaking": true,
-      "newsTitle": "台股盤前／費半尾盤翻黑！台積電期貨跌17元 台股明開盤恐不妙",
-      "newsSource": "三立新聞",
-      "newsDate": "Sat, 26 Dec 2026 23:07:11 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GRndMaEl0Q1YwLUo1cDMxSjNqSkZoS2lCdTFDbF9ubTlBQXphb1ZBOG9zUTAxNUNCOE5QLTdjNUdTNWVSVUVKaEVIRQ?oc=5",
-      "desc": "【三立新聞】台股盤前／費半尾盤翻黑！台積電期貨跌17元 台股明開盤恐不妙",
-      "impactTargets": [
-        "t_2330"
-      ],
-      "primaryChain": [
-        "f_foundry",
-        "t_2330"
       ]
     },
     {
@@ -458,9 +458,9 @@
     },
     {
       "source": "e_breaking_2",
-      "target": "f_server_power",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發基建"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_breaking_3",
@@ -470,9 +470,9 @@
     },
     {
       "source": "e_breaking_4",
-      "target": "f_foundry",
+      "target": "f_server_power",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發基建"
     },
     {
       "source": "e_fomc",
