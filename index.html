@@ -125,7 +125,7 @@
       </button>
       <div class="hidden lg:flex items-center space-x-2 text-xs text-slate-400 bg-slate-900/80 px-2.5 py-1 rounded-full border border-slate-800">
         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-        <span id="lastUpdateBadge">2026-12-29 02:14 實時更新</span>
+        <span id="lastUpdateBadge">2026-12-29 10:33 實時更新</span>
       </div>
       <button id="resetViewBtn" class="text-xs px-2.5 py-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-200 transition flex items-center space-x-1">
         <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
@@ -336,10 +336,29 @@
 
     // 內嵌完整資料，避免本地 file:// 協議被瀏覽器 CORS 阻擋
     const embeddedGraphData = {
-  "updatedAt": "2026-12-29 02:14",
+  "updatedAt": "2026-12-29 10:33",
   "events": [
     {
       "id": "e_breaking_1",
+      "name": "⚡ 台積電、日月光、矽品、AMD爆資安危機 ...",
+      "date": "12-29",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "台積電、日月光、矽品、AMD爆資安危機 全球7家半導體大廠遭駭客勒索",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Tue, 29 Dec 2026 06:54:01 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMingNBVV95cUxNM3lPTXVOWThPWFp1dFJGT0dMUElTQS1HOC1iN0wzZmJ6dVVvMngxeVhVdHF1QV9pS1FQZW1EX1h0aE1yMFlrQlNxQzZ1WHR0MHQ1Slh6eDg5UTRwajRQMlM4WjFJWlVldG0td2pzQ3hRc0hQTW8zaVc2VkdSRXdIMU1rMkRFQzJkNHg0QXk1QmNCNnJveGFOZEdKb2JkNDYxb0twWGVhSkdRbHhUZk9fZk5GNVNjX0oyWlJ4anZzLTg5a29lbWlCWUxwcDZ6MnA2YTBXQW90VGdYMVFkNFBYa3BYdnhjNVNNclhVZWVEUzV2QzFJSzQ2WEhDVF8wdG5DUVZyb1FYa3lUNElsYjZHLUZmcm1iMlViZS1fNWlxNDZJTGw5NThRNEtfdkZ3QWdQX3Y5WmZmVEdIak5GZVFrVmx0M0N1RUM1R2d3c0JueXRlRGozcjdzRWZrV1pEU041aVBFcTlZWVdMcnc2RWgyZ1Q1bUVMWXdYdEMwUlNuMmFMUXMwX3g4OE5RVGV1YUxvaWJxVHNBOVkzZGYwSmc?oc=5",
+      "desc": "【Yahoo股市】台積電、日月光、矽品、AMD爆資安危機 全球7家半導體大廠遭駭客勒索",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_2",
       "name": "⚡ 台積電先進製程明年再漲 業界看好未來四年...",
       "date": "12-29",
       "category": "突發半導體",
@@ -358,35 +377,16 @@
       ]
     },
     {
-      "id": "e_breaking_2",
-      "name": "⚡ 美股收盤》美國打古巴局勢震盪！美股多收黑...",
-      "date": "12-29",
-      "category": "突發半導體",
-      "isBreaking": true,
-      "newsTitle": "美股收盤》美國打古巴局勢震盪！美股多收黑 台積電ADR小跌0.02％",
-      "newsSource": "自由財經",
-      "newsDate": "Mon, 28 Dec 2026 22:42:57 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjT2xzSjZkcnh4anM1bFVZU19UWVZ3aEZNQmxVUGFRZTc3WExaSlFwc09iTjNucUNCeUFlVUJKVW03RmZ6c1hramRONHdiTGFuZ21ZTU5OVUZFUE8tSDZj0gFkQVVfeXFMT1N6Tk5YNUhGQkkxUF8xMnhxNDg2Z29pQ2NqbTV6c2RiQllsMTN6bVFfNk1TaEhBUnlwMUN5dmU3NGQxLVVwM2ZrWkNUbEYzd2lLV29ZcVRpN2FRQU1OSng2cThDRQ?oc=5",
-      "desc": "【自由財經】美股收盤》美國打古巴局勢震盪！美股多收黑 台積電ADR小跌0.02％",
-      "impactTargets": [
-        "t_2330"
-      ],
-      "primaryChain": [
-        "f_foundry",
-        "t_2330"
-      ]
-    },
-    {
       "id": "e_breaking_3",
-      "name": "⚡ 2027 年面板級封裝蓄勢待發，台積電領...",
+      "name": "⚡ 台積電遭駭客點名倒數10天 日月光、矽品...",
       "date": "12-29",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "2027 年面板級封裝蓄勢待發，台積電領銜加速布局帶動設備業者迎商機",
-      "newsSource": "TechNews 科技新報",
-      "newsDate": "Tue, 29 Dec 2026 01:09:08 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMUcxX241M1VpTG5qWlRLejV5ZS1rVHFVMjVPVGs0NzVwcmFZSFdfRV9JUFY2QlpPUlZ3YmhjbEdNSUtaY0xuOVFVbzBPcEtqNUVSVWZkN2FFdDlOd28xTG5nWlI4cVVOYktWV2thNVljcTYzSm5HTlBoZVFuV3VPM2l5WThfTEE?oc=5",
-      "desc": "【TechNews 科技新報】2027 年面板級封裝蓄勢待發，台積電領銜加速布局帶動設備業者迎商機",
+      "newsTitle": "台積電遭駭客點名倒數10天 日月光、矽品也上榜",
+      "newsSource": "民報",
+      "newsDate": "Tue, 29 Dec 2026 07:26:36 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WejVjQzlucV84NUktOTQ1LW9Mb0drRTNMWmZvV28yMFFra2hzblJPV29YSE1oNnN5czU2N2ZrTHFEWGthV01zT2JiTGptZ1VTVHFzclZnd1pmaE5wdnlCcF9Uc3c?oc=5",
+      "desc": "【民報】台積電遭駭客點名倒數10天 日月光、矽品也上榜",
       "impactTargets": [
         "t_2330"
       ],
@@ -397,21 +397,21 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 美國古巴衝突…台積電盤中照漲35元站上月...",
+      "name": "⚡ 高盛逆風看好美股前景 估聯準會2027年...",
       "date": "12-29",
-      "category": "突發半導體",
+      "category": "突發總經",
       "isBreaking": true,
-      "newsTitle": "美國古巴衝突…台積電盤中照漲35元站上月線！分析師卻喊：別浪費子彈買神山",
-      "newsSource": "Yahoo股市",
-      "newsDate": "Tue, 29 Dec 2026 01:25:35 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxOM0xlY2xYU2hqaHlSN0h0U2NsU2Z1NEFIdUNVQmpkdHRzLUtYM3FTdTNpVWdTSC02T1cteWQ0bF9UaXFIOU5WQUQ2ZkJyNloydDNpY1dUNXhpRmlHbzQxWmtNdE1HQnNTMFQxTGxqT3F0SnlzMGxfdDltOGN4aVM0Qmc2TE0zNlpBV0drQ0NiTU5adXRMYWx4LXUwTUJuajZ2ZVJrVWIxSms5RzVlTndYVWlOYkJrc1RJTHNRRXJta0EwSGUyVWpoRHgzQmQyM0JWUlY2azZLM2NpZ2hibGlIcXZnS0ZPcXZ5d1h0T0c4LWJLYjA5Z2E3d2ZrU293amVQc2ZLN05mYW1CNWQ4UC1lQlRWeGx4cWEyV09WT3VKR0hMVTl1emJtcnhRb0JuNWdyaEliZ0ZJVzUzOG1qSERDV0RTMnE3Sm9uQUNadi05YjNZdGpRSGVMVzVoeWM2b1lIWDlBWkpDZ0VWanZoZXllSmEySU1vb3ZtWVg4eklOSW1SS0JjcWNRQ0tXWDhnWDVUYXZJN2tzdVhNN0NPLTVlZTExNVRTMGZwUzlqVmlvMUlHbzEwZkNFYVdQV3dYdlVaZVRaYzJZdlJYLVpzVTk5b0pPMllmSU1oc3hEaGNRS29HWWJKajRUQVVB?oc=5",
-      "desc": "【Yahoo股市】美國古巴衝突…台積電盤中照漲35元站上月線！分析師卻喊：別浪費子彈買神山",
+      "newsTitle": "高盛逆風看好美股前景 估聯準會2027年僅升息一次隨後啟動降息",
+      "newsSource": "SUN MEDIA",
+      "newsDate": "Tue, 29 Dec 2026 09:09:05 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMioANBVV95cUxNVmxPWW9Ic2hIakhpN0FhVndMZDNmcm5ScG4yRXFlcDEtd3NMV3V6eGNQMmhTVlBaZXJYbXhfQ1M0LVZEcFZ4Vk1iNUpVMzRLaWNQSHZtU3FVR2Z6ZlI3ZGlpZUgzWGFJSmwtcFplc1FQNUZZQ0hRWk5HbWpQT1NpaHdVc2s5Y1FjcU8xWEZDVG5yNnIyS0VKb1kwTUxOLUxnQ3dVaDJQZkhGZDR6bGZoTG1zX2RwdzRhOE0wYUJ0WnNkZzMtTnNGUVVPSi1wVHAzUFRTaVp4UDBpTUdlMmJpTG9nS201NnlrbDkyVFFxb3ZTYU90dmFwOGM4NEozUFJlcWc0QndnSWtNYlBkTTdaZm5MOWRRRTFPcWhzXzcxOW5xYnQzQVItRDRLeUU0ZE4xeENfOURjUXdCZDNXT2lHY3J4QnVUdzBhZkhUYi1sRzBTcENtdk44VkZaUTMzcnRpc2hZT0p6bkhyZC1NM3paM0VYMENRcFlqc1VuY0JYMWpkY0VjN1JFZW9wMkVjTmlZb0dNLXE3aHgxSGladXpPVQ?oc=5",
+      "desc": "【SUN MEDIA】高盛逆風看好美股前景 估聯準會2027年僅升息一次隨後啟動降息",
       "impactTargets": [
-        "t_2330"
+        "t_gold"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_rates",
+        "t_gold"
       ]
     },
     {
@@ -619,14 +619,14 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3614.7,
+      "price": 3618.6,
       "currency": "美元",
-      "change_pct": 0.21,
+      "change_pct": 0.0,
       "gold_units": {
-        "oz_usd": 3614.7,
-        "gram_twd": 3840.9,
-        "qian_twd": 14403,
-        "usdtwd": 33.05
+        "oz_usd": 3618.6,
+        "gram_twd": 3842.7,
+        "qian_twd": 14410,
+        "usdtwd": 33.03
       }
     },
     {
@@ -703,9 +703,9 @@
       "score": 100,
       "color": "#f59e0b",
       "summary": "全球先進製程獨家王者，吃下 Google TPU、蘋果、輝達、超微訂單，為台股 0050 與 00935 第一大靈魂標的。",
-      "price": 2145.0,
+      "price": 2140.0,
       "currency": "台幣",
-      "change_pct": 0.0
+      "change_pct": -0.23
     },
     {
       "id": "t_2308",
@@ -716,9 +716,9 @@
       "score": 100,
       "color": "#10b981",
       "summary": "通吃 AI 伺服器 DC/DC 電源架構、液冷散熱系統、電動車驅動馬達與 SpaceX 星鏈衛星電源零組件。",
-      "price": 1085.0,
+      "price": 1100.0,
       "currency": "台幣",
-      "change_pct": 2.36
+      "change_pct": 3.77
     },
     {
       "id": "t_0050",
@@ -729,9 +729,9 @@
       "score": 100,
       "color": "#3b82f6",
       "summary": "台灣市值前五十大企業集合，台積電權重突破五成，與外資進出台股脈動亦步亦趨。",
-      "price": 90.5,
+      "price": 90.8,
       "currency": "台幣",
-      "change_pct": 0.06
+      "change_pct": 0.39
     },
     {
       "id": "t_00935",
@@ -742,9 +742,9 @@
       "score": 100,
       "color": "#8b5cf6",
       "summary": "聚焦研發費用佔比高、專利實力強的台股創新高科技黑馬，具備強大進攻彈性。",
-      "price": 44.11,
+      "price": 44.41,
       "currency": "台幣",
-      "change_pct": -1.01
+      "change_pct": -0.34
     },
     {
       "id": "t_1101",
@@ -755,9 +755,9 @@
       "score": 100,
       "color": "#14b8a6",
       "summary": "從傳統水泥龍頭積極轉型為能元科技三元鋰電池、儲能電廠、歐洲低碳建材供應商，高度受碳費政策牽動。",
-      "price": 24.05,
+      "price": 24.2,
       "currency": "台幣",
-      "change_pct": 1.69
+      "change_pct": 2.33
     },
     {
       "id": "t_bank_sp",
@@ -768,9 +768,9 @@
       "score": 100,
       "color": "#06b6d4",
       "summary": "百年企金外匯老字號，資產品質優異、受美台利差與台商跨國貿易金流帶動，具備穩健股利保護。",
-      "price": 49.95,
+      "price": 49.8,
       "currency": "台幣",
-      "change_pct": -0.3
+      "change_pct": -0.6
     },
     {
       "id": "t_bank_sinopac",
@@ -781,9 +781,9 @@
       "score": 100,
       "color": "#ec4899",
       "summary": "大戶投證券數位市佔高、太陽能電廠融資龍頭，兼具台股量能收益與降息週期配息亮點。",
-      "price": 32.65,
+      "price": 32.3,
       "currency": "台幣",
-      "change_pct": 0.46
+      "change_pct": -0.62
     }
   ],
   "links": [
@@ -807,9 +807,9 @@
     },
     {
       "source": "e_breaking_4",
-      "target": "f_foundry",
+      "target": "f_rates",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發總經"
     },
     {
       "source": "e_fomc",
