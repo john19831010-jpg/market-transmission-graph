@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 07:42",
+  "updatedAt": "2026-12-30 15:52",
   "events": [
     {
       "id": "e_breaking_1",
@@ -22,34 +22,34 @@
     },
     {
       "id": "e_breaking_2",
-      "name": "⚡ 台達電、光寶科搶攻AI 電源商機，HVD...",
+      "name": "⚡ 台積電是世界霸主 外媒曝狂賺全球銷售額90％",
       "date": "12-30",
-      "category": "突發基建",
+      "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台達電、光寶科搶攻AI 電源商機，HVDC 放量時程、擴產進度與存貨風險解析｜產業熱話｜豐雲學堂2026 年 12 月",
-      "newsSource": "永豐金證券",
-      "newsDate": "Wed, 30 Dec 2026 04:01:14 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiggRBVV95cUxQRHpCVEt1cDZuWTBFVjZ3Qnp1dWZ0VEg4T3NxdWh4ZFh2cU1DSkRQQ0VoUlFJM0VpSHNRblE0eWtsczlkMVRpVktFOTNuOXY0NUJJekYyYjNJbC11RlhaODhQN0NnRng0TEx6Wnl6cWQwZTlrZThMcGlkWHFJNlZRemtPTkxoUFN0cndLUGlHMjBRVExSRnZiUzZiTDJndHJRY3JRS0FrMUdIQ2M1TGRraWdTeFhLdXREOUhkMmo5VGJDSkQ1eDQ4TXo2b2twanpMZTUwdW9kNE94YUN1aWdOMXdxdnU3S2IzN3ljOVl2Vk8xV3N1TWhYalI0QVlHZ2ZHYVVTSVBfMDdSZG0ySkFQWjZJYVhjU01YTTV6bU5fZ2xUdUVhS1ZCYjBmaEdNUERnMDdEV3B3TGt5eXAyalBrZDlaczU3T2U4VWNJUUdWZ1VfTlU5Vkh3M0NnYVNyRFVzQWRmaGpCTkpqZ2lRZXFGVmFxQ0RNYl9zR3liZ1Z2VTdBbGU0SG8tNG5aWjltb1FXVy1lZmZqN3dmWnVlZ1phV1EwOVJpUmpUUmVGZGRhYnM4bGhVdmNxQ0pSQWxHbng0dzVyTVNYUjJPb0NyNjlPdkVHeW5ycUU5dGpZY18zNzhlcDBKQTVaeXRFRG1hV0JiUjRTM2NJS1laVmQ3MWhwaVBR?oc=5",
-      "desc": "【永豐金證券】台達電、光寶科搶攻AI 電源商機，HVDC 放量時程、擴產進度與存貨風險解析｜產業熱話｜豐雲學堂2026 年 12 月",
+      "newsTitle": "台積電是世界霸主 外媒曝狂賺全球銷售額90％",
+      "newsSource": "自由財經",
+      "newsDate": "Wed, 30 Dec 2026 12:32:07 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54NVZKU2I4dlNnVm9NQkhqNFpKX2NVNXV6bEhmSWxsRk9QR0FsSzZ2ZzJ3dFl3N085WVFtX1ZPTi1zTmJuc04wWFlHcWZ1RUp2Qk00VEZYQmRNNkZiQThn0gFkQVVfeXFMT3podlF4LUl1OGtOdGNsbHNHdnN5MWxFNFVsUzNoSXdFNTQ2NlhLMzBXSnpKLUR6M3hOUlZyOWNvRUxsSW15UVBVQi1wa1dUbEE2Qzd1TzY1RGp2SWxpcm1ReHVYdQ?oc=5",
+      "desc": "【自由財經】台積電是世界霸主 外媒曝狂賺全球銷售額90％",
       "impactTargets": [
-        "t_2308"
+        "t_2330"
       ],
       "primaryChain": [
-        "f_server_power",
-        "t_2308"
+        "f_foundry",
+        "t_2330"
       ]
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 看好台積電還會漲！外媒曝現在是「絕佳進場...",
+      "name": "⚡ 台積電、日月光、矽品、AMD爆資安危機 ...",
       "date": "12-30",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "看好台積電還會漲！外媒曝現在是「絕佳進場時機」原因",
-      "newsSource": "自由財經",
-      "newsDate": "Wed, 30 Dec 2026 06:37:19 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRR1c1UGx2Q0lDNnU3UTBraVFCZWVkbU5jWlZsRGpZUjRXdnU2elZib3RfM2Q3SDBQeTFabWhaOURYUmNOeUZ1ejNXNTViUkxIOVdUUEFzNmRQVlhsWU1v0gFkQVVfeXFMTTJMTmplcG5vUVlCR2lKVTJUYUN2T3JHTlZqR1NOUjN3dGFyclNFUmVoSnpsT1RfUk1DLVZkaXN4MFZlQVRZMTVhd3diMUMtNmZxWHB3cTE2bEY3cGt5d3E4U3JZOA?oc=5",
-      "desc": "【自由財經】看好台積電還會漲！外媒曝現在是「絕佳進場時機」原因",
+      "newsTitle": "台積電、日月光、矽品、AMD爆資安危機 全球7家半導體大廠遭駭客勒索",
+      "newsSource": "財訊",
+      "newsDate": "Wed, 30 Dec 2026 08:48:13 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DNmRmY2VHWEVqeGtZa3VydGR0UHk5VUV5cmZPSFRlWFlpTjJtMFc5UlBHN05fMks1aUpJMUMzcW50dmUwOVUxMS14WmtFUXBzMFA1Ny1vNmMzWWs2YURPWW5FOEtVbEJSQ1F2eGpYVUk0WkMwUUp1VlpWMA?oc=5",
+      "desc": "【財訊】台積電、日月光、矽品、AMD爆資安危機 全球7家半導體大廠遭駭客勒索",
       "impactTargets": [
         "t_2330"
       ],
@@ -60,21 +60,21 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 【即時新聞】受美股科技股賣壓影響，台達電...",
+      "name": "⚡ 年度ETF前10強！「他」重壓台積電笑到最後",
       "date": "12-30",
-      "category": "突發基建",
+      "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "【即時新聞】受美股科技股賣壓影響，台達電(2308)隨權值股走弱開在1085元",
-      "newsSource": "CMoney投資網誌",
-      "newsDate": "Wed, 30 Dec 2026 04:41:57 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOERqWE9kOWxYNWM1MWVQYzhhQ3EwTkJQN09yallrSzBxUjRna0c0Mm9WSUs1cE5CNDBzalI3UVRXeFQzd2RadmVlNUhPeTU4N3RhTjlvZlh0ck9Sak12YjV4a3pYMk9sb3NhbzZlc09QX0t0RVdvZkhYZEVrcldDZ2JJTWR4TS1mcFNHV3lsS2o?oc=5",
-      "desc": "【CMoney投資網誌】【即時新聞】受美股科技股賣壓影響，台達電(2308)隨權值股走弱開在1085元",
+      "newsTitle": "年度ETF前10強！「他」重壓台積電笑到最後",
+      "newsSource": "三立新聞",
+      "newsDate": "Wed, 30 Dec 2026 13:04:14 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzUnNnUGNhUEh4MWlzamRGMVZRYm1mWU42bkc1T1F0TlROaTVBUVBDX0FQNnN1X1VCU2tFZG5KOWZOU002dVpiNXBwbw?oc=5",
+      "desc": "【三立新聞】年度ETF前10強！「他」重壓台積電笑到最後",
       "impactTargets": [
-        "t_2308"
+        "t_2330"
       ],
       "primaryChain": [
-        "f_server_power",
-        "t_2308"
+        "f_foundry",
+        "t_2330"
       ]
     },
     {
@@ -282,13 +282,13 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3570.9,
+      "price": 3554.5,
       "currency": "美元",
-      "change_pct": -1.32,
+      "change_pct": -1.77,
       "gold_units": {
-        "oz_usd": 3570.9,
-        "gram_twd": 3795.5,
-        "qian_twd": 14233,
+        "oz_usd": 3554.5,
+        "gram_twd": 3778.1,
+        "qian_twd": 14168,
         "usdtwd": 33.06
       }
     },
@@ -301,9 +301,9 @@
       "score": 100,
       "color": "#38bdf8",
       "summary": "高度權重於 Google、Tesla、NVIDIA 等科技七雄，受美債殖利率、AI 資本支出與美股四巫日直接牽動。",
-      "price": 674.72,
+      "price": 673.98,
       "currency": "美元",
-      "change_pct": -0.48
+      "change_pct": 0.72
     },
     {
       "id": "t_voo",
@@ -314,9 +314,9 @@
       "score": 100,
       "color": "#60a5fa",
       "summary": "美國整體經濟與大盤風向球，均衡涵蓋科技、金融、傳產，防禦與成長並重。",
-      "price": 676.87,
+      "price": 674.97,
       "currency": "美元",
-      "change_pct": 0.65
+      "change_pct": 0.75
     },
     {
       "id": "t_googl",
@@ -327,9 +327,9 @@
       "score": 100,
       "color": "#f97316",
       "summary": "AI 搜尋、YouTube 廣告、Google Cloud 以及自研 TPU 算力生態，直接向外牽動台灣代工與散熱鏈。",
-      "price": 285.55,
+      "price": 282.18,
       "currency": "美元",
-      "change_pct": -1.59
+      "change_pct": -2.67
     },
     {
       "id": "t_tsla",
@@ -340,9 +340,9 @@
       "score": 100,
       "color": "#ef4444",
       "summary": "交車數據、FSD 自動駕駛商業化進度、Dojo 算力中心與能源儲能 Megapack 成長動能。",
-      "price": 384.24,
+      "price": 387.14,
       "currency": "美元",
-      "change_pct": -1.86
+      "change_pct": -1.28
     },
     {
       "id": "t_spacex",
@@ -458,9 +458,9 @@
     },
     {
       "source": "e_breaking_2",
-      "target": "f_server_power",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發基建"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_breaking_3",
@@ -470,9 +470,9 @@
     },
     {
       "source": "e_breaking_4",
-      "target": "f_server_power",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發基建"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_fomc",
