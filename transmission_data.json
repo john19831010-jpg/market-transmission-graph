@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-29 18:37",
+  "updatedAt": "2026-12-30 00:14",
   "events": [
     {
       "id": "e_breaking_1",
       "name": "⚡ 台積電、日月光、矽品、AMD爆資安危機 ...",
-      "date": "12-29",
+      "date": "12-30",
       "category": "突發半導體",
       "isBreaking": true,
       "newsTitle": "台積電、日月光、矽品、AMD爆資安危機 全球7家半導體大廠遭駭客勒索",
@@ -22,15 +22,15 @@
     },
     {
       "id": "e_breaking_2",
-      "name": "⚡ 台積電被威脅了！勒索軟體集團列目標名單 ...",
-      "date": "12-29",
+      "name": "⚡ SK 海力士封裝新單 台積電快到手",
+      "date": "12-30",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電被威脅了！勒索軟體集團列目標名單 駭客倒數計時",
-      "newsSource": "自由財經",
-      "newsDate": "Tue, 29 Dec 2026 02:25:44 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYY0FFQzVzNUgxRm1MWGFadUhEQzJOZC0yaXNMVjU0X0JObkRIQWhiZ04wVFVFU1d3N2gtVGg1UEFhc280eFJyeW5GWXV4bUFLZFhWbk9Fa0ZfUlZXa3JJ0gFkQVVfeXFMTU1QMzR0OEFzTjJyaFR0Y3Y0Q293RDRtbzJUaUpCY3lKWnZHUXdyLXNVQUwyT0VmeGxpZS1lODdmcDh5WGRkWHctaTU0N3N3b3BsZTR5UmZyV2dTMjRTalpMUTVNcA?oc=5",
-      "desc": "【自由財經】台積電被威脅了！勒索軟體集團列目標名單 駭客倒數計時",
+      "newsTitle": "SK 海力士封裝新單 台積電快到手",
+      "newsSource": "經濟日報",
+      "newsDate": "Tue, 29 Dec 2026 18:40:03 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3b1ZBb3BscUw4NmdBTGFWSGJKLUVRZVNYWC0xNkpSNTZPLVh2eGx3WVRkUHAta29xdzRFYWEwTTNMRDZfTlJXc0JKYTk3Z0hWLU4zclNxdjVXZ9IBX0FVX3lxTE5VZy1vZkEtWDBJSnZhNVNETGhMa1dQV253a0RWVGl5ODlVcnExSlcyMzVKZExJN01abUpZMnR3bWhTcVhLSjBzQlBXbG13czhmbG1PS2NldEZWanlyVXNF?oc=5",
+      "desc": "【經濟日報】SK 海力士封裝新單 台積電快到手",
       "impactTargets": [
         "t_2330"
       ],
@@ -41,40 +41,40 @@
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 〈美股早盤〉聖誕行情再遇逆風！美債殖利率...",
-      "date": "12-29",
-      "category": "突發總經",
+      "name": "⚡ 明年亞洲熱門企業：專家推台積電、三星、海力士",
+      "date": "12-30",
+      "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
-      "newsSource": "鉅亨網",
-      "newsDate": "Tue, 29 Dec 2026 14:37:38 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB2SUlJR3VSNTBzZ3pFelRqUFFwem5teWhZQVkxZVpmVExmcER6RWprOEhhcEY2SkdCdWI2SDhYay1Vc21jZXp2a2tFZw?oc=5",
-      "desc": "【鉅亨網】〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
+      "newsTitle": "明年亞洲熱門企業：專家推台積電、三星、海力士",
+      "newsSource": "MoneyDJ理財網",
+      "newsDate": "Tue, 29 Dec 2026 23:13:13 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTU3dGSDB2SDVkSmFwd3pSakJzNlpFaXdzUlNBLTNJNFc4LVhlS1p3NWFPR0hJQXd1cHJhZ3JvY1FNTV9rZjVCMVVuMzJoeUVtZnNVazdSZ21ld0djLWRqVFkxWXQtRll5cl83V2h5ZTBZdGdzMU9UOXFITUF5UQ?oc=5",
+      "desc": "【MoneyDJ理財網】明年亞洲熱門企業：專家推台積電、三星、海力士",
       "impactTargets": [
-        "t_gold"
+        "t_2330"
       ],
       "primaryChain": [
-        "f_rates",
-        "t_gold"
+        "f_foundry",
+        "t_2330"
       ]
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ AI代理大戰如何追趕Meta？Googl...",
-      "date": "12-29",
-      "category": "突發AI",
+      "name": "⚡ 美股收盤》AI資安危機、地緣政治緊張！費...",
+      "date": "12-30",
+      "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "AI代理大戰如何追趕Meta？Google靠小團隊找爆款 失敗就「堆肥」",
-      "newsSource": "鉅亨網",
-      "newsDate": "Tue, 29 Dec 2026 12:41:32 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ER1ZFVG9GWmpQLVBUU2R4bmFlZXpTZDdxWkpFbVJuVzRnWkFPUTRJdGZkSHRQLWdXdUdmYVlNNnh1LUxDLVI5b2VaYw?oc=5",
-      "desc": "【鉅亨網】AI代理大戰如何追趕Meta？Google靠小團隊找爆款 失敗就「堆肥」",
+      "newsTitle": "美股收盤》AI資安危機、地緣政治緊張！費半跌近2％ 台積電ADR走低",
+      "newsSource": "自由財經",
+      "newsDate": "Tue, 29 Dec 2026 22:10:25 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YT01QQTdxVmJDcnJsSVo3YWs5WWVsYjNPaWJ2ZWFMV2RKeDhaNlNaVXlJTVRyZlhkOGJaOURfX21MQTFXTG5SNG5yUVhtSWRDRTR1ZEJHT0xoek9IeFFz0gFkQVVfeXFMTWNZby1yakpEMVNFNjBvY0R1aU1YVDJHWFExd19GQUxuUTRjd1B5dkNxa3VSS3JXQ0tFYmlXb2pHX19vemZFUGRaUnotTHYxZWgtMGRRU3BVa25aLWQ1aGtzekx1bg?oc=5",
+      "desc": "【自由財經】美股收盤》AI資安危機、地緣政治緊張！費半跌近2％ 台積電ADR走低",
       "impactTargets": [
-        "t_googl"
+        "t_2330"
       ],
       "primaryChain": [
-        "f_ai_cloud",
-        "t_googl"
+        "f_foundry",
+        "t_2330"
       ]
     },
     {
@@ -282,14 +282,14 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3563.4,
+      "price": 3554.1,
       "currency": "美元",
-      "change_pct": -1.53,
+      "change_pct": -1.78,
       "gold_units": {
-        "oz_usd": 3563.4,
-        "gram_twd": 3780.7,
-        "qian_twd": 14178,
-        "usdtwd": 33.0
+        "oz_usd": 3554.1,
+        "gram_twd": 3772.0,
+        "qian_twd": 14145,
+        "usdtwd": 33.01
       }
     },
     {
@@ -301,9 +301,9 @@
       "score": 100,
       "color": "#38bdf8",
       "summary": "高度權重於 Google、Tesla、NVIDIA 等科技七雄，受美債殖利率、AI 資本支出與美股四巫日直接牽動。",
-      "price": 674.3,
+      "price": 674.72,
       "currency": "美元",
-      "change_pct": -0.54
+      "change_pct": -0.48
     },
     {
       "id": "t_voo",
@@ -314,9 +314,9 @@
       "score": 100,
       "color": "#60a5fa",
       "summary": "美國整體經濟與大盤風向球，均衡涵蓋科技、金融、傳產，防禦與成長並重。",
-      "price": 675.62,
+      "price": 676.87,
       "currency": "美元",
-      "change_pct": 0.46
+      "change_pct": 0.65
     },
     {
       "id": "t_googl",
@@ -327,9 +327,9 @@
       "score": 100,
       "color": "#f97316",
       "summary": "AI 搜尋、YouTube 廣告、Google Cloud 以及自研 TPU 算力生態，直接向外牽動台灣代工與散熱鏈。",
-      "price": 285.2,
+      "price": 285.55,
       "currency": "美元",
-      "change_pct": -1.71
+      "change_pct": -1.59
     },
     {
       "id": "t_tsla",
@@ -340,9 +340,9 @@
       "score": 100,
       "color": "#ef4444",
       "summary": "交車數據、FSD 自動駕駛商業化進度、Dojo 算力中心與能源儲能 Megapack 成長動能。",
-      "price": 383.76,
+      "price": 384.24,
       "currency": "美元",
-      "change_pct": -1.99
+      "change_pct": -1.86
     },
     {
       "id": "t_spacex",
@@ -464,15 +464,15 @@
     },
     {
       "source": "e_breaking_3",
-      "target": "f_rates",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發總經"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_breaking_4",
-      "target": "f_ai_cloud",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發AI"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_fomc",
