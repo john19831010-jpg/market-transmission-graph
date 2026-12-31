@@ -1,55 +1,17 @@
 {
-  "updatedAt": "2026-12-31 10:21",
+  "updatedAt": "2026-12-31 18:30",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 台達電創辦人鄭崇華辭世享壽92歲：30萬...",
-      "date": "12-31",
-      "category": "突發基建",
-      "isBreaking": true,
-      "newsTitle": "台達電創辦人鄭崇華辭世享壽92歲：30萬元起家到2.9兆市值，AI營收估占5成｜股市話題｜豐雲學堂2026 年 12 月",
-      "newsSource": "永豐金證券",
-      "newsDate": "Thu, 31 Dec 2026 08:17:55 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiggRBVV95cUxORE1pTTVPZXFtWnNPNldJVzlmajNXTnUteld0QnRBemg2U3k2cnVkVmNzSzZzOHZydkJRMm5jTzIxS3RfN2h4XzRMTmdVUEJIOHh4NVVTTEY4UDFveWw5akRyeTNNTXVubnFjYm45em9fUHI5ZFBpZjlBSEw1MzRCZ09ZQi1EYXlsSndrbzRqVkw3VWtNRFpYanJsX0pXYmd6VUVGekl6X0lQVWxyS2RWdGNONkhFM09QNlJUaWlpVVFKdUljUHpBZXVQckgxeVJMcGdlS2tlM2pJY09kVVZreVN5TUVNbHlWVXRRcG1xczdSamNrS2lodDlBVk9EbW5hcUdkd3VESzcwamtzdV9QWFRXbTlzMEpVZUxXaTVYU2dETjRucVJxREk5Z1ludGY5ZG5XdWJBVWVnRnhSZFM3ZGZXQjl2dVlKXzVaYUQ3bkhGaUNLeEd2bUZBaUVUc3lGY0RtZGM2a3BBcFk5eWFOd0RSMHlMOWxBUVQ3UlZoY0oxdkRjM0w3Ul8xU05EQVJHMnFjWjBXNmxWVDlJQm95M0tCQmpDMFhTTGNudGlOQ1cwSURRbmRQUjVSdGtDaFhvUThjY19ra1dkS25fNGNLLVJuQl9kM3ZGTXlwYVphZzhtc3dLT19VZHNVVmFCX3MzNmdENGNvY2lXX1JabzkxeXB3?oc=5",
-      "desc": "【永豐金證券】台達電創辦人鄭崇華辭世享壽92歲：30萬元起家到2.9兆市值，AI營收估占5成｜股市話題｜豐雲學堂2026 年 12 月",
-      "impactTargets": [
-        "t_2308"
-      ],
-      "primaryChain": [
-        "f_server_power",
-        "t_2308"
-      ]
-    },
-    {
-      "id": "e_breaking_2",
-      "name": "⚡ 曾列台灣前四大富豪！台達電創辦人鄭崇華辭...",
-      "date": "12-31",
-      "category": "突發基建",
-      "isBreaking": true,
-      "newsTitle": "曾列台灣前四大富豪！台達電創辦人鄭崇華辭世享壽92歲",
-      "newsSource": "Yahoo股市",
-      "newsDate": "Thu, 31 Dec 2026 06:38:32 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQZ0luRWZzYXZ0Vk50Uy00ME9NZWFVOGJjbFBINFV3anM0YlBNR3A5SFM5M0RuWW5RSVFrcW4tTnZjaUZBc3pBSklvSUpYLXBISUlKMzBnZ0V5ZHFnQUktc0wzSk9xeFltRi03eTJRQTBqREZ2RGp1SXVZMW9nazI3dUw3cFZBSkY3YmN5R2VJaHpSamhCZjUtTXBENnhsOG1tWTZENGRtb3E2ZURoNUJpUzdkRkI0TEQzV1FoTDJuVm8tdEhlNXJvQzE5cHBiRTB4WTJNTkFIVzJnWTBtWXI2NGFrUkxSU0dvTExDQTZveVc1ZVhFZWR2dkRMN1VjTmhkM29SMTNnZ1dtWFdlSEZyYnoycEYzMldGQmVId3h0ZDhLUnFfaVlFM19EeU1kaU9Bb2dka3FlSVg3MUQzQkhJZ000enNSQWRwR0poLTdZbC1lN2pqSGlqcVBDcGlSSEN1aDVXRUN5S0thOW5QTkpEUDlmYkd4Ymo4YmE5VVpR?oc=5",
-      "desc": "【Yahoo股市】曾列台灣前四大富豪！台達電創辦人鄭崇華辭世享壽92歲",
-      "impactTargets": [
-        "t_2308"
-      ],
-      "primaryChain": [
-        "f_server_power",
-        "t_2308"
-      ]
-    },
-    {
-      "id": "e_breaking_3",
-      "name": "⚡ 【即時新聞】台積電2026年封關收215...",
+      "name": "⚡ AI訂單狂潮恐藏「重複下單」！美投行示警...",
       "date": "12-31",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "【即時新聞】台積電2026年封關收2150元，全年市值狂增15.5兆元！",
-      "newsSource": "CMoney投資網誌",
-      "newsDate": "Thu, 31 Dec 2026 09:45:54 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb3ljVGFFaDhLZ3dYWjhGeXB5OHpZUVFYR0xva2REU3ZLVE41cTNBZ1RkSjNBVVJzamZYVWJCQjhHQlg5Y1RKeVVvNE5qV0lYdFQ1amRFLUYyUkptRTZ6bW5LRzMtNUtTX2J6X19vbVQ2TmQ5bVVRVTVnZURZMEh6MXc5MHBrb3pvd0xOZzM1SEo?oc=5",
-      "desc": "【CMoney投資網誌】【即時新聞】台積電2026年封關收2150元，全年市值狂增15.5兆元！",
+      "newsTitle": "AI訂單狂潮恐藏「重複下單」！美投行示警 台積電也遭點名",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Thu, 31 Dec 2026 02:46:23 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQdVdjQ296eG41N1p0T0ZIclRSWWpWMnBQMk5jX1hPQUcxNFhwM3lNM2ZrenczQ0psTFhaSnlvMVRuSmxST0RFLTFSN1EzZTRURkFWZnlRNHBEd3ZjdmRodGh4NTRoQUpienZhODZSSFc5d3BlTTZzUEVDRGtXLWhZSnRHamZ1RDQ3X052ekQ4QVVqWUs3NEctWnpXSE1YZzNuT3FiZFFzeFFBMWluNFRlR1phaGo2LTVKVmVvd0J6RHdFb3FzOENmdXFkX09MSVl6amJkT081ZHJSZU9uR2ZtUnc4WHhzSkNYeDNtY0tadnZhdmJFa3lKdmpYeERndUlTVTExY2NvdnFOdWpFbTlZOHZqOFk4VEVGQ2Nxd25QV3ljQUJzWUhCcDZYcVM4YWZjTzNwTW9KQkVlWGEwU2pybXQtOU1NbjgxTC1pZEVNUFE0N0dsaHNMWUxWZjduT05GVjBfbGhDeHRvUQ?oc=5",
+      "desc": "【Yahoo股市】AI訂單狂潮恐藏「重複下單」！美投行示警 台積電也遭點名",
       "impactTargets": [
         "t_2330"
       ],
@@ -59,22 +21,60 @@
       ]
     },
     {
-      "id": "e_breaking_4",
-      "name": "⚡ 美債殖利率升破 5% 壓抑美股 市場緊盯...",
+      "id": "e_breaking_2",
+      "name": "⚡ 不敗教主-陳重銘. . 目前股市小黑，明...",
       "date": "12-31",
-      "category": "突發總經",
+      "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "美債殖利率升破 5% 壓抑美股 市場緊盯聯準會議事錄",
-      "newsSource": "Yahoo股市",
-      "newsDate": "Wed, 30 Dec 2026 22:33:48 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOMUNHRTRrdlRBUFY5SXJsbWgySmtqVFVIaXhWNl9yVjJCcVg0Wml6R0ptblNBNUhrRlVFZEdLTWJTT180WVAxamlTaktiMUg0QlU0ZE5YNnJlM0VLTjNmNFpFcTB5bEhGZ1lGRWFya1gxWGFDN1NPQkRpRloyRUwtcTJaWEtvSHZmcUNvZmxObHRXS2hzdWlvN2NKaWVNTXExbGVtRU5QM2xKVHFzMkx0QTRBbHExeUdlMzVuOU12YnpMV1NZNHN1Y05lS0kwb0dxQzFoclVZejQtUmhfd3VmazFHcjQyUXBzX2tmc2x5OGpuWjg1Wm5WekkxLU5LSFRjZFQ4M2d1bmRTOGdtSkQ2QUxGOUdiUFhwRUNLNmd4YnBiRWN3NjdxQmVsMEtpc0hnYzUzZUNBRW5tSXlxbVZYZWtYcTJ3dHFFbkRBUG5Rd2laWHRuZW0ySzVIY0I?oc=5",
-      "desc": "【Yahoo股市】美債殖利率升破 5% 壓抑美股 市場緊盯聯準會議事錄",
+      "newsTitle": "不敗教主-陳重銘. . 目前股市小黑，明天開始三天連假，投資人選擇觀望！\n2027年投資重點，依然是護國神山台積電，台幣貶值對於收美元的台積電有利！\n已納入7奈米、5奈米、3奈米及2奈米等先進製程晶圓調漲5％～10％的因素。\n2027年極紫外光（EUV）機台訂單量將較2026年翻倍，2028年再成長25％～30％，因此維持對台積電未來兩年資本支出的樂觀預估，高於市場共識。\n有下跌就可以進場，台積電是送分題嗎？美國新國會上場，台灣接著放春假長假，2027年股市還會樂觀嗎？",
+      "newsSource": "Facebook",
+      "newsDate": "Thu, 31 Dec 2026 02:52:46 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiwgdBVV95cUxNYzRfd2V6WVNqbTc1c0JxYUl2VFY1WDZMSzdNYVowSTByWE5tTGNNem0zSDc2UGh0YTQtNFBILWdLb1ppU3otMlgwbDhQQ09tZURFY05WYWo2QlpHTXhLcFZWT2gtaHByUWdNUTJoZk9hY1hQUXRSeTBQS291bmhRM1Jnb2FYNGJaSTczOW5pUzktOTFVZW05S19DM3NlekVCeEJFS2FBb2NxM0tMSXFndHBsZVhhY2NHXzVKXzFTSjUweHQwVUV6bVBNMElZUS0wSkpROGwyU0NISjBHNl9xWWdYblJqcTVEc0k1WmZaR25BRVdhMnNMMWx1MTZxUkZ1VmhYTGNYRXp5ZHhYNTR4ZnkteUxXNVh5ZTdadVRGajMtaV9tM3RwX1VsdGZMNE9Yd3Z3UDd1cDVsYm4xMDVZX3plaGtKWUo2bzJTS281ZkRfX3FYekxxWVAxUktrX0FhVDhNbGlIbHU3UVJ6bWFOTXYtbHZseGVvdXhfWHFCaXplcy15WWhaeUhDOWZUWW1rWTZQMHp4eDJKNzdZT3c1Nlp4bGxnTjc4N05DT1RfWW5FQWRKMkdZcWJTb3laV1Q2UEhzZWNaN2w1dUFIQ1JNMElQLTlHMGQ1dHphODhoUFhMTTVSM3VVY3BaWEFrX01wN1lVQTBjYkpjZk9TZ3duY2VIVno1eUQ3NUxEM0hCM1dDU3ZiRkROV0tIazBvSkdNOUwySHNWakNDTnJMNllwQWNnYkxDUERBRm9jdUlvR2VnbEZuWmZGZlRMQXVQUFRyTlVzMGdMSm1UZnpXRERFSUtHYUoxcjY0TXJkZmhJaDhGTDlmbmVuLWdqTzJYcjVtWTF6YkhLcnpFUFNJNUxRaVVaM0IyeTB2RjNJUjZIZW9ReF9jcTZKZENtR0pkWE8wM0U0LVhxOEZNWHN2VFFLVmoyQkw0WTAtVzByZXJaVU1oakppd1VUNmRlZVQyZHBZSGJGdFY3aExfVDM3cjJ6ZF83WlZIMzRiTmhNeUxwcnJ0c2NSSHRXaEhSSjZDa2E1QVRhVnVERUFqYTFqdFNQN1RKUnllSENYODFtOTM3c2pUYlJJZWk4ejlBV1l0WGZHdlJxdUhDT0M0VkJiRFA3dkd3dERYeFZWX1AwdFBINlZ1Vl9uYUJlSFJibENUdkx4YW9jeHRTbmFDV2N3WHNJQ3hUWFVFdEVoVjNfcEJJeHpUbzV1b2JNcGI3NUlHWXcxX0tUVkZrQWJGUzBKWVRYcUR0X1k3RUVycFFYQV90TDdvdw?oc=5",
+      "desc": "【Facebook】不敗教主-陳重銘. . 目前股市小黑，明天開始三天連假，投資人選擇觀望！\n2027年投資重點，依然是護國神山台積電，台幣貶值對於收美元的台積電有利！\n已納入7奈米、5奈米、3奈米及2奈米等先進製程晶圓調漲5％～10％的因素。\n2027年極紫外光（EUV）機台訂單量將較2026年翻倍，2028年再成長25％～30％，因此維持對台積電未來兩年資本支出的樂觀預估，高於市場共識。\n有下跌就可以進場，台積電是送分題嗎？美國新國會上場，台灣接著放春假長假，2027年股市還會樂觀嗎？",
       "impactTargets": [
-        "t_gold"
+        "t_2330"
       ],
       "primaryChain": [
-        "f_rates",
-        "t_gold"
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_3",
+      "name": "⚡ 快訊／台達電創辦人鄭崇華逝世！享耆壽92...",
+      "date": "12-31",
+      "category": "突發基建",
+      "isBreaking": true,
+      "newsTitle": "快訊／台達電創辦人鄭崇華逝世！享耆壽92歲 將遵照遺願不辦公祭、不發訃聞",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Thu, 31 Dec 2026 06:45:42 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQNFktV2FhOTFjWE4xOWFfdlRrak1SU3c2dnU3OGtyc2Q2bV9faVpTWjZQUk41SmJqRndpRFJGTzIzQ0xnRjBSS3h4d1BuOWE2Ukw0WEJWUWlOM0NLWk1XbWJiRkhYaE5DQnRaYUhaZXI0ZVNEYXp3R1BMVVEzUWYxRW5QMFBlYmlvOGJGVmJHLTMxMkdYVnQ1SG9Eb1k3WXM1YUlKSEt5WE9QZnczYkUzX2JsdmVuUjVCNEpqZHYyc3pqclJUOUJudmQ5N0FMM2dQYUc5dXRZXzFpZi1BN0tNaGFUQjlTLUUwYlVBNTFyNWpvbnNwejViT0RnV1ZRTHBwYU80NnFNSnRPUzN4NzhtQ052MTdtT1c3MnhvV21uSU1RZmh0M3MzVjJxakVfeFVMNFlwYXp2RndWdU9kWUdfdFV5ZThMTmR3ZG5PUV9fZnNpbTRydF9PR01PWUxmQ2hVQUJ3T041bk4wT3ZsWHhlQ0E4S1lQSmFBUnFWYzNsbnNEU1ByODlERzBDcUg2OWlyaXZRdHRPTkgwQXZ6b3J4bzI3Q1FFVGEyVUV0TE11a3NUYXl2aHhFeVp6VmpaRjdmZXRIdHVoMlFxQkU?oc=5",
+      "desc": "【Yahoo股市】快訊／台達電創辦人鄭崇華逝世！享耆壽92歲 將遵照遺願不辦公祭、不發訃聞",
+      "impactTargets": [
+        "t_2308"
+      ],
+      "primaryChain": [
+        "f_server_power",
+        "t_2308"
+      ]
+    },
+    {
+      "id": "e_breaking_4",
+      "name": "⚡ 台積電海外擴廠掀「空洞化」爭議 年資本支...",
+      "date": "12-31",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "台積電海外擴廠掀「空洞化」爭議 年資本支出逾600億美元破除疑慮",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Thu, 31 Dec 2026 14:22:21 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPYUxTdUE0Zm1BM0Z3UE9XcXBBN2FoMFJTOThHdkhxcnhVX1hQZ2pnT3NCc2VMUWlrTVJ1QVZZUWYtdHk4aXVsY2FUbnQydmxUTzRrMkFMTnNoRlFqVVNKTmU5QUt0dm5NTWZHUFJPOFNhdHh1WnY3dkNHMnV4RXhuVm80OVRwemRsSFRERlVqSDB0NFdpZHZMdmhIN1ZNUmdISFc4aGpFRERFQmN6Tk9TMG1ZTXZyNUtOZ0tKc2s3enRuUGZPM05nb29sRjJpNVZxcGIxdlpicURGMkdOMmtjM1ZKS0ZjWDZuMHNhSjQwTUFoZ1paYm83UlExMUQwd1hLVDdNZWYzX012ZXdObkRCOE5vY1BCSVhFeDZyaDFudVBwaEhFVFF6UUhGRnRwdUNEbjlRLTVaYmpNYlpVelB1MmhiTU92SlNZT3VxU3RYNi1vczh5N1ZyeTFFX1h0akdmZHVIblMyLWNoWDdNZVp6RWhZQTdZQlM2Z3pxZUlVbnRCUkFzcHI1djFZakFlUFpoUHVIZWd6bkx3bnM?oc=5",
+      "desc": "【Yahoo股市】台積電海外擴廠掀「空洞化」爭議 年資本支出逾600億美元破除疑慮",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
       ]
     },
     {
@@ -282,13 +282,13 @@
       "score": 100,
       "color": "#eab308",
       "summary": "與美國實質利率與美元成高度負相關。當 FOMC 降息預期升高、地緣風險升溫時，黃金傳導反應最快 (T+0)。",
-      "price": 3574.9,
+      "price": 3590.8,
       "currency": "美元",
-      "change_pct": -0.78,
+      "change_pct": -0.34,
       "gold_units": {
-        "oz_usd": 3574.9,
-        "gram_twd": 3805.5,
-        "qian_twd": 14271,
+        "oz_usd": 3590.8,
+        "gram_twd": 3822.4,
+        "qian_twd": 14334,
         "usdtwd": 33.11
       }
     },
@@ -301,9 +301,9 @@
       "score": 100,
       "color": "#38bdf8",
       "summary": "高度權重於 Google、Tesla、NVIDIA 等科技七雄，受美債殖利率、AI 資本支出與美股四巫日直接牽動。",
-      "price": 669.63,
+      "price": 658.365,
       "currency": "美元",
-      "change_pct": 0.07
+      "change_pct": -2.79
     },
     {
       "id": "t_voo",
@@ -314,9 +314,9 @@
       "score": 100,
       "color": "#60a5fa",
       "summary": "美國整體經濟與大盤風向球，均衡涵蓋科技、金融、傳產，防禦與成長並重。",
-      "price": 670.86,
+      "price": 661.904,
       "currency": "美元",
-      "change_pct": 0.14
+      "change_pct": -2.0
     },
     {
       "id": "t_googl",
@@ -327,9 +327,9 @@
       "score": 100,
       "color": "#f97316",
       "summary": "AI 搜尋、YouTube 廣告、Google Cloud 以及自研 TPU 算力生態，直接向外牽動台灣代工與散熱鏈。",
-      "price": 282.05,
+      "price": 278.38,
       "currency": "美元",
-      "change_pct": -2.71
+      "change_pct": -3.81
     },
     {
       "id": "t_tsla",
@@ -340,9 +340,9 @@
       "score": 100,
       "color": "#ef4444",
       "summary": "交車數據、FSD 自動駕駛商業化進度、Dojo 算力中心與能源儲能 Megapack 成長動能。",
-      "price": 387.54,
+      "price": 384.6,
       "currency": "美元",
-      "change_pct": -1.18
+      "change_pct": -2.39
     },
     {
       "id": "t_spacex",
@@ -452,27 +452,27 @@
   "links": [
     {
       "source": "e_breaking_1",
-      "target": "f_server_power",
-      "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發基建"
-    },
-    {
-      "source": "e_breaking_2",
-      "target": "f_server_power",
-      "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發基建"
-    },
-    {
-      "source": "e_breaking_3",
       "target": "f_foundry",
       "weight": 92,
       "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
-      "source": "e_breaking_4",
-      "target": "f_rates",
+      "source": "e_breaking_2",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發總經"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
+    },
+    {
+      "source": "e_breaking_3",
+      "target": "f_server_power",
+      "weight": 92,
+      "desc": "突發快訊即時牽動市場預期：突發基建"
+    },
+    {
+      "source": "e_breaking_4",
+      "target": "f_foundry",
+      "weight": 92,
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_fomc",
