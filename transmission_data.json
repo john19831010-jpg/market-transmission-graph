@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01 00:05",
+  "updatedAt": "2027-01-01 07:56",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ AI訂單狂潮恐藏「重複下單」！美投行示警...",
+      "name": "⚡ 台積電39元就賣了！她金融海嘯出清10張...",
       "date": "01-01",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "AI訂單狂潮恐藏「重複下單」！美投行示警 台積電也遭點名",
+      "newsTitle": "台積電39元就賣了！她金融海嘯出清10張 悟出「芭樂葡萄」配置法：完整名單曝光",
       "newsSource": "Yahoo股市",
-      "newsDate": "Thu, 31 Dec 2026 02:46:23 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQdVdjQ296eG41N1p0T0ZIclRSWWpWMnBQMk5jX1hPQUcxNFhwM3lNM2ZrenczQ0psTFhaSnlvMVRuSmxST0RFLTFSN1EzZTRURkFWZnlRNHBEd3ZjdmRodGh4NTRoQUpienZhODZSSFc5d3BlTTZzUEVDRGtXLWhZSnRHamZ1RDQ3X052ekQ4QVVqWUs3NEctWnpXSE1YZzNuT3FiZFFzeFFBMWluNFRlR1phaGo2LTVKVmVvd0J6RHdFb3FzOENmdXFkX09MSVl6amJkT081ZHJSZU9uR2ZtUnc4WHhzSkNYeDNtY0tadnZhdmJFa3lKdmpYeERndUlTVTExY2NvdnFOdWpFbTlZOHZqOFk4VEVGQ2Nxd25QV3ljQUJzWUhCcDZYcVM4YWZjTzNwTW9KQkVlWGEwU2pybXQtOU1NbjgxTC1pZEVNUFE0N0dsaHNMWUxWZjduT05GVjBfbGhDeHRvUQ?oc=5",
-      "desc": "【Yahoo股市】AI訂單狂潮恐藏「重複下單」！美投行示警 台積電也遭點名",
+      "newsDate": "Fri, 01 Jan 2027 00:30:15 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPSi00dTQ3ZnRTT0JMbW1NYTlQSGdScEtNbzRudW9TbmlrNmRKQWRUWmNQOENPQTU2bjRpcHdwRGhwQk9nd015eTZYTDV5Smo0RHlZX0x0N0t3MWZXcUt0WTRDb2pwYVZkSXNhWDlhY0RkUEdLSjlUcm5sbk55SHR2ZU1NbTc3Zko0cjR4Ym5xR0R0NFVkdDhNVFN1NzFPTUlvZ05xdlRZRmtzLVVKS0hfODJhazl1bkpIWmdLelpxNXUxU1dCUUtDejhDWmU2Q2tUVEJ1Z2tOdW4tTkFsdmlBZXl3QTIwSHUtdUlzd1F2WERhWGhHNVpLU3hCR2lWUWhyT3lDZUVlenh5U3AyRkVpNjRVMXVJQnhFVXpJU3l5OXk5ejlGSVBkRVYxWHJySDNaV3ZPSU9OLWdaWE9iMUY3SG5hVm4zNnpxcHRnYXNwQlBZX0MyVEQ0ZDE2cTVmU3lZTUVWNjNOOWVYeWJueEhIWGJRYTB5SXd2dUdyb3NIWk5obXVVVmc?oc=5",
+      "desc": "【Yahoo股市】台積電39元就賣了！她金融海嘯出清10張 悟出「芭樂葡萄」配置法：完整名單曝光",
       "impactTargets": [
         "t_2330"
       ],
@@ -22,15 +22,15 @@
     },
     {
       "id": "e_breaking_2",
-      "name": "⚡ 權值股續帶頭衝台積電、聯發科是功臣- 日報",
+      "name": "⚡ 喜迎2027！台積電秀超萌羊咩咩賀新年 ...",
       "date": "01-01",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "權值股續帶頭衝台積電、聯發科是功臣- 日報",
-      "newsSource": "工商時報",
-      "newsDate": "Thu, 31 Dec 2026 19:00:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hZmJGcE1hdEJ1M2FmR09lM3RxZUI0ZThKQXZRdEVVVXp2SU90VDRJdHc2X2hHaU56TkJ4WGd1OFpvUWlMUFVJVXl5MFhPd2N0NHJ1MFRUdVVuNmJsVTZR?oc=5",
-      "desc": "【工商時報】權值股續帶頭衝台積電、聯發科是功臣- 日報",
+      "newsTitle": "喜迎2027！台積電秀超萌羊咩咩賀新年 對日本喊出這句話",
+      "newsSource": "自由財經",
+      "newsDate": "Fri, 01 Jan 2027 06:35:17 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBramxHNWdiMGFGejVOT1dUREh4aTRaZ195LVZGa1VyQVMybDZ6YnBWdzRseTdleE1MMkFMLVVteWlkYzdIcDdJc0o1eWRweFpmV2ItRWRzSzRtMnJNM3Fv0gFkQVVfeXFMTTR6VlpyVVNyWmdFeXhRMUJnNnhFMjVCdG5oenRMQ0NDbll0T2cwSDVIcENXVklsLUQ3am5EaXBvUkxTSHZSSVlUcmJ5S2FtcWN5cGwtV2JTTkJfQWNDOEdDWVJjNQ?oc=5",
+      "desc": "【自由財經】喜迎2027！台積電秀超萌羊咩咩賀新年 對日本喊出這句話",
       "impactTargets": [
         "t_2330"
       ],
@@ -41,15 +41,15 @@
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 不敗教主-陳重銘. . 目前股市小黑，明...",
+      "name": "⚡ 台積電傳調漲先進製程價格手機晶片廠壓力恐...",
       "date": "01-01",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "不敗教主-陳重銘. . 目前股市小黑，明天開始三天連假，投資人選擇觀望！\n2027年投資重點，依然是護國神山台積電，台幣貶值對於收美元的台積電有利！\n已納入7奈米、5奈米、3奈米及2奈米等先進製程晶圓調漲5％～10％的因素。\n2027年極紫外光（EUV）機台訂單量將較2026年翻倍，2028年再成長25％～30％，因此維持對台積電未來兩年資本支出的樂觀預估，高於市場共識。\n有下跌就可以進場，台積電是送分題嗎？美國新國會上場，台灣接著放春假長假，2027年股市還會樂觀嗎？",
-      "newsSource": "Facebook",
-      "newsDate": "Thu, 31 Dec 2026 02:52:46 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiwgdBVV95cUxNYzRfd2V6WVNqbTc1c0JxYUl2VFY1WDZMSzdNYVowSTByWE5tTGNNem0zSDc2UGh0YTQtNFBILWdLb1ppU3otMlgwbDhQQ09tZURFY05WYWo2QlpHTXhLcFZWT2gtaHByUWdNUTJoZk9hY1hQUXRSeTBQS291bmhRM1Jnb2FYNGJaSTczOW5pUzktOTFVZW05S19DM3NlekVCeEJFS2FBb2NxM0tMSXFndHBsZVhhY2NHXzVKXzFTSjUweHQwVUV6bVBNMElZUS0wSkpROGwyU0NISjBHNl9xWWdYblJqcTVEc0k1WmZaR25BRVdhMnNMMWx1MTZxUkZ1VmhYTGNYRXp5ZHhYNTR4ZnkteUxXNVh5ZTdadVRGajMtaV9tM3RwX1VsdGZMNE9Yd3Z3UDd1cDVsYm4xMDVZX3plaGtKWUo2bzJTS281ZkRfX3FYekxxWVAxUktrX0FhVDhNbGlIbHU3UVJ6bWFOTXYtbHZseGVvdXhfWHFCaXplcy15WWhaeUhDOWZUWW1rWTZQMHp4eDJKNzdZT3c1Nlp4bGxnTjc4N05DT1RfWW5FQWRKMkdZcWJTb3laV1Q2UEhzZWNaN2w1dUFIQ1JNMElQLTlHMGQ1dHphODhoUFhMTTVSM3VVY3BaWEFrX01wN1lVQTBjYkpjZk9TZ3duY2VIVno1eUQ3NUxEM0hCM1dDU3ZiRkROV0tIazBvSkdNOUwySHNWakNDTnJMNllwQWNnYkxDUERBRm9jdUlvR2VnbEZuWmZGZlRMQXVQUFRyTlVzMGdMSm1UZnpXRERFSUtHYUoxcjY0TXJkZmhJaDhGTDlmbmVuLWdqTzJYcjVtWTF6YkhLcnpFUFNJNUxRaVVaM0IyeTB2RjNJUjZIZW9ReF9jcTZKZENtR0pkWE8wM0U0LVhxOEZNWHN2VFFLVmoyQkw0WTAtVzByZXJaVU1oakppd1VUNmRlZVQyZHBZSGJGdFY3aExfVDM3cjJ6ZF83WlZIMzRiTmhNeUxwcnJ0c2NSSHRXaEhSSjZDa2E1QVRhVnVERUFqYTFqdFNQN1RKUnllSENYODFtOTM3c2pUYlJJZWk4ejlBV1l0WGZHdlJxdUhDT0M0VkJiRFA3dkd3dERYeFZWX1AwdFBINlZ1Vl9uYUJlSFJibENUdkx4YW9jeHRTbmFDV2N3WHNJQ3hUWFVFdEVoVjNfcEJJeHpUbzV1b2JNcGI3NUlHWXcxX0tUVkZrQWJGUzBKWVRYcUR0X1k3RUVycFFYQV90TDdvdw?oc=5",
-      "desc": "【Facebook】不敗教主-陳重銘. . 目前股市小黑，明天開始三天連假，投資人選擇觀望！\n2027年投資重點，依然是護國神山台積電，台幣貶值對於收美元的台積電有利！\n已納入7奈米、5奈米、3奈米及2奈米等先進製程晶圓調漲5％～10％的因素。\n2027年極紫外光（EUV）機台訂單量將較2026年翻倍，2028年再成長25％～30％，因此維持對台積電未來兩年資本支出的樂觀預估，高於市場共識。\n有下跌就可以進場，台積電是送分題嗎？美國新國會上場，台灣接著放春假長假，2027年股市還會樂觀嗎？",
+      "newsTitle": "台積電傳調漲先進製程價格手機晶片廠壓力恐加劇| 科技產業| 產經",
+      "newsSource": "UDN",
+      "newsDate": "Fri, 01 Jan 2027 05:22:05 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4LURzSEVKYmEwbVUwT0hZaktXR2d5SVJ2dG95TTNmVkV2SFk4NERUTWFtMlBrcjZkVGdWWl9GcU1GNWU5LWVydUdDX25ZTHJu?oc=5",
+      "desc": "【UDN】台積電傳調漲先進製程價格手機晶片廠壓力恐加劇| 科技產業| 產經",
       "impactTargets": [
         "t_2330"
       ],
@@ -60,21 +60,21 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 美股收盤》封關日連4黑！道瓊跌441點 ...",
+      "name": "⚡ 降息可能是2027年最大意外！花旗、高盛...",
       "date": "01-01",
-      "category": "突發半導體",
+      "category": "突發總經",
       "isBreaking": true,
-      "newsTitle": "美股收盤》封關日連4黑！道瓊跌441點 台積電ADR走低",
-      "newsSource": "自由財經",
-      "newsDate": "Thu, 31 Dec 2026 22:02:09 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YMy1zRjVuX2tJZjdSb0ZRcE5udXRuWjgzWjN6c1JjS1BNR3JadW1jak43aWpHOTVfU0xpOXhUT1luLTZTX0IxYk5lQzlhOVpidlZWTkxfSlROeHFtQWU40gFkQVVfeXFMT2JqemxBUmNjb3Y5Q2hnRjRRMEVXbElOdWZ4NzlsU1NWcjY4Y1RjbHFEYUhadk4xVmVTc04tQzRFSlBsbzhMc2RUVXZ6TXJDS19UbnRnSUx0MVI1NDlFN2VFZVB3Xw?oc=5",
-      "desc": "【自由財經】美股收盤》封關日連4黑！道瓊跌441點 台積電ADR走低",
+      "newsTitle": "降息可能是2027年最大意外！花旗、高盛都看 Fed 今年轉向",
+      "newsSource": "經濟日報",
+      "newsDate": "Fri, 01 Jan 2027 00:17:49 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NXzExRzgwckxHX3BRMW1QNklJLXdlMUFURFRyUDlXMW0tM3d5Mk9RdjFMSGQyZGE5UjlrWHpWZnZiZE5mZHkxdnctWGpEMU5JSFNKal9TZUJVZ9IBX0FVX3lxTFAyOEM2eURDMFJYSXAxT3FEUEt4TndZbXM1cU5XM2M4OHJYa1YwT3Z4bXZaUE5tODBieUZrbWdZMjhwSkVWa1FhM2NXaVVRTzhqbVVjOFRtRlRCM2J3VjQw?oc=5",
+      "desc": "【經濟日報】降息可能是2027年最大意外！花旗、高盛都看 Fed 今年轉向",
       "impactTargets": [
-        "t_2330"
+        "t_gold"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_rates",
+        "t_gold"
       ]
     },
     {
@@ -470,9 +470,9 @@
     },
     {
       "source": "e_breaking_4",
-      "target": "f_foundry",
+      "target": "f_rates",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發總經"
     },
     {
       "source": "e_fomc",
