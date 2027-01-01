@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2027-01-01 16:30",
+  "updatedAt": "2027-01-01 22:36",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 台達電（2308）做什麼？營收創歷史新高...",
+      "name": "⚡ 台積電用305種製程技術滿足客戶 美媒：...",
       "date": "01-01",
-      "category": "突發基建",
+      "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台達電（2308）做什麼？營收創歷史新高，股價能否站穩千元？從電源龍頭到 AI 資料中心布局一次看｜股市話題",
-      "newsSource": "永豐金證券",
-      "newsDate": "Tue, 29 Dec 2026 08:00:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxQQ2hXS3pIZ2pJTnBIX1pMWDhJNVNhMFZ4X2s4bjJWeG1GSFJmdEExOWxNZUwzVEFObmFlZ25IbUVqMWJZa0hZN1RuVUhhMEJOaVY0M2FESEhPYlNkMWVSUS0zMGRxX2hMRmlCVmdTQnlrZDdSenplYjVvSGg2aXBTLXhVaVVLajR6OEdKZEk2UTJpVlJaZHE2WUVLYWVqQ3JMNnVWaUR4eUlsWlBocEhHVFZyeUNWbEZFSER1Y0h5eWRGM3NlcFhRUTlWNW80SG9MRERVMU5Cb1RDX1l2ZXZteGpfWHZGUHF1eTdnLTZUMmJXTTlGWGRzcGxhV3BjbnROdjBkeEpXX2tBVmRKMVgwMGZOb0F2dnlzWmRuVVRTVnhFZTA0dFZ1XzZfYW14NmhFWEkzSUFyN05yTVdhTzA1NF9JdWxORUhta29aNTVWQ29SQjg3Mk12VTFKeWhveWVkeUxEMS02M1pXdmFXTVEzSkRVWEhGLVV6OU5fX3NWTlphWjBLbmFkeGI3c1ExT1ZfSjFnSEJZZEpZY2FXUHBwQ1ZMazlzTFp6OXBxNHdZcTZuS00yeDhkXy1XWE1pMWo0ajBYbzBOS2k0NE0xTHpKWE5zZzZHUk1nVkJxNm9jeFBldWhFamlRSUpWMGREVjIzeGVsdjFsRVJvdGJrNWJHN2JKVFVaRlpneDAzZHdGX2ZIeGUwX2hzbGdNblNlSmM3TkFRX2xYVHZnVy1kb251RFl6VlVuSEZZZVpNdTlKczBjLVJxRDRDN0JZVmZBdmoxSVRwU1NZcDNSREtOc24xV3hVMUwzemVLY085QnVhX3o?oc=5",
-      "desc": "【永豐金證券】台達電（2308）做什麼？營收創歷史新高，股價能否站穩千元？從電源龍頭到 AI 資料中心布局一次看｜股市話題",
+      "newsTitle": "台積電用305種製程技術滿足客戶 美媒：股價跌3成後更具吸引力",
+      "newsSource": "自由財經",
+      "newsDate": "Fri, 01 Jan 2027 22:12:08 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vVjVlV0dwVGhIVE01cWVPVkxpSVF6UzJlWFB4T1pHUzI1c0lIQTVxV0h6STI2a2ktNXdqTHR2RkZoUmFsOV9JYTVveDNTa255dmFMNm5UUTFSeTlMemx30gFkQVVfeXFMUDNSbGd0TXNzbGdPeEcxdVhYWGZ2Q2p6d1ZKb09aY3c4aE9CMEU2YmhTOHlUS3hKMDNkNGIwOXF4UEZ2LXlpS1ZTOE51RXZ2bTI2R0FVNldfSGhEUDhNYjV3NE5mWA?oc=5",
+      "desc": "【自由財經】台積電用305種製程技術滿足客戶 美媒：股價跌3成後更具吸引力",
       "impactTargets": [
-        "t_2308"
+        "t_2330"
       ],
       "primaryChain": [
-        "f_server_power",
-        "t_2308"
+        "f_foundry",
+        "t_2330"
       ]
     },
     {
@@ -41,15 +41,15 @@
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 喜迎2027！台積電秀超萌羊咩咩賀新年 ...",
+      "name": "⚡ 工程師半夜修機台，太太轉身繼續睡！台積電...",
       "date": "01-01",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "喜迎2027！台積電秀超萌羊咩咩賀新年 對日本喊出這句話",
-      "newsSource": "自由財經",
-      "newsDate": "Fri, 01 Jan 2027 06:35:17 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBramxHNWdiMGFGejVOT1dUREh4aTRaZ195LVZGa1VyQVMybDZ6YnBWdzRseTdleE1MMkFMLVVteWlkYzdIcDdJc0o1eWRweFpmV2ItRWRzSzRtMnJNM3Fv0gFkQVVfeXFMTTR6VlpyVVNyWmdFeXhRMUJnNnhFMjVCdG5oenRMQ0NDbll0T2cwSDVIcENXVklsLUQ3am5EaXBvUkxTSHZSSVlUcmJ5S2FtcWN5cGwtV2JTTkJfQWNDOEdDWVJjNQ?oc=5",
-      "desc": "【自由財經】喜迎2027！台積電秀超萌羊咩咩賀新年 對日本喊出這句話",
+      "newsTitle": "工程師半夜修機台，太太轉身繼續睡！台積電近40年的工作文化，下一代還撐得住嗎？",
+      "newsSource": "數位時代",
+      "newsDate": "Thu, 31 Dec 2026 01:18:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcGJESVdkOU5zTUJEbTRGYXlVUmp3bGJKUzJLT19GTXpxbkJudHpwLVNGRlpvWm8tcGZfR2hHWWVtS0VSbXBTZ195VVpMNEtNNkthOHNhYjE4TDVHVnZMdnFFLTQzdTlNNllMTDJMZ3B0RGFTRExUbnBBb3c4dWdZQXYza3h4a2p0?oc=5",
+      "desc": "【數位時代】工程師半夜修機台，太太轉身繼續睡！台積電近40年的工作文化，下一代還撐得住嗎？",
       "impactTargets": [
         "t_2330"
       ],
@@ -452,9 +452,9 @@
   "links": [
     {
       "source": "e_breaking_1",
-      "target": "f_server_power",
+      "target": "f_foundry",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發基建"
+      "desc": "突發快訊即時牽動市場預期：突發半導體"
     },
     {
       "source": "e_breaking_2",
