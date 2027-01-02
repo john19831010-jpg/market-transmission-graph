@@ -1,10 +1,29 @@
 {
-  "updatedAt": "2027-01-01 22:36",
+  "updatedAt": "2027-01-02 03:10",
   "events": [
     {
       "id": "e_breaking_1",
+      "name": "⚡ 晶圓代工每增10美元營收「台積電賺走9元...",
+      "date": "01-02",
+      "category": "突發半導體",
+      "isBreaking": true,
+      "newsTitle": "晶圓代工每增10美元營收「台積電賺走9元」！護國神山海放同行 外媒拿數字說話",
+      "newsSource": "Yahoo股市",
+      "newsDate": "Sat, 02 Jan 2027 02:48:28 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPNFFsbEg0VS1MdERhUmxXR3pwaUN4bWwtaFN4V2YxNWN6SC02TUVqREtuSjhfN19xa1lCdHNKeEdUUmJIT0ZMX3lQc241NjlVMWYycVZoYlVTbXRLXzV6X2h6NzZCd0tQYTNicXltZTdGbnVWaFBQMGIybWJheWs5LWtPVWxldEZxS0Jha1R1cElDX1Nsa3pFRk0xMGRVcGVoNjJPQ0pVS21yVWJYQmRfRjEtUUtDTTZyT0Rla2JTQkJPSnluZ1gzckVkTGdycmRhWU1ZTm1VWmJNX1ZvRENmVDFrSEViNWlvSU5yNWNZbFpxM05FWUtKU01GaDZhN3lWc0Znd3NkUzRUOFlzVU02QzB2SzhaU2diSG82Wi0tLVpoSEEwUEVMUkFzV2E3REMwdWhOak5mcDR5bE50T3FQNlhtQlJhd1dTUFdqT0Y5SllROHZMZEZQYk91SGNZenVMMjlNTlFuT2sxOXAtVGhfYzRXRE93Uk1XbEU5UmpmajF0a2hpMHlURzMtZDI1VWYxR1Fyeml0WmFEQzdhSUZVa001ZTc0Ry05ZnJPNTZvdlpVeVZDVEtKSGIxbkN5UkhFT3ZEb0FTdXgxWkRlUktVZ041em01UDg?oc=5",
+      "desc": "【Yahoo股市】晶圓代工每增10美元營收「台積電賺走9元」！護國神山海放同行 外媒拿數字說話",
+      "impactTargets": [
+        "t_2330"
+      ],
+      "primaryChain": [
+        "f_foundry",
+        "t_2330"
+      ]
+    },
+    {
+      "id": "e_breaking_2",
       "name": "⚡ 台積電用305種製程技術滿足客戶 美媒：...",
-      "date": "01-01",
+      "date": "01-02",
       "category": "突發半導體",
       "isBreaking": true,
       "newsTitle": "台積電用305種製程技術滿足客戶 美媒：股價跌3成後更具吸引力",
@@ -21,35 +40,16 @@
       ]
     },
     {
-      "id": "e_breaking_2",
-      "name": "⚡ 台積電39元就賣了！她金融海嘯出清10張...",
-      "date": "01-01",
-      "category": "突發半導體",
-      "isBreaking": true,
-      "newsTitle": "台積電39元就賣了！她金融海嘯出清10張 悟出「芭樂葡萄」配置法：完整名單曝光",
-      "newsSource": "Yahoo股市",
-      "newsDate": "Fri, 01 Jan 2027 00:30:15 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPSi00dTQ3ZnRTT0JMbW1NYTlQSGdScEtNbzRudW9TbmlrNmRKQWRUWmNQOENPQTU2bjRpcHdwRGhwQk9nd015eTZYTDV5Smo0RHlZX0x0N0t3MWZXcUt0WTRDb2pwYVZkSXNhWDlhY0RkUEdLSjlUcm5sbk55SHR2ZU1NbTc3Zko0cjR4Ym5xR0R0NFVkdDhNVFN1NzFPTUlvZ05xdlRZRmtzLVVKS0hfODJhazl1bkpIWmdLelpxNXUxU1dCUUtDejhDWmU2Q2tUVEJ1Z2tOdW4tTkFsdmlBZXl3QTIwSHUtdUlzd1F2WERhWGhHNVpLU3hCR2lWUWhyT3lDZUVlenh5U3AyRkVpNjRVMXVJQnhFVXpJU3l5OXk5ejlGSVBkRVYxWHJySDNaV3ZPSU9OLWdaWE9iMUY3SG5hVm4zNnpxcHRnYXNwQlBZX0MyVEQ0ZDE2cTVmU3lZTUVWNjNOOWVYeWJueEhIWGJRYTB5SXd2dUdyb3NIWk5obXVVVmc?oc=5",
-      "desc": "【Yahoo股市】台積電39元就賣了！她金融海嘯出清10張 悟出「芭樂葡萄」配置法：完整名單曝光",
-      "impactTargets": [
-        "t_2330"
-      ],
-      "primaryChain": [
-        "f_foundry",
-        "t_2330"
-      ]
-    },
-    {
       "id": "e_breaking_3",
-      "name": "⚡ 工程師半夜修機台，太太轉身繼續睡！台積電...",
-      "date": "01-01",
+      "name": "⚡ 台積電5000元！ 外資揭AI「3大商機...",
+      "date": "01-02",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "工程師半夜修機台，太太轉身繼續睡！台積電近40年的工作文化，下一代還撐得住嗎？",
-      "newsSource": "數位時代",
-      "newsDate": "Thu, 31 Dec 2026 01:18:00 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcGJESVdkOU5zTUJEbTRGYXlVUmp3bGJKUzJLT19GTXpxbkJudHpwLVNGRlpvWm8tcGZfR2hHWWVtS0VSbXBTZ195VVpMNEtNNkthOHNhYjE4TDVHVnZMdnFFLTQzdTlNNllMTDJMZ3B0RGFTRExUbnBBb3c4dWdZQXYza3h4a2p0?oc=5",
-      "desc": "【數位時代】工程師半夜修機台，太太轉身繼續睡！台積電近40年的工作文化，下一代還撐得住嗎？",
+      "newsTitle": "台積電5000元！ 外資揭AI「3大商機」一次看",
+      "newsSource": "PChome Online 新聞",
+      "newsDate": "Sat, 02 Jan 2027 02:00:46 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb0RPYkFhdXpsUTVkUmpDYmpBMWhaZldGS2xaNmhVNnU3OU5wRmtPZFpMeDluUjBvNzJGV1FTVVEtV0NUZTAwQ0FQcTFxNXdSTG9DUmotN1BsY2wzSUZHZFlpMHRCOXA3YlQ3U2Q3U0U0SDdreUNmbWlvNW4yTkpFbHU5Qk52RHVEUWc?oc=5",
+      "desc": "【PChome Online 新聞】台積電5000元！ 外資揭AI「3大商機」一次看",
       "impactTargets": [
         "t_2330"
       ],
@@ -60,15 +60,15 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 台積電先進製程明年再漲 業界看好未來四年...",
-      "date": "01-01",
+      "name": "⚡ 【即時新聞】昇陽半導體受惠矽晶圓漲價！中...",
+      "date": "01-02",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電先進製程明年再漲 業界看好未來四年「價格不是問題」",
-      "newsSource": "經濟日報",
-      "newsDate": "Mon, 28 Dec 2026 17:33:31 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qQlJ6Y0VCbkZTaHlNUW9UTnZpZWpkS0psSjZRTlFBVHp6by1DMElYT200djN0ZmlKa3JMc2RvQ1J0RzJPSEw3OTNOVTM5NlowUUdiaW16MDZnQdIBX0FVX3lxTFBGMnVnWUJaNVJpUnhXQjZOUjA2aEgyb2lJRTl0Z09hNHF2WExMdnpZLTVGR1R4OFRLaV9fY3UwMzJtZ1pYS2l6YjNHek83TEVvT0h2Tll2NU1ja0M2cVpj?oc=5",
-      "desc": "【經濟日報】台積電先進製程明年再漲 業界看好未來四年「價格不是問題」",
+      "newsTitle": "【即時新聞】昇陽半導體受惠矽晶圓漲價！中港新廠規劃2027年底投產",
+      "newsSource": "CMoney投資網誌",
+      "newsDate": "Fri, 01 Jan 2027 22:44:50 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVXloU3BHakRNOS1uLU1VeEl4OEJjSjVGTEtxY1pMcVpWcEhyNGtfMHJpNDFGUHg5TmcwVElaSkxuNk5FV0RPQzJhNzI5eWZZOUJqRzlyZ2Q5YU9ZVkNZTUFHZ01lc0l5Y0h0TG1nMllfbVZ6a0h2ZzJkMVdPNUVBWnFMS2FOaUF2VGdPaTYzNXE?oc=5",
+      "desc": "【CMoney投資網誌】【即時新聞】昇陽半導體受惠矽晶圓漲價！中港新廠規劃2027年底投產",
       "impactTargets": [
         "t_2330"
       ],
