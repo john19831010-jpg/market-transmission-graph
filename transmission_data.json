@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-02 03:10",
+  "updatedAt": "2027-01-02 11:11",
   "events": [
     {
       "id": "e_breaking_1",
-      "name": "⚡ 晶圓代工每增10美元營收「台積電賺走9元...",
+      "name": "⚡ 高盛喊台積電5000元！科技股估值殺至近...",
       "date": "01-02",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "晶圓代工每增10美元營收「台積電賺走9元」！護國神山海放同行 外媒拿數字說話",
+      "newsTitle": "高盛喊台積電5000元！科技股估值殺至近10年低點 4大外資揭2027年AI布局、3大商機浮現",
       "newsSource": "Yahoo股市",
-      "newsDate": "Sat, 02 Jan 2027 02:48:28 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPNFFsbEg0VS1MdERhUmxXR3pwaUN4bWwtaFN4V2YxNWN6SC02TUVqREtuSjhfN19xa1lCdHNKeEdUUmJIT0ZMX3lQc241NjlVMWYycVZoYlVTbXRLXzV6X2h6NzZCd0tQYTNicXltZTdGbnVWaFBQMGIybWJheWs5LWtPVWxldEZxS0Jha1R1cElDX1Nsa3pFRk0xMGRVcGVoNjJPQ0pVS21yVWJYQmRfRjEtUUtDTTZyT0Rla2JTQkJPSnluZ1gzckVkTGdycmRhWU1ZTm1VWmJNX1ZvRENmVDFrSEViNWlvSU5yNWNZbFpxM05FWUtKU01GaDZhN3lWc0Znd3NkUzRUOFlzVU02QzB2SzhaU2diSG82Wi0tLVpoSEEwUEVMUkFzV2E3REMwdWhOak5mcDR5bE50T3FQNlhtQlJhd1dTUFdqT0Y5SllROHZMZEZQYk91SGNZenVMMjlNTlFuT2sxOXAtVGhfYzRXRE93Uk1XbEU5UmpmajF0a2hpMHlURzMtZDI1VWYxR1Fyeml0WmFEQzdhSUZVa001ZTc0Ry05ZnJPNTZvdlpVeVZDVEtKSGIxbkN5UkhFT3ZEb0FTdXgxWkRlUktVZ041em01UDg?oc=5",
-      "desc": "【Yahoo股市】晶圓代工每增10美元營收「台積電賺走9元」！護國神山海放同行 外媒拿數字說話",
+      "newsDate": "Fri, 01 Jan 2027 23:15:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxNWjhlVU5iRWFlZTFrREc0VnFiaWM0N3A2RmpDMkJFM1k1MkFGdXZrR2t2UkkxUFJRZ3BkbzIxSWxhdThDWmlNWHh4YWpUeEJoaVBHZ2Z6blA4WDM5cmNGYXFWdzdlNEtMQmtyWG1VMmc2WWt5Tjk3N0FRTXo2bWRoTkY0VlB5dkZNOFlJcGIySnliVVZ0OE5sNE9LeV9ycjlyM2p1T1BDeVptWlpaWnYtS3lrNFFubFdDM1pxUjVfQm5uQkZYckhlN1QtRkRIZWwxWV9sMndCdHFoT2hpV0hOX1pvVjA0Wms5U1pmeWZQQmZJSl85ZEcxOFVRTWhQQUJiU0hZN1RBYlBzcDMyek9Vcy1kanVQdEFaMzNmUm12TFpvVmVfc2VuTlVWdlV2UFYwYkwzMjJCM19SUzQzSDJ5OFdXZGNZU1hDTDIyemFMRngzTGcxSkRKS2hLXzdkUUxTclhQTFFGUGdpN0pZRVpJN2VEMHF4Ym5Lb2MxU3ZQMTVma0dtRHk3b0o2Zm5zRmt5aFJteF9kQnl5bTRrTGxSUnF0V2JHdW03OGZNRDdVSl9hZHpld2hhZTcwekFwN080WHhreHliYUl6SDUwRFB5UmhfeFZOUFpLMXc?oc=5",
+      "desc": "【Yahoo股市】高盛喊台積電5000元！科技股估值殺至近10年低點 4大外資揭2027年AI布局、3大商機浮現",
       "impactTargets": [
         "t_2330"
       ],
@@ -22,15 +22,15 @@
     },
     {
       "id": "e_breaking_2",
-      "name": "⚡ 台積電用305種製程技術滿足客戶 美媒：...",
+      "name": "⚡ 台積電工程師載女友遭逆向休旅撞擊雙亡 死...",
       "date": "01-02",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電用305種製程技術滿足客戶 美媒：股價跌3成後更具吸引力",
-      "newsSource": "自由財經",
-      "newsDate": "Fri, 01 Jan 2027 22:12:08 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vVjVlV0dwVGhIVE01cWVPVkxpSVF6UzJlWFB4T1pHUzI1c0lIQTVxV0h6STI2a2ktNXdqTHR2RkZoUmFsOV9JYTVveDNTa255dmFMNm5UUTFSeTlMemx30gFkQVVfeXFMUDNSbGd0TXNzbGdPeEcxdVhYWGZ2Q2p6d1ZKb09aY3c4aE9CMEU2YmhTOHlUS3hKMDNkNGIwOXF4UEZ2LXlpS1ZTOE51RXZ2bTI2R0FVNldfSGhEUDhNYjV3NE5mWA?oc=5",
-      "desc": "【自由財經】台積電用305種製程技術滿足客戶 美媒：股價跌3成後更具吸引力",
+      "newsTitle": "台積電工程師載女友遭逆向休旅撞擊雙亡 死者家屬悲慟控駕駛「冷血」",
+      "newsSource": "自由時報",
+      "newsDate": "Sat, 02 Jan 2027 09:42:54 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMd2RUNTNZUFhaWEV5b29MbUZMMEM1UkpNalJJVndRQWpRZTQyeVAtRjRGRjg4Z1FqX2g5c05pU215alNzdU8wUnZKeFVnemxNOGJrbk9lOWhiLXF3Y21CMVI1cVBjT25O0gFuQVVfeXFMTU0ydWNTYldjMXdoc0ZuMUFlRl92YmFyT0tmZm51aS1iVWpuMWpDc0tFNkJhNHh2eGltQ1RWTkhzdnI3RkxhWjlsbFE5aDZ0MzhjSUVUMncyNlB3MVdIZ2xUYXdJc3pZSTlkMW5Zd2c?oc=5",
+      "desc": "【自由時報】台積電工程師載女友遭逆向休旅撞擊雙亡 死者家屬悲慟控駕駛「冷血」",
       "impactTargets": [
         "t_2330"
       ],
@@ -41,15 +41,15 @@
     },
     {
       "id": "e_breaking_3",
-      "name": "⚡ 台積電5000元！ 外資揭AI「3大商機...",
+      "name": "⚡ 逆向撞碎機車奪兩命還爽跨年 台積電工程師...",
       "date": "01-02",
       "category": "突發半導體",
       "isBreaking": true,
-      "newsTitle": "台積電5000元！ 外資揭AI「3大商機」一次看",
-      "newsSource": "PChome Online 新聞",
-      "newsDate": "Sat, 02 Jan 2027 02:00:46 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb0RPYkFhdXpsUTVkUmpDYmpBMWhaZldGS2xaNmhVNnU3OU5wRmtPZFpMeDluUjBvNzJGV1FTVVEtV0NUZTAwQ0FQcTFxNXdSTG9DUmotN1BsY2wzSUZHZFlpMHRCOXA3YlQ3U2Q3U0U0SDdreUNmbWlvNW4yTkpFbHU5Qk52RHVEUWc?oc=5",
-      "desc": "【PChome Online 新聞】台積電5000元！ 外資揭AI「3大商機」一次看",
+      "newsTitle": "逆向撞碎機車奪兩命還爽跨年 台積電工程師情侶慘死輪下",
+      "newsSource": "TVBS新聞",
+      "newsDate": "Sat, 02 Jan 2027 08:00:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EN0E5Z01jZHdzWTQ3VnF5ZGo2N21zeVRyRHVBek5IUTZncFEzdWw4VnVCRURMOW5ua0NIdXRzVDRWckU0SFlBNnJQMHBLYWc?oc=5",
+      "desc": "【TVBS新聞】逆向撞碎機車奪兩命還爽跨年 台積電工程師情侶慘死輪下",
       "impactTargets": [
         "t_2330"
       ],
@@ -60,21 +60,21 @@
     },
     {
       "id": "e_breaking_4",
-      "name": "⚡ 【即時新聞】昇陽半導體受惠矽晶圓漲價！中...",
+      "name": "⚡ Google AI晶片產量明年傳將追平輝...",
       "date": "01-02",
-      "category": "突發半導體",
+      "category": "突發AI",
       "isBreaking": true,
-      "newsTitle": "【即時新聞】昇陽半導體受惠矽晶圓漲價！中港新廠規劃2027年底投產",
-      "newsSource": "CMoney投資網誌",
-      "newsDate": "Fri, 01 Jan 2027 22:44:50 GMT",
-      "newsUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVXloU3BHakRNOS1uLU1VeEl4OEJjSjVGTEtxY1pMcVpWcEhyNGtfMHJpNDFGUHg5TmcwVElaSkxuNk5FV0RPQzJhNzI5eWZZOUJqRzlyZ2Q5YU9ZVkNZTUFHZ01lc0l5Y0h0TG1nMllfbVZ6a0h2ZzJkMVdPNUVBWnFMS2FOaUF2VGdPaTYzNXE?oc=5",
-      "desc": "【CMoney投資網誌】【即時新聞】昇陽半導體受惠矽晶圓漲價！中港新廠規劃2027年底投產",
+      "newsTitle": "Google AI晶片產量明年傳將追平輝達！Meta傳簽下大筆TPU 算力租賃訂單",
+      "newsSource": "T客邦",
+      "newsDate": "Fri, 01 Jan 2027 23:30:00 GMT",
+      "newsUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM3RKUnpBVDVYUnRNcEpPVE1DTndtY2pIVU9kM1pKd0VhVzhkY00wdGw2VldiSjhmSkFnSEdrRjlKcXRyVmZxbVg5QldTYUZyZWk5d3JFU2NRV1NZdzZzd2ktT24yczNqZXRfSmpTUjFxSVNOaDUtaFp6YXBPTzFnaVQ4WktPQ09mODlLeA?oc=5",
+      "desc": "【T客邦】Google AI晶片產量明年傳將追平輝達！Meta傳簽下大筆TPU 算力租賃訂單",
       "impactTargets": [
-        "t_2330"
+        "t_googl"
       ],
       "primaryChain": [
-        "f_foundry",
-        "t_2330"
+        "f_ai_cloud",
+        "t_googl"
       ]
     },
     {
@@ -470,9 +470,9 @@
     },
     {
       "source": "e_breaking_4",
-      "target": "f_foundry",
+      "target": "f_ai_cloud",
       "weight": 92,
-      "desc": "突發快訊即時牽動市場預期：突發半導體"
+      "desc": "突發快訊即時牽動市場預期：突發AI"
     },
     {
       "source": "e_fomc",
